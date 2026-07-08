@@ -1,0 +1,1901 @@
+contract_id,customer_name,region,contract_start,contract_end,annual_contract_value_gbp,service_category,status
+CON-0001,M&G Real Estate,West Midlands,2025-01-01,2027-12-31,,Fire,Active
+CON-0002,Mailbox REIT,West Midlands,2023-07-01,2026-06-30,10000.0,HVAC,Active
+CON-0003,Nurton Developments,South West,2023-08-01,2024-07-31,9000.0,Multi-service,Expired
+CON-0004,Stoford Developments,East Midlands,2023-02-01,2026-01-31,5000.0,Lift,Active
+CON-0005,AVIVA PROPERTIES LTD,South West,2023-01-01,2025-12-31,10700.0,Multi-service,Cancelled
+CON-0006,Mailbox REIT,South West,2023-02-01,2026-01-31,8200.0,Lift,Active
+CON-0007,Patrizia AG,Wales,2024-08-01,2025-07-31,6100.0,Lift,Active
+CON-0008,Warwick Science Park,South West,2025-05-01,2027-04-30,,Fire,Active
+CON-0009,aviva properties,Wales,2022-08-01,2023-07-31,7400.0,HVAC,Cancelled
+CON-0010,LaSalle Investment Management,West Midlands,2022-09-01,2023-08-31,11000.0,Multi-service,Active
+CON-0011,Aviva Properties Ltd,South West,2022-07-01,2023-06-30,9800.0,Lift,Active
+CON-0012,Legal & General Capital,East Midlands,2022-01-01,2022-12-31,9800.0,Multi-service,Cancelled
+CON-0013,M and G Real Estate,East Midlands,2024-02-01,2025-01-31,6400.0,Lift,Active
+CON-0014,AVIVA PROPERTIES LTD,Wales,2022-03-01,2023-02-28,9900.0,Lift,Cancelled
+CON-0015,Brindleyplace Estate Management,West Midlands,2024-07-01,2027-06-30,5700.0,Multi-service,Expired
+CON-0016,aviva properties,Wales,2023-01-01,2023-12-31,10700.0,Lift,Expired
+CON-0017,NFU Mutual,East Midlands,2024-04-01,2025-03-31,10100.0,Fire,Expired
+CON-0018,aviva properties,West Midlands,2022-05-01,2025-04-30,8000.0,Multi-service,Active
+CON-0019,Aviva Properties Ltd,South West,2022-12-01,2023-11-30,9400.0,Multi-service,Active
+CON-0020,Aviva Properties Ltd,North West,2023-05-01,2024-04-30,9200.0,Fire,Active
+CON-0021,Legal & General Capital,Wales,2025-06-01,2026-05-31,8400.0,HVAC,Expired
+CON-0022,Brindleyplace Estate Management,,2022-10-01,2023-09-30,9000.0,Lift,Active
+CON-0023,Patrizia AG,South West,2022-07-01,2023-06-30,7500.0,Multi-service,Cancelled
+CON-0024,AVIVA PROPERTIES LTD,West Midlands,2024-07-01,2025-06-30,,Lift,Active
+CON-0025,Legal & General Capital,South West,2024-09-01,2025-08-31,6100.0,Lift,Cancelled
+CON-0026,Aviva Properties Ltd,East Midlands,2023-01-01,2023-12-31,10300.0,Lift,Expired
+CON-0027,NFU Mutual,North West,2022-08-01,2023-07-31,13000.0,Fire,Expired
+CON-0028,Realty Income Corporation,Wales,2025-11-01,2026-10-31,9400.0,Lift,Expired
+CON-0029,M and G Real Estate,East Midlands,2024-04-01,2027-03-31,7600.0,Multi-service,Active
+CON-0030,Aviva Properties Ltd,West Midlands,2024-09-01,2026-08-31,6900.0,Fire,Expired
+CON-0031,Patrizia AG,South West,2023-05-01,2025-04-30,7300.0,Multi-service,Active
+CON-0032,Mailbox REIT,North West,2025-05-01,2026-04-30,9500.0,HVAC,Cancelled
+CON-0033,Custodian REIT,West Midlands,2022-01-01,2022-12-31,5700.0,HVAC,Active
+CON-0034,Hammerson PLC,South West,2025-05-01,2026-04-30,5600.0,HVAC,Active
+CON-0035,Custodian Reit,West Midlands,2022-10-01,2023-09-30,4500.0,Lift,Active
+CON-0036,Mailbox REIT,South West,2025-01-01,2025-12-31,6700.0,Multi-service,Active
+CON-0037,aviva properties,West Midlands,2025-01-01,2025-12-31,8900.0,Lift,Active
+CON-0038,AVIVA PROPERTIES LTD,West Midlands,2025-07-01,2026-06-30,9400.0,HVAC,Active
+CON-0039,TH Real Estate,Wales,2024-05-01,2025-04-30,9500.0,HVAC,Cancelled
+CON-0040,Brindleyplace Estate Management,East Midlands,2022-08-01,2023-07-31,9200.0,Multi-service,Cancelled
+CON-0041,M&G Real Estate,West Midlands,2022-09-01,2023-08-31,9000.0,Lift,Active
+CON-0042,Realty Income Corporation,Wales,2024-07-01,2025-06-30,6600.0,Multi-service,Expired
+CON-0043,AVIVA PROPERTIES LTD,North West,2024-07-01,2025-06-30,8100.0,Lift,Active
+CON-0044,AVIVA PROPERTIES LTD,North West,2023-06-01,2025-05-31,8900.0,Fire,Cancelled
+CON-0045,Custodian Reit,West Midlands,2023-09-01,2024-08-31,6300.0,Fire,Active
+CON-0046,Mailbox REIT,East Midlands,2022-04-01,2023-03-31,6200.0,Multi-service,Active
+CON-0047,Realty Income Corporation,West Midlands,2022-10-01,2025-09-30,10000.0,Lift,Active
+CON-0048,AVIVA PROPERTIES LTD,Wales,2025-04-01,2026-03-31,8800.0,Lift,Active
+CON-0049,Legal & General Capital,North West,2024-01-01,2024-12-31,8200.0,Fire,Active
+CON-0050,Legal & General Capital,West Midlands,2022-06-01,2023-05-31,5800.0,Multi-service,Active
+CON-0051,Legal & General Capital,Wales,2024-05-01,2025-04-30,9700.0,Lift,Active
+CON-0052,AVIVA PROPERTIES LTD,Wales,2025-08-01,2026-07-31,7800.0,Lift,Active
+CON-0053,NFU Mutual,South West,2025-08-01,2027-07-31,6500.0,Multi-service,Active
+CON-0054,NFU Mutual,East Midlands,2023-12-01,2025-11-30,6900.0,Fire,Expired
+CON-0055,Nurton Developments,East Midlands,2022-10-01,2023-09-30,7600.0,Lift,Active
+CON-0056,Aviva Properties Ltd,East Midlands,2024-04-01,2025-03-31,10000.0,Fire,Active
+CON-0057,Union Investment Real Estate,North West,2025-07-01,2028-06-30,10600.0,Lift,Cancelled
+CON-0058,aviva properties,West Midlands,2023-11-01,2024-10-31,9700.0,Fire,Expired
+CON-0059,AVIVA PROPERTIES LTD,East Midlands,2025-04-01,2028-03-31,9600.0,Fire,Active
+CON-0060,Aviva Properties Ltd,South West,2025-12-01,2026-11-30,8800.0,Fire,Expired
+CON-0061,aviva properties,West Midlands,2024-08-01,2026-07-31,9400.0,Multi-service,Active
+CON-0062,NFU Mutual,South West,2022-05-01,2023-04-30,7900.0,Multi-service,Active
+CON-0063,Custodian Reit,East Midlands,2022-11-01,2023-10-31,8800.0,Multi-service,Active
+CON-0064,Hammerson PLC,West Midlands,2022-09-01,2025-08-31,6300.0,Fire,Active
+CON-0065,aviva properties,North West,2024-08-01,2027-07-31,8100.0,Lift,Cancelled
+CON-0066,LaSalle Investment Management,West Midlands,2024-02-01,2027-01-31,4600.0,Fire,Active
+CON-0067,Brindleyplace Estate Management,Wales,2023-09-01,2026-08-31,8800.0,Multi-service,Active
+CON-0068,TH Real Estate,North West,2025-04-01,2027-03-31,6500.0,Fire,Active
+CON-0069,LaSalle Investment Management,,2025-03-01,2026-02-28,7400.0,HVAC,Active
+CON-0070,M and G Real Estate,West Midlands,2023-05-01,2026-04-30,7800.0,HVAC,Expired
+CON-0071,Custodian Reit,North West,2023-12-01,2025-11-30,9300.0,Fire,Active
+CON-0072,TH Real Estate,Wales,2023-12-01,2024-11-30,11000.0,Lift,Cancelled
+CON-0073,Aviva Properties Ltd,South West,2023-11-01,2026-10-31,9500.0,Fire,Active
+CON-0074,AVIVA PROPERTIES LTD,Wales,2022-07-01,2023-06-30,10900.0,HVAC,Active
+CON-0075,TH Real Estate,,2025-07-01,2026-06-30,9600.0,Fire,Expired
+CON-0076,TH Real Estate,South West,2022-01-01,2022-12-31,10100.0,Lift,Expired
+CON-0077,Hammerson PLC,West Midlands,2023-09-01,2026-08-31,7500.0,HVAC,Cancelled
+CON-0078,AVIVA PROPERTIES LTD,West Midlands,2023-03-01,2025-02-28,6700.0,HVAC,Expired
+CON-0079,Legal & General Capital,East Midlands,2024-04-01,2026-03-31,5900.0,Fire,Active
+CON-0080,Custodian Reit,South West,2025-02-01,2026-01-31,6800.0,Fire,Active
+CON-0081,West Midlands Pension Fund,Wales,2025-09-01,2026-08-31,10600.0,Lift,Active
+CON-0082,Mailbox REIT,West Midlands,2023-09-01,2024-08-31,9300.0,Fire,Active
+CON-0083,West Midlands Pension Fund,East Midlands,2025-03-01,2026-02-28,6900.0,Multi-service,Cancelled
+CON-0084,M and G Real Estate,North West,2025-12-01,2026-11-30,7900.0,Fire,Expired
+CON-0085,Hammerson PLC,Wales,2022-12-01,2024-11-30,9500.0,Lift,Active
+CON-0086,Custodian Reit,North West,2022-07-01,2023-06-30,8200.0,Multi-service,Cancelled
+CON-0087,LaSalle Investment Management,East Midlands,2025-07-01,2026-06-30,7500.0,Lift,Cancelled
+CON-0088,Brindleyplace Estate Management,East Midlands,2024-08-01,2026-07-31,6600.0,HVAC,Cancelled
+CON-0089,aviva properties,North West,2024-06-01,2027-05-31,8500.0,Fire,Expired
+CON-0090,Brindleyplace Estate Management,North West,2023-04-01,2026-03-31,9100.0,HVAC,Active
+CON-0091,Brindleyplace Estate Management,South West,2022-03-01,2023-02-28,9300.0,Multi-service,Cancelled
+CON-0092,aviva properties,South West,2022-07-01,2023-06-30,6800.0,Multi-service,Expired
+CON-0093,AVIVA PROPERTIES LTD,East Midlands,2024-01-01,2024-12-31,9500.0,HVAC,Active
+CON-0094,Hammerson PLC,West Midlands,2023-07-01,2026-06-30,6500.0,Lift,Cancelled
+CON-0095,NFU Mutual,South West,2024-02-01,2025-01-31,5300.0,Multi-service,Active
+CON-0096,Stoford Developments,North West,2023-10-01,2024-09-30,7900.0,HVAC,Active
+CON-0097,aviva properties,Wales,2024-10-01,2025-09-30,10000.0,HVAC,Expired
+CON-0098,Custodian REIT,South West,2025-05-01,2028-04-30,11900.0,Lift,Active
+CON-0099,Mailbox REIT,Wales,2022-06-01,2024-05-31,11900.0,HVAC,Active
+CON-0100,Aviva Properties Ltd,Wales,2022-01-01,2023-12-31,9800.0,Multi-service,Active
+CON-0101,M and G Real Estate,East Midlands,2022-08-01,2024-07-31,5700.0,HVAC,Expired
+CON-0102,Legal & General Capital,North West,2022-09-01,2023-08-31,10200.0,Multi-service,Cancelled
+CON-0103,Warwick Science Park,South West,2025-06-01,2026-05-31,8100.0,Fire,Expired
+CON-0104,Aviva Properties Ltd,East Midlands,2023-09-01,2026-08-31,11500.0,Multi-service,Cancelled
+CON-0105,Custodian Reit,West Midlands,2022-09-01,2024-08-31,8500.0,Lift,Active
+CON-0106,Custodian Reit,East Midlands,2024-09-01,2026-08-31,6200.0,Multi-service,Active
+CON-0107,TH Real Estate,East Midlands,2025-10-01,2026-09-30,9100.0,Lift,Cancelled
+CON-0108,M and G Real Estate,South West,2024-04-01,2025-03-31,7600.0,Fire,Active
+CON-0109,West Midlands Pension Fund,South West,2024-08-01,2027-07-31,8100.0,Multi-service,Expired
+CON-0110,Nurton Developments,North West,2025-03-01,2026-02-28,8100.0,Multi-service,Active
+CON-0111,Custodian Reit,North West,2023-08-01,2024-07-31,7400.0,Lift,Active
+CON-0112,Custodian Reit,Wales,2025-07-01,2027-06-30,7000.0,Fire,Active
+CON-0113,Mailbox REIT,East Midlands,2024-10-01,2026-09-30,6400.0,HVAC,Expired
+CON-0114,Legal & General Capital,West Midlands,2023-01-01,2025-12-31,8700.0,Lift,Active
+CON-0115,LaSalle Investment Management,North West,2024-05-01,2025-04-30,5700.0,Multi-service,Expired
+CON-0116,Legal & General Capital,West Midlands,2023-11-01,2025-10-31,7300.0,Multi-service,Cancelled
+CON-0117,M&G Real Estate,North West,2025-10-01,2026-09-30,6400.0,Lift,Active
+CON-0118,aviva properties,East Midlands,2024-10-01,2025-09-30,8200.0,HVAC,Cancelled
+CON-0119,Aviva Properties Ltd,South West,2024-05-01,2026-04-30,8000.0,HVAC,Active
+CON-0120,NFU Mutual,Wales,2025-02-01,2026-01-31,10400.0,Fire,Cancelled
+CON-0121,Hammerson PLC,West Midlands,2025-06-01,2026-05-31,9300.0,Lift,Active
+CON-0122,Custodian Reit,East Midlands,2022-04-01,2023-03-31,7400.0,Lift,Active
+CON-0123,Legal & General Capital,South West,2025-08-01,2027-07-31,11300.0,Fire,Cancelled
+CON-0124,M&G Real Estate,South West,2025-08-01,2028-07-31,8400.0,Multi-service,Active
+CON-0125,Nurton Developments,Wales,2023-02-01,2025-01-31,8500.0,Multi-service,Cancelled
+CON-0126,Custodian Reit,Wales,2023-04-01,2026-03-31,7700.0,Lift,Active
+CON-0127,Aviva Properties Ltd,East Midlands,2023-12-01,2025-11-30,10300.0,Lift,Cancelled
+CON-0128,AVIVA PROPERTIES LTD,Wales,2024-05-01,2027-04-30,10400.0,HVAC,Active
+CON-0129,Custodian REIT,South West,2023-05-01,2026-04-30,7500.0,Multi-service,Active
+CON-0130,Aviva Properties Ltd,North West,2022-02-01,2023-01-31,7200.0,HVAC,Cancelled
+CON-0131,aviva properties,West Midlands,2022-11-01,2025-10-31,8600.0,Lift,Active
+CON-0132,M&G Real Estate,Wales,2025-10-01,2027-09-30,8700.0,Lift,Cancelled
+CON-0133,aviva properties,East Midlands,2023-02-01,2024-01-31,9400.0,Lift,Active
+CON-0134,M&G Real Estate,South West,2024-12-01,2025-11-30,9500.0,Lift,Active
+CON-0135,Hammerson PLC,North West,2023-04-01,2024-03-31,8500.0,Fire,Active
+CON-0136,aviva properties,South West,2024-06-01,2026-05-31,10000.0,Multi-service,Active
+CON-0137,Threadneedle Property,South West,2022-12-01,2024-11-30,8300.0,Multi-service,Active
+CON-0138,M and G Real Estate,Wales,2024-03-01,2025-02-28,8700.0,HVAC,Active
+CON-0139,Brindleyplace Estate Management,West Midlands,2023-11-01,2024-10-31,9000.0,Multi-service,Active
+CON-0140,Custodian Reit,South West,2022-02-01,2025-01-31,11400.0,Fire,Cancelled
+CON-0141,Threadneedle Property,West Midlands,2024-11-01,2025-10-31,10800.0,HVAC,Active
+CON-0142,Custodian REIT,Wales,2023-09-01,2025-08-31,3900.0,Multi-service,Cancelled
+CON-0143,Aviva Properties Ltd,East Midlands,2024-12-01,2026-11-30,9400.0,Lift,Expired
+CON-0144,M and G Real Estate,North West,2022-09-01,2023-08-31,,Fire,Active
+CON-0145,Aviva Properties Ltd,South West,2024-05-01,2026-04-30,8200.0,Multi-service,Active
+CON-0146,aviva properties,South West,2025-04-01,2027-03-31,7700.0,Lift,Active
+CON-0147,aviva properties,North West,2024-07-01,2025-06-30,8800.0,Fire,Cancelled
+CON-0148,Aviva Properties Ltd,South West,2024-11-01,2025-10-31,11400.0,Fire,Active
+CON-0149,Legal & General Capital,West Midlands,2025-09-01,2027-08-31,8600.0,Lift,Active
+CON-0150,AVIVA PROPERTIES LTD,South West,2023-03-01,2026-02-28,12100.0,Lift,Active
+CON-0151,M and G Real Estate,South West,2024-12-01,2026-11-30,10000.0,Multi-service,Active
+CON-0152,NFU Mutual,Wales,2023-04-01,2026-03-31,5000.0,HVAC,Active
+CON-0153,Aviva Properties Ltd,North West,2024-02-01,2027-01-31,6700.0,Fire,Cancelled
+CON-0154,Union Investment Real Estate,West Midlands,2024-08-01,2025-07-31,8400.0,Fire,Cancelled
+CON-0155,Custodian Reit,East Midlands,2022-11-01,2023-10-31,6300.0,HVAC,Expired
+CON-0156,Nurton Developments,West Midlands,2025-05-01,2026-04-30,7500.0,HVAC,Expired
+CON-0157,M&G Real Estate,West Midlands,2023-03-01,2025-02-28,10200.0,Multi-service,Active
+CON-0158,Aviva Properties Ltd,North West,2022-11-01,2023-10-31,9700.0,Fire,Active
+CON-0159,AVIVA PROPERTIES LTD,North West,2022-08-01,2023-07-31,8500.0,HVAC,Expired
+CON-0160,West Midlands Pension Fund,East Midlands,2023-01-01,2023-12-31,8800.0,HVAC,Active
+CON-0161,M and G Real Estate,East Midlands,2022-10-01,2024-09-30,10400.0,Lift,Active
+CON-0162,AVIVA PROPERTIES LTD,East Midlands,2025-08-01,2026-07-31,9500.0,Lift,Expired
+CON-0163,M&G Real Estate,South West,2023-07-01,2024-06-30,11500.0,HVAC,Expired
+CON-0164,Aviva Properties Ltd,West Midlands,2025-12-01,2028-11-30,8000.0,HVAC,Expired
+CON-0165,Custodian REIT,West Midlands,2023-02-01,2024-01-31,8600.0,Fire,Active
+CON-0166,aviva properties,East Midlands,2022-01-01,2023-12-31,8400.0,Multi-service,Expired
+CON-0167,Mailbox REIT,South West,2023-01-01,2025-12-31,6100.0,Fire,Active
+CON-0168,Custodian Reit,East Midlands,2023-03-01,2024-02-29,10700.0,HVAC,Expired
+CON-0169,aviva properties,Wales,2022-07-01,2023-06-30,4300.0,Fire,Active
+CON-0170,AVIVA PROPERTIES LTD,North West,2022-01-01,2022-12-31,10300.0,Lift,Cancelled
+CON-0171,M and G Real Estate,Wales,2022-12-01,2023-11-30,7300.0,HVAC,Expired
+CON-0172,M&G Real Estate,Wales,2024-09-01,2025-08-31,6800.0,Lift,Active
+CON-0173,Patrizia AG,East Midlands,2025-11-01,2027-10-31,9500.0,HVAC,Expired
+CON-0174,Union Investment Real Estate,West Midlands,2022-10-01,2025-09-30,7300.0,Fire,Expired
+CON-0175,LaSalle Investment Management,North West,2025-06-01,2026-05-31,,Fire,Active
+CON-0176,AVIVA PROPERTIES LTD,East Midlands,2022-05-01,2025-04-30,8900.0,Multi-service,Active
+CON-0177,Aviva Properties Ltd,East Midlands,2025-08-01,2026-07-31,7400.0,Multi-service,Active
+CON-0178,Patrizia AG,West Midlands,2025-04-01,2028-03-31,10100.0,Multi-service,Active
+CON-0179,Realty Income Corporation,East Midlands,2022-04-01,2023-03-31,7600.0,Multi-service,Active
+CON-0180,Mailbox REIT,West Midlands,2022-12-01,2023-11-30,8400.0,Lift,Cancelled
+CON-0181,Threadneedle Property,North West,2025-12-01,2026-11-30,10800.0,Fire,Active
+CON-0182,Custodian Reit,South West,2025-08-01,2026-07-31,10300.0,Lift,Expired
+CON-0183,LaSalle Investment Management,West Midlands,2022-11-01,2024-10-31,12300.0,Fire,Active
+CON-0184,Brindleyplace Estate Management,,2025-04-01,2027-03-31,8400.0,Lift,Expired
+CON-0185,LaSalle Investment Management,North West,2025-05-01,2027-04-30,11800.0,Fire,Active
+CON-0186,Threadneedle Property,South West,2025-09-01,2028-08-31,8200.0,HVAC,Active
+CON-0187,Custodian REIT,South West,2025-08-01,2027-07-31,5100.0,Multi-service,Active
+CON-0188,M and G Real Estate,North West,2024-02-01,2026-01-31,7600.0,Fire,Active
+CON-0189,Warwick Science Park,East Midlands,2025-12-01,2026-11-30,,Lift,Expired
+CON-0190,Patrizia AG,West Midlands,2024-11-01,2025-10-31,10000.0,Fire,Active
+CON-0191,AVIVA PROPERTIES LTD,South West,2025-08-01,2026-07-31,7200.0,HVAC,Active
+CON-0192,AVIVA PROPERTIES LTD,North West,2024-02-01,2026-01-31,10500.0,Lift,Expired
+CON-0193,AVIVA PROPERTIES LTD,North West,2022-06-01,2024-05-31,6300.0,Lift,Active
+CON-0194,Union Investment Real Estate,North West,2023-05-01,2024-04-30,10000.0,Multi-service,Active
+CON-0195,Brindleyplace Estate Management,North West,2022-12-01,2025-11-30,5900.0,Fire,Active
+CON-0196,Hammerson PLC,South West,2024-02-01,2026-01-31,8400.0,Multi-service,Active
+CON-0197,AVIVA PROPERTIES LTD,North West,2025-05-01,2027-04-30,7600.0,Fire,Active
+CON-0198,LaSalle Investment Management,West Midlands,2023-10-01,2024-09-30,10700.0,Lift,Cancelled
+CON-0199,Brindleyplace Estate Management,South West,2023-07-01,2024-06-30,4800.0,Fire,Active
+CON-0200,LaSalle Investment Management,,2025-07-01,2027-06-30,9900.0,Lift,Cancelled
+CON-0201,Custodian Reit,South West,2024-08-01,2026-07-31,7800.0,Multi-service,Cancelled
+CON-0202,Patrizia AG,West Midlands,2025-10-01,2026-09-30,9400.0,Multi-service,Active
+CON-0203,AVIVA PROPERTIES LTD,East Midlands,2024-06-01,2025-05-31,8100.0,Lift,Active
+CON-0204,Patrizia AG,Wales,2024-11-01,2025-10-31,8100.0,Multi-service,Expired
+CON-0205,Custodian Reit,North West,2025-09-01,2026-08-31,10100.0,Multi-service,Active
+CON-0206,Hammerson PLC,East Midlands,2023-06-01,2026-05-31,9900.0,Fire,Active
+CON-0207,Custodian REIT,South West,2022-07-01,2023-06-30,6500.0,Multi-service,Expired
+CON-0208,Mailbox REIT,South West,2024-07-01,2025-06-30,5200.0,Lift,Active
+CON-0209,M and G Real Estate,South West,2025-04-01,2028-03-31,6700.0,Fire,Active
+CON-0210,LaSalle Investment Management,South West,2022-11-01,2023-10-31,6300.0,Fire,Expired
+CON-0211,Warwick Science Park,,2024-07-01,2027-06-30,9600.0,Lift,Expired
+CON-0212,Brindleyplace Estate Management,Wales,2024-01-01,2026-12-31,,Fire,Active
+CON-0213,Legal & General Capital,West Midlands,2025-05-01,2026-04-30,6000.0,Lift,Active
+CON-0214,Mailbox REIT,East Midlands,2025-07-01,2026-06-30,6500.0,HVAC,Cancelled
+CON-0215,Custodian Reit,East Midlands,2022-03-01,2023-02-28,6700.0,Lift,Active
+CON-0216,LaSalle Investment Management,South West,2022-11-01,2023-10-31,7900.0,Lift,Active
+CON-0217,Mailbox REIT,West Midlands,2022-06-01,2023-05-31,7400.0,Multi-service,Active
+CON-0218,Patrizia AG,East Midlands,2022-04-01,2023-03-31,8700.0,Lift,Expired
+CON-0219,Legal & General Capital,East Midlands,2023-04-01,2026-03-31,4200.0,HVAC,Active
+CON-0220,Custodian REIT,West Midlands,2022-08-01,2023-07-31,9300.0,Fire,Expired
+CON-0221,NFU Mutual,North West,2023-12-01,2026-11-30,7200.0,Fire,Active
+CON-0222,LaSalle Investment Management,East Midlands,2024-10-01,2025-09-30,11500.0,Multi-service,Active
+CON-0223,M&G Real Estate,South West,2022-01-01,2024-12-31,10400.0,HVAC,Cancelled
+CON-0224,Hammerson PLC,Wales,2023-09-01,2024-08-31,10800.0,Lift,Expired
+CON-0225,Aviva Properties Ltd,,2022-06-01,2023-05-31,10600.0,Fire,Cancelled
+CON-0226,Custodian Reit,South West,2022-11-01,2025-10-31,7800.0,HVAC,Active
+CON-0227,M and G Real Estate,East Midlands,2025-10-01,2028-09-30,6200.0,HVAC,Cancelled
+CON-0228,Aviva Properties Ltd,West Midlands,2022-08-01,2023-07-31,6500.0,HVAC,Cancelled
+CON-0229,NFU Mutual,South West,2024-01-01,2024-12-31,7400.0,Multi-service,Active
+CON-0230,NFU Mutual,West Midlands,2025-11-01,2026-10-31,7900.0,Lift,Active
+CON-0231,Hammerson PLC,West Midlands,2022-10-01,2024-09-30,8100.0,HVAC,Expired
+CON-0232,Brindleyplace Estate Management,East Midlands,2023-06-01,2024-05-31,9600.0,HVAC,Expired
+CON-0233,Hammerson PLC,North West,2024-07-01,2027-06-30,8400.0,Lift,Active
+CON-0234,Nurton Developments,Wales,2023-05-01,2024-04-30,8300.0,HVAC,Expired
+CON-0235,M and G Real Estate,West Midlands,2023-06-01,2024-05-31,7900.0,Fire,Active
+CON-0236,Mailbox REIT,Wales,2022-10-01,2023-09-30,8200.0,Multi-service,Active
+CON-0237,Realty Income Corporation,North West,2025-08-01,2026-07-31,7100.0,Fire,Active
+CON-0238,Custodian Reit,North West,2022-10-01,2023-09-30,8700.0,Lift,Expired
+CON-0239,AVIVA PROPERTIES LTD,Wales,2024-11-01,2025-10-31,5100.0,Fire,Active
+CON-0240,AVIVA PROPERTIES LTD,South West,2025-06-01,2027-05-31,8300.0,Multi-service,Cancelled
+CON-0241,Nurton Developments,East Midlands,2025-07-01,2026-06-30,10000.0,Multi-service,Cancelled
+CON-0242,Brindleyplace Estate Management,Wales,2024-01-01,2025-12-31,8000.0,Multi-service,Cancelled
+CON-0243,aviva properties,Wales,2024-09-01,2026-08-31,8800.0,HVAC,Expired
+CON-0244,M&G Real Estate,South West,2023-04-01,2024-03-31,8800.0,Fire,Cancelled
+CON-0245,AVIVA PROPERTIES LTD,North West,2024-05-01,2026-04-30,11700.0,Lift,Active
+CON-0246,M and G Real Estate,Wales,2023-04-01,2025-03-31,8500.0,HVAC,Active
+CON-0247,Stoford Developments,North West,2022-10-01,2024-09-30,7700.0,HVAC,Cancelled
+CON-0248,Custodian REIT,North West,2024-03-01,2025-02-28,7400.0,Fire,Active
+CON-0249,Threadneedle Property,East Midlands,2024-02-01,2027-01-31,7400.0,Lift,Active
+CON-0250,LaSalle Investment Management,West Midlands,2025-08-01,2027-07-31,6700.0,Multi-service,Active
+CON-0251,Realty Income Corporation,North West,2022-10-01,2025-09-30,7900.0,Multi-service,Cancelled
+CON-0252,Nurton Developments,Wales,2024-10-01,2025-09-30,9300.0,Multi-service,Expired
+CON-0253,Mailbox REIT,North West,2023-12-01,2026-11-30,6800.0,Multi-service,Expired
+CON-0254,Custodian REIT,South West,2022-09-01,2023-08-31,9300.0,Multi-service,Active
+CON-0255,aviva properties,West Midlands,2025-10-01,2026-09-30,8100.0,Fire,Expired
+CON-0256,Aviva Properties Ltd,South West,2025-05-01,2026-04-30,8100.0,HVAC,Active
+CON-0257,M&G Real Estate,North West,2025-07-01,2028-06-30,7400.0,Multi-service,Cancelled
+CON-0258,aviva properties,West Midlands,2025-09-01,2026-08-31,10500.0,Fire,Active
+CON-0259,Legal & General Capital,South West,2022-03-01,2023-02-28,8900.0,Fire,Active
+CON-0260,Patrizia AG,North West,2022-12-01,2023-11-30,3000.0,Multi-service,Active
+CON-0261,TH Real Estate,Wales,2023-12-01,2025-11-30,8200.0,Fire,Cancelled
+CON-0262,Realty Income Corporation,East Midlands,2023-08-01,2024-07-31,9600.0,HVAC,Active
+CON-0263,aviva properties,West Midlands,2022-07-01,2023-06-30,9100.0,HVAC,Active
+CON-0264,AVIVA PROPERTIES LTD,Wales,2022-03-01,2024-02-29,4900.0,HVAC,Expired
+CON-0265,Brindleyplace Estate Management,Wales,2023-10-01,2026-09-30,7300.0,Lift,Active
+CON-0266,Mailbox REIT,West Midlands,2024-11-01,2025-10-31,6600.0,Lift,Expired
+CON-0267,aviva properties,East Midlands,2025-09-01,2026-08-31,11200.0,HVAC,Active
+CON-0268,Custodian REIT,East Midlands,2023-06-01,2024-05-31,9200.0,Fire,Active
+CON-0269,Aviva Properties Ltd,South West,2024-04-01,2025-03-31,8700.0,Lift,Active
+CON-0270,AVIVA PROPERTIES LTD,North West,2023-08-01,2024-07-31,4600.0,HVAC,Active
+CON-0271,LaSalle Investment Management,West Midlands,2024-07-01,2027-06-30,9800.0,HVAC,Active
+CON-0272,Custodian Reit,North West,2024-10-01,2027-09-30,3600.0,HVAC,Active
+CON-0273,M&G Real Estate,Wales,2024-09-01,2026-08-31,7900.0,Multi-service,Active
+CON-0274,Realty Income Corporation,East Midlands,2022-08-01,2025-07-31,8100.0,Multi-service,Expired
+CON-0275,Aviva Properties Ltd,South West,2022-05-01,2023-04-30,4600.0,HVAC,Active
+CON-0276,Brindleyplace Estate Management,Wales,2024-06-01,2027-05-31,9500.0,Lift,Expired
+CON-0277,Brindleyplace Estate Management,Wales,2025-12-01,2026-11-30,9000.0,Lift,Active
+CON-0278,Custodian Reit,West Midlands,2022-01-01,2023-12-31,9300.0,Lift,Active
+CON-0279,Custodian REIT,East Midlands,2024-10-01,2025-09-30,8600.0,Fire,Active
+CON-0280,Warwick Science Park,East Midlands,2025-02-01,2026-01-31,5200.0,Multi-service,Active
+CON-0281,Brindleyplace Estate Management,East Midlands,2024-06-01,2025-05-31,9300.0,Fire,Active
+CON-0282,aviva properties,East Midlands,2022-01-01,2022-12-31,9500.0,Fire,Cancelled
+CON-0283,M and G Real Estate,East Midlands,2024-11-01,2025-10-31,7100.0,Fire,Active
+CON-0284,AVIVA PROPERTIES LTD,East Midlands,2024-07-01,2025-06-30,10600.0,Multi-service,Active
+CON-0285,Legal & General Capital,North West,2024-07-01,2026-06-30,8900.0,Multi-service,Expired
+CON-0286,Legal & General Capital,,2023-07-01,2024-06-30,7000.0,Fire,Active
+CON-0287,M&G Real Estate,West Midlands,2022-07-01,2023-06-30,9500.0,Fire,Active
+CON-0288,Mailbox REIT,South West,2025-08-01,2026-07-31,7600.0,Fire,Expired
+CON-0289,AVIVA PROPERTIES LTD,East Midlands,2024-06-01,2027-05-31,7300.0,Fire,Cancelled
+CON-0290,NFU Mutual,East Midlands,2024-04-01,2027-03-31,6400.0,Fire,Cancelled
+CON-0291,aviva properties,East Midlands,2023-09-01,2024-08-31,9300.0,HVAC,Active
+CON-0292,Mailbox REIT,East Midlands,2024-10-01,2025-09-30,11100.0,Lift,Cancelled
+CON-0293,Stoford Developments,South West,2022-12-01,2023-11-30,9900.0,Fire,Active
+CON-0294,Legal & General Capital,East Midlands,2024-06-01,2026-05-31,8400.0,Fire,Cancelled
+CON-0295,Mailbox REIT,South West,2022-05-01,2024-04-30,10700.0,Multi-service,Active
+CON-0296,aviva properties,East Midlands,2024-09-01,2025-08-31,6900.0,HVAC,Cancelled
+CON-0297,Aviva Properties Ltd,North West,2022-06-01,2023-05-31,8600.0,Multi-service,Active
+CON-0298,Legal & General Capital,West Midlands,2023-06-01,2025-05-31,6000.0,Fire,Active
+CON-0299,Aviva Properties Ltd,West Midlands,2025-02-01,2028-01-31,5400.0,Multi-service,Active
+CON-0300,Hammerson PLC,South West,2023-12-01,2026-11-30,9700.0,HVAC,Expired
+CON-0301,Stoford Developments,West Midlands,2025-10-01,2026-09-30,7900.0,Lift,Active
+CON-0302,Brindleyplace Estate Management,East Midlands,2024-11-01,2025-10-31,7600.0,Lift,Active
+CON-0303,Threadneedle Property,South West,2024-12-01,2026-11-30,9100.0,Multi-service,Expired
+CON-0304,Custodian Reit,North West,2022-11-01,2025-10-31,9800.0,HVAC,Cancelled
+CON-0305,Custodian Reit,Wales,2022-04-01,2023-03-31,7100.0,HVAC,Active
+CON-0306,Warwick Science Park,East Midlands,2022-07-01,2023-06-30,9000.0,Fire,Active
+CON-0307,Warwick Science Park,West Midlands,2024-04-01,2025-03-31,10300.0,Fire,Expired
+CON-0308,Aviva Properties Ltd,East Midlands,2024-04-01,2025-03-31,6400.0,Multi-service,Cancelled
+CON-0309,AVIVA PROPERTIES LTD,West Midlands,2024-04-01,2025-03-31,8400.0,Multi-service,Active
+CON-0310,Legal & General Capital,South West,2025-09-01,2027-08-31,7200.0,Multi-service,Active
+CON-0311,Brindleyplace Estate Management,North West,2025-11-01,2026-10-31,13400.0,Lift,Active
+CON-0312,NFU Mutual,West Midlands,2022-03-01,2023-02-28,9600.0,Lift,Active
+CON-0313,Custodian REIT,South West,2023-02-01,2024-01-31,8300.0,Lift,Active
+CON-0314,AVIVA PROPERTIES LTD,West Midlands,2022-11-01,2023-10-31,6300.0,Lift,Active
+CON-0315,TH Real Estate,East Midlands,2022-05-01,2025-04-30,8100.0,HVAC,Active
+CON-0316,aviva properties,West Midlands,2025-01-01,2025-12-31,8200.0,Lift,Active
+CON-0317,Custodian REIT,West Midlands,2023-02-01,2024-01-31,8100.0,Multi-service,Active
+CON-0318,Nurton Developments,Wales,2024-11-01,2025-10-31,6300.0,Fire,Active
+CON-0319,Union Investment Real Estate,South West,2025-01-01,2027-12-31,7600.0,Lift,Active
+CON-0320,Aviva Properties Ltd,East Midlands,2025-02-01,2026-01-31,9500.0,Lift,Expired
+CON-0321,aviva properties,Wales,2022-05-01,2023-04-30,8400.0,Lift,Expired
+CON-0322,Warwick Science Park,West Midlands,2024-12-01,2026-11-30,5900.0,Fire,Active
+CON-0323,Stoford Developments,West Midlands,2025-04-01,2027-03-31,,Lift,Cancelled
+CON-0324,M and G Real Estate,South West,2024-12-01,2025-11-30,7700.0,Multi-service,Active
+CON-0325,NFU Mutual,,2023-06-01,2024-05-31,9100.0,Fire,Active
+CON-0326,Realty Income Corporation,North West,2022-12-01,2023-11-30,6700.0,Lift,Active
+CON-0327,Realty Income Corporation,North West,2025-12-01,2026-11-30,10800.0,Fire,Cancelled
+CON-0328,LaSalle Investment Management,South West,2022-06-01,2025-05-31,8300.0,Fire,Active
+CON-0329,AVIVA PROPERTIES LTD,East Midlands,2024-12-01,2025-11-30,8800.0,Multi-service,Active
+CON-0330,LaSalle Investment Management,Wales,2025-07-01,2026-06-30,7500.0,Lift,Active
+CON-0331,Aviva Properties Ltd,East Midlands,2023-12-01,2025-11-30,,Multi-service,Expired
+CON-0332,M&G Real Estate,,2025-08-01,2027-07-31,9500.0,Lift,Cancelled
+CON-0333,Mailbox REIT,East Midlands,2024-01-01,2026-12-31,7400.0,Fire,Active
+CON-0334,NFU Mutual,West Midlands,2024-08-01,2027-07-31,7600.0,Fire,Expired
+CON-0335,Custodian REIT,Wales,2023-01-01,2023-12-31,3800.0,HVAC,Active
+CON-0336,M and G Real Estate,Wales,2025-01-01,2027-12-31,10000.0,Multi-service,Active
+CON-0337,Warwick Science Park,West Midlands,2024-01-01,2024-12-31,6300.0,Multi-service,Expired
+CON-0338,Threadneedle Property,East Midlands,2025-01-01,2027-12-31,6300.0,Fire,Active
+CON-0339,Realty Income Corporation,North West,2024-01-01,2025-12-31,7000.0,HVAC,Active
+CON-0340,Aviva Properties Ltd,West Midlands,2022-06-01,2023-05-31,9600.0,Fire,Active
+CON-0341,Custodian Reit,North West,2023-06-01,2024-05-31,7500.0,HVAC,Expired
+CON-0342,TH Real Estate,South West,2022-10-01,2025-09-30,6200.0,Fire,Active
+CON-0343,AVIVA PROPERTIES LTD,West Midlands,2025-01-01,2025-12-31,9500.0,Lift,Expired
+CON-0344,Custodian Reit,North West,2022-11-01,2025-10-31,8500.0,HVAC,Cancelled
+CON-0345,Threadneedle Property,East Midlands,2025-08-01,2028-07-31,8400.0,Multi-service,Expired
+CON-0346,Brindleyplace Estate Management,West Midlands,2022-08-01,2024-07-31,8700.0,Lift,Active
+CON-0347,AVIVA PROPERTIES LTD,Wales,2024-11-01,2025-10-31,8300.0,Fire,Active
+CON-0348,M&G Real Estate,West Midlands,2023-09-01,2025-08-31,7600.0,Lift,Active
+CON-0349,Custodian Reit,South West,2025-08-01,2026-07-31,9900.0,HVAC,Active
+CON-0350,Threadneedle Property,East Midlands,2024-11-01,2026-10-31,7000.0,Fire,Expired
+CON-0351,Aviva Properties Ltd,West Midlands,2023-01-01,2024-12-31,5500.0,Lift,Active
+CON-0352,aviva properties,East Midlands,2023-01-01,2025-12-31,7500.0,Lift,Expired
+CON-0353,Aviva Properties Ltd,North West,2022-10-01,2024-09-30,6800.0,Lift,Expired
+CON-0354,Custodian Reit,North West,2022-08-01,2024-07-31,10700.0,Lift,Active
+CON-0355,AVIVA PROPERTIES LTD,North West,2024-12-01,2026-11-30,8000.0,Fire,Expired
+CON-0356,Mailbox REIT,Wales,2023-07-01,2024-06-30,,Lift,Active
+CON-0357,NFU Mutual,West Midlands,2023-09-01,2024-08-31,9500.0,Lift,Cancelled
+CON-0358,Legal & General Capital,Wales,2025-05-01,2028-04-30,6900.0,Fire,Cancelled
+CON-0359,Custodian Reit,South West,2024-04-01,2027-03-31,10600.0,Multi-service,Expired
+CON-0360,Aviva Properties Ltd,South West,2024-05-01,2025-04-30,7900.0,Multi-service,Active
+CON-0361,Custodian REIT,West Midlands,2022-09-01,2023-08-31,7200.0,Multi-service,Expired
+CON-0362,Nurton Developments,West Midlands,2023-11-01,2024-10-31,8900.0,Lift,Active
+CON-0363,Brindleyplace Estate Management,North West,2023-11-01,2025-10-31,5300.0,Multi-service,Active
+CON-0364,Brindleyplace Estate Management,,2022-07-01,2024-06-30,7700.0,Multi-service,Active
+CON-0365,Aviva Properties Ltd,Wales,2025-06-01,2028-05-31,9900.0,Fire,Active
+CON-0366,Stoford Developments,South West,2023-10-01,2024-09-30,7100.0,Lift,Active
+CON-0367,Mailbox REIT,South West,2022-12-01,2023-11-30,10100.0,Fire,Active
+CON-0368,Custodian REIT,Wales,2022-09-01,2023-08-31,6900.0,Multi-service,Active
+CON-0369,aviva properties,Wales,2024-04-01,2025-03-31,7300.0,Fire,Active
+CON-0370,Hammerson PLC,Wales,2022-10-01,2023-09-30,5800.0,Multi-service,Cancelled
+CON-0371,Custodian Reit,West Midlands,2022-06-01,2023-05-31,5400.0,Fire,Active
+CON-0372,Patrizia AG,West Midlands,2023-10-01,2026-09-30,8100.0,HVAC,Active
+CON-0373,Brindleyplace Estate Management,West Midlands,2023-04-01,2025-03-31,7600.0,HVAC,Active
+CON-0374,Threadneedle Property,West Midlands,2025-05-01,2026-04-30,8100.0,Fire,Cancelled
+CON-0375,Custodian REIT,,2022-08-01,2025-07-31,6600.0,HVAC,Active
+CON-0376,Warwick Science Park,South West,2025-11-01,2027-10-31,9300.0,Multi-service,Expired
+CON-0377,AVIVA PROPERTIES LTD,Wales,2022-05-01,2023-04-30,10400.0,Lift,Expired
+CON-0378,NFU Mutual,East Midlands,2024-07-01,2026-06-30,8000.0,Fire,Active
+CON-0379,M and G Real Estate,Wales,2024-09-01,2025-08-31,10400.0,Multi-service,Expired
+CON-0380,AVIVA PROPERTIES LTD,Wales,2022-05-01,2024-04-30,9400.0,HVAC,Active
+CON-0381,Legal & General Capital,South West,2022-12-01,2023-11-30,11100.0,Fire,Active
+CON-0382,TH Real Estate,Wales,2023-08-01,2026-07-31,9500.0,Multi-service,Expired
+CON-0383,Hammerson PLC,South West,2024-01-01,2024-12-31,9100.0,HVAC,Active
+CON-0384,Threadneedle Property,Wales,2024-11-01,2025-10-31,12600.0,Fire,Expired
+CON-0385,Realty Income Corporation,Wales,2024-03-01,2027-02-28,8900.0,Multi-service,Active
+CON-0386,Nurton Developments,South West,2024-01-01,2024-12-31,11000.0,Fire,Cancelled
+CON-0387,Custodian Reit,North West,2024-06-01,2025-05-31,7200.0,Lift,Cancelled
+CON-0388,AVIVA PROPERTIES LTD,West Midlands,2024-05-01,2025-04-30,9300.0,Fire,Cancelled
+CON-0389,M and G Real Estate,West Midlands,2022-09-01,2024-08-31,6300.0,Lift,Active
+CON-0390,Stoford Developments,North West,2024-12-01,2025-11-30,10200.0,Lift,Active
+CON-0391,Nurton Developments,North West,2023-05-01,2024-04-30,8600.0,Multi-service,Active
+CON-0392,LaSalle Investment Management,South West,2024-03-01,2025-02-28,9300.0,HVAC,Cancelled
+CON-0393,Nurton Developments,South West,2025-09-01,2028-08-31,6200.0,Lift,Cancelled
+CON-0394,Mailbox REIT,Wales,2023-05-01,2024-04-30,10300.0,Multi-service,Active
+CON-0395,aviva properties,Wales,2025-04-01,2027-03-31,8800.0,Multi-service,Active
+CON-0396,Aviva Properties Ltd,Wales,2023-07-01,2025-06-30,6200.0,Multi-service,Active
+CON-0397,Aviva Properties Ltd,West Midlands,2023-02-01,2026-01-31,8100.0,Lift,Expired
+CON-0398,aviva properties,Wales,2025-08-01,2027-07-31,7600.0,Fire,Active
+CON-0399,Brindleyplace Estate Management,North West,2023-03-01,2024-02-29,5800.0,Multi-service,Active
+CON-0400,West Midlands Pension Fund,Wales,2022-07-01,2024-06-30,8500.0,HVAC,Expired
+CON-0401,M&G Real Estate,South West,2025-09-01,2026-08-31,8000.0,Lift,Active
+CON-0402,Patrizia AG,East Midlands,2024-02-01,2025-01-31,7300.0,HVAC,Active
+CON-0403,aviva properties,South West,2025-02-01,2026-01-31,7500.0,Lift,Cancelled
+CON-0404,aviva properties,North West,2024-02-01,2026-01-31,9700.0,Lift,Expired
+CON-0405,Realty Income Corporation,Wales,2025-08-01,2027-07-31,10800.0,Lift,Expired
+CON-0406,TH Real Estate,South West,2024-04-01,2027-03-31,8000.0,HVAC,Active
+CON-0407,Custodian REIT,West Midlands,2023-06-01,2024-05-31,8600.0,Lift,Active
+CON-0408,aviva properties,South West,2024-12-01,2026-11-30,12400.0,Lift,Active
+CON-0409,Legal & General Capital,North West,2024-10-01,2026-09-30,7100.0,HVAC,Expired
+CON-0410,LaSalle Investment Management,East Midlands,2024-09-01,2025-08-31,8600.0,HVAC,Active
+CON-0411,Brindleyplace Estate Management,South West,2025-04-01,2027-03-31,10200.0,Fire,Expired
+CON-0412,Hammerson PLC,East Midlands,2025-11-01,2026-10-31,6600.0,HVAC,Cancelled
+CON-0413,LaSalle Investment Management,West Midlands,2022-11-01,2024-10-31,9500.0,Multi-service,Active
+CON-0414,Legal & General Capital,West Midlands,2025-12-01,2026-11-30,7900.0,HVAC,Active
+CON-0415,M&G Real Estate,East Midlands,2022-02-01,2025-01-31,9100.0,HVAC,Active
+CON-0416,Custodian Reit,Wales,2023-01-01,2025-12-31,7200.0,Multi-service,Active
+CON-0417,Threadneedle Property,West Midlands,2023-01-01,2023-12-31,5500.0,Lift,Active
+CON-0418,Custodian REIT,West Midlands,2024-10-01,2025-09-30,8200.0,Multi-service,Active
+CON-0419,Custodian Reit,West Midlands,2025-09-01,2026-08-31,8900.0,Lift,Active
+CON-0420,M and G Real Estate,South West,2025-09-01,2026-08-31,8200.0,Fire,Active
+CON-0421,Realty Income Corporation,South West,2023-04-01,2025-03-31,10100.0,Lift,Active
+CON-0422,TH Real Estate,South West,2024-10-01,2025-09-30,8400.0,Fire,Cancelled
+CON-0423,Aviva Properties Ltd,Wales,2022-10-01,2024-09-30,11500.0,Lift,Active
+CON-0424,Custodian REIT,West Midlands,2025-11-01,2027-10-31,3700.0,Fire,Active
+CON-0425,TH Real Estate,South West,2024-09-01,2025-08-31,8500.0,Lift,Expired
+CON-0426,Realty Income Corporation,West Midlands,2022-02-01,2023-01-31,8000.0,Fire,Expired
+CON-0427,Aviva Properties Ltd,Wales,2024-04-01,2027-03-31,7600.0,Multi-service,Active
+CON-0428,aviva properties,West Midlands,2025-01-01,2025-12-31,10800.0,Lift,Active
+CON-0429,AVIVA PROPERTIES LTD,South West,2025-12-01,2026-11-30,10800.0,Lift,Active
+CON-0430,West Midlands Pension Fund,Wales,2022-05-01,2024-04-30,7200.0,HVAC,Active
+CON-0431,Custodian REIT,West Midlands,2025-10-01,2026-09-30,9200.0,Multi-service,Active
+CON-0432,aviva properties,North West,2023-06-01,2024-05-31,9700.0,Fire,Cancelled
+CON-0433,M and G Real Estate,North West,2022-12-01,2024-11-30,9100.0,HVAC,Active
+CON-0434,Aviva Properties Ltd,North West,2024-11-01,2027-10-31,6700.0,Lift,Active
+CON-0435,Mailbox REIT,East Midlands,2024-03-01,2027-02-28,14400.0,Fire,Active
+CON-0436,Nurton Developments,North West,2024-08-01,2027-07-31,8900.0,Lift,Active
+CON-0437,Hammerson PLC,East Midlands,2025-08-01,2026-07-31,8400.0,Multi-service,Cancelled
+CON-0438,M&G Real Estate,South West,2024-04-01,2025-03-31,7400.0,Lift,Active
+CON-0439,AVIVA PROPERTIES LTD,West Midlands,2024-12-01,2025-11-30,8700.0,Lift,Active
+CON-0440,Mailbox REIT,Wales,2022-08-01,2023-07-31,,HVAC,Active
+CON-0441,NFU Mutual,West Midlands,2023-11-01,2024-10-31,7300.0,HVAC,Active
+CON-0442,aviva properties,South West,2023-12-01,2026-11-30,6600.0,HVAC,Expired
+CON-0443,Aviva Properties Ltd,South West,2022-03-01,2025-02-28,7800.0,Fire,Active
+CON-0444,aviva properties,East Midlands,2024-02-01,2026-01-31,8200.0,Lift,Active
+CON-0445,LaSalle Investment Management,East Midlands,2023-05-01,2024-04-30,6000.0,Multi-service,Active
+CON-0446,aviva properties,Wales,2025-12-01,2028-11-30,6700.0,Lift,Active
+CON-0447,Aviva Properties Ltd,East Midlands,2023-04-01,2024-03-31,9800.0,HVAC,Expired
+CON-0448,M and G Real Estate,East Midlands,2023-04-01,2026-03-31,9800.0,Fire,Expired
+CON-0449,Hammerson PLC,West Midlands,2024-04-01,2025-03-31,7700.0,Multi-service,Active
+CON-0450,M and G Real Estate,West Midlands,2024-04-01,2027-03-31,12100.0,Lift,Active
+CON-0451,NFU Mutual,South West,2022-10-01,2023-09-30,9800.0,Fire,Active
+CON-0452,Union Investment Real Estate,Wales,2023-02-01,2024-01-31,10600.0,Multi-service,Active
+CON-0453,Union Investment Real Estate,West Midlands,2022-06-01,2025-05-31,12400.0,Lift,Active
+CON-0454,Custodian REIT,West Midlands,2024-10-01,2025-09-30,10600.0,Fire,Cancelled
+CON-0455,Custodian Reit,East Midlands,2024-03-01,2025-02-28,9400.0,Multi-service,Active
+CON-0456,Legal & General Capital,West Midlands,2023-01-01,2023-12-31,9100.0,Multi-service,Active
+CON-0457,Custodian REIT,West Midlands,2023-12-01,2024-11-30,9400.0,Lift,Active
+CON-0458,aviva properties,South West,2025-03-01,2026-02-28,9600.0,Fire,Active
+CON-0459,Stoford Developments,East Midlands,2022-01-01,2022-12-31,8900.0,Fire,Active
+CON-0460,Brindleyplace Estate Management,Wales,2025-09-01,2026-08-31,8800.0,Fire,Active
+CON-0461,Threadneedle Property,Wales,2022-11-01,2023-10-31,5700.0,Multi-service,Cancelled
+CON-0462,Legal & General Capital,North West,2025-12-01,2026-11-30,9700.0,Multi-service,Active
+CON-0463,Aviva Properties Ltd,East Midlands,2024-01-01,2025-12-31,7300.0,Fire,Expired
+CON-0464,Mailbox REIT,East Midlands,2023-10-01,2025-09-30,5500.0,Multi-service,Active
+CON-0465,TH Real Estate,North West,2024-08-01,2025-07-31,12600.0,Lift,Active
+CON-0466,Aviva Properties Ltd,Wales,2022-12-01,2023-11-30,9700.0,HVAC,Cancelled
+CON-0467,NFU Mutual,East Midlands,2023-04-01,2026-03-31,9700.0,Lift,Expired
+CON-0468,West Midlands Pension Fund,North West,2025-05-01,2026-04-30,9200.0,Multi-service,Active
+CON-0469,Hammerson PLC,West Midlands,2024-02-01,2025-01-31,10000.0,Lift,Active
+CON-0470,Hammerson PLC,South West,2024-09-01,2026-08-31,,Fire,Active
+CON-0471,Custodian Reit,East Midlands,2024-06-01,2027-05-31,3500.0,Fire,Expired
+CON-0472,Aviva Properties Ltd,South West,2025-11-01,2028-10-31,7200.0,Lift,Active
+CON-0473,M and G Real Estate,Wales,2022-02-01,2024-01-31,5900.0,Multi-service,Active
+CON-0474,Nurton Developments,North West,2024-03-01,2025-02-28,7900.0,Fire,Expired
+CON-0475,Custodian REIT,West Midlands,2024-05-01,2027-04-30,8500.0,Lift,Expired
+CON-0476,Aviva Properties Ltd,East Midlands,2025-12-01,2027-11-30,5200.0,Multi-service,Expired
+CON-0477,Brindleyplace Estate Management,Wales,2025-09-01,2026-08-31,7700.0,Fire,Active
+CON-0478,M&G Real Estate,North West,2022-06-01,2024-05-31,9100.0,Lift,Active
+CON-0479,Patrizia AG,South West,2024-06-01,2026-05-31,6300.0,Lift,Expired
+CON-0480,Threadneedle Property,West Midlands,2024-11-01,2025-10-31,6900.0,Lift,Active
+CON-0481,Hammerson PLC,West Midlands,2024-02-01,2025-01-31,3900.0,Fire,Cancelled
+CON-0482,M&G Real Estate,South West,2025-08-01,2026-07-31,9200.0,HVAC,Active
+CON-0483,Brindleyplace Estate Management,West Midlands,2025-08-01,2026-07-31,7300.0,Multi-service,Active
+CON-0484,TH Real Estate,South West,2023-08-01,2024-07-31,7100.0,Fire,Active
+CON-0485,AVIVA PROPERTIES LTD,West Midlands,2024-02-01,2025-01-31,5000.0,Multi-service,Active
+CON-0486,aviva properties,West Midlands,2022-12-01,2023-11-30,10300.0,Multi-service,Expired
+CON-0487,Union Investment Real Estate,Wales,2023-06-01,2024-05-31,9700.0,HVAC,Expired
+CON-0488,Mailbox REIT,,2023-03-01,2024-02-29,8800.0,HVAC,Active
+CON-0489,Custodian Reit,North West,2025-11-01,2026-10-31,7000.0,HVAC,Active
+CON-0490,M and G Real Estate,East Midlands,2023-07-01,2024-06-30,5700.0,Lift,Active
+CON-0491,Patrizia AG,East Midlands,2022-09-01,2025-08-31,7100.0,Multi-service,Active
+CON-0492,AVIVA PROPERTIES LTD,East Midlands,2022-06-01,2023-05-31,9700.0,HVAC,Active
+CON-0493,Legal & General Capital,Wales,2023-10-01,2025-09-30,10600.0,HVAC,Active
+CON-0494,Brindleyplace Estate Management,East Midlands,2023-01-01,2024-12-31,8800.0,Fire,Active
+CON-0495,Patrizia AG,West Midlands,2025-08-01,2026-07-31,9600.0,HVAC,Cancelled
+CON-0496,Legal & General Capital,Wales,2025-05-01,2026-04-30,10400.0,Lift,Expired
+CON-0497,Nurton Developments,Wales,2025-04-01,2028-03-31,8600.0,Fire,Active
+CON-0498,M and G Real Estate,East Midlands,2023-04-01,2026-03-31,6200.0,Fire,Active
+CON-0499,AVIVA PROPERTIES LTD,Wales,2024-01-01,2024-12-31,7900.0,Fire,Active
+CON-0500,Brindleyplace Estate Management,North West,2025-09-01,2026-08-31,10500.0,Lift,Active
+CON-0501,Custodian Reit,Wales,2024-06-01,2025-05-31,10000.0,Multi-service,Active
+CON-0502,aviva properties,South West,2025-02-01,2027-01-31,10100.0,Lift,Active
+CON-0503,Hammerson PLC,Wales,2022-01-01,2022-12-31,11900.0,HVAC,Active
+CON-0504,Brindleyplace Estate Management,North West,2022-05-01,2023-04-30,7600.0,Fire,Cancelled
+CON-0505,M and G Real Estate,Wales,2022-06-01,2023-05-31,8900.0,Multi-service,Active
+CON-0506,West Midlands Pension Fund,South West,2025-11-01,2026-10-31,10200.0,Multi-service,Active
+CON-0507,Brindleyplace Estate Management,South West,2022-02-01,2025-01-31,5100.0,Fire,Active
+CON-0508,Stoford Developments,Wales,2025-10-01,2026-09-30,6200.0,Multi-service,Cancelled
+CON-0509,Custodian REIT,East Midlands,2024-10-01,2025-09-30,7900.0,HVAC,Active
+CON-0510,Nurton Developments,East Midlands,2023-06-01,2024-05-31,7400.0,Multi-service,Active
+CON-0511,Patrizia AG,Wales,2025-02-01,2027-01-31,6200.0,HVAC,Cancelled
+CON-0512,Threadneedle Property,North West,2023-07-01,2025-06-30,,Fire,Active
+CON-0513,West Midlands Pension Fund,South West,2022-09-01,2023-08-31,8100.0,Lift,Active
+CON-0514,Realty Income Corporation,North West,2023-07-01,2025-06-30,5200.0,Lift,Cancelled
+CON-0515,Union Investment Real Estate,Wales,2024-07-01,2025-06-30,8400.0,HVAC,Active
+CON-0516,M&G Real Estate,Wales,2022-05-01,2024-04-30,8800.0,Lift,Active
+CON-0517,Threadneedle Property,Wales,2022-05-01,2023-04-30,7900.0,Fire,Expired
+CON-0518,Realty Income Corporation,East Midlands,2023-11-01,2024-10-31,7300.0,HVAC,Cancelled
+CON-0519,Brindleyplace Estate Management,East Midlands,2025-07-01,2026-06-30,6200.0,Fire,Active
+CON-0520,NFU Mutual,West Midlands,2025-03-01,2028-02-29,6500.0,HVAC,Cancelled
+CON-0521,Hammerson PLC,Wales,2022-11-01,2025-10-31,11600.0,Lift,Active
+CON-0522,Aviva Properties Ltd,East Midlands,2023-07-01,2024-06-30,8900.0,HVAC,Active
+CON-0523,Realty Income Corporation,East Midlands,2025-06-01,2028-05-31,8300.0,Multi-service,Active
+CON-0524,AVIVA PROPERTIES LTD,East Midlands,2022-06-01,2023-05-31,10200.0,Lift,Expired
+CON-0525,M&G Real Estate,North West,2023-03-01,2026-02-28,10200.0,Multi-service,Active
+CON-0526,Realty Income Corporation,West Midlands,2025-01-01,2027-12-31,7600.0,HVAC,Cancelled
+CON-0527,Patrizia AG,West Midlands,2023-04-01,2026-03-31,,HVAC,Expired
+CON-0528,Brindleyplace Estate Management,East Midlands,2025-07-01,2026-06-30,9900.0,Lift,Cancelled
+CON-0529,Aviva Properties Ltd,East Midlands,2022-08-01,2023-07-31,9200.0,HVAC,Expired
+CON-0530,Brindleyplace Estate Management,South West,2022-07-01,2023-06-30,10600.0,HVAC,Active
+CON-0531,Warwick Science Park,Wales,2025-11-01,2026-10-31,6900.0,Multi-service,Expired
+CON-0532,Legal & General Capital,Wales,2022-12-01,2023-11-30,10400.0,HVAC,Cancelled
+CON-0533,Mailbox REIT,South West,2022-05-01,2023-04-30,8200.0,HVAC,Active
+CON-0534,Brindleyplace Estate Management,West Midlands,2025-03-01,2027-02-28,8500.0,Multi-service,Active
+CON-0535,Mailbox REIT,South West,2023-03-01,2024-02-29,9300.0,Lift,Cancelled
+CON-0536,Realty Income Corporation,East Midlands,2022-11-01,2025-10-31,9100.0,Multi-service,Active
+CON-0537,aviva properties,South West,2022-01-01,2022-12-31,7000.0,Lift,Cancelled
+CON-0538,NFU Mutual,East Midlands,2023-08-01,2024-07-31,7500.0,HVAC,Active
+CON-0539,Warwick Science Park,South West,2025-12-01,2026-11-30,11200.0,Multi-service,Active
+CON-0540,M&G Real Estate,West Midlands,2025-04-01,2026-03-31,8100.0,Lift,Active
+CON-0541,Threadneedle Property,East Midlands,2023-11-01,2026-10-31,9400.0,Multi-service,Cancelled
+CON-0542,Legal & General Capital,East Midlands,2023-01-01,2024-12-31,8000.0,HVAC,Active
+CON-0543,Nurton Developments,West Midlands,2023-09-01,2024-08-31,7900.0,Lift,Cancelled
+CON-0544,M and G Real Estate,North West,2022-07-01,2023-06-30,9100.0,Fire,Active
+CON-0545,TH Real Estate,South West,2023-12-01,2025-11-30,7800.0,Lift,Active
+CON-0546,Custodian Reit,South West,2025-02-01,2027-01-31,9400.0,HVAC,Active
+CON-0547,AVIVA PROPERTIES LTD,Wales,2022-08-01,2023-07-31,7900.0,Lift,Expired
+CON-0548,M&G Real Estate,South West,2023-02-01,2024-01-31,8900.0,HVAC,Active
+CON-0549,M and G Real Estate,Wales,2025-03-01,2028-02-29,3700.0,Multi-service,Active
+CON-0550,M&G Real Estate,West Midlands,2022-11-01,2024-10-31,10800.0,Multi-service,Active
+CON-0551,NFU Mutual,North West,2025-12-01,2026-11-30,7000.0,Fire,Active
+CON-0552,Custodian REIT,West Midlands,2025-06-01,2026-05-31,8500.0,Lift,Expired
+CON-0553,aviva properties,East Midlands,2024-01-01,2024-12-31,6800.0,HVAC,Active
+CON-0554,Custodian Reit,North West,2022-10-01,2023-09-30,7200.0,Lift,Cancelled
+CON-0555,Custodian REIT,East Midlands,2025-11-01,2026-10-31,8700.0,Fire,Active
+CON-0556,aviva properties,East Midlands,2023-10-01,2026-09-30,10000.0,Fire,Active
+CON-0557,AVIVA PROPERTIES LTD,South West,2024-10-01,2027-09-30,10300.0,Fire,Cancelled
+CON-0558,Custodian REIT,Wales,2023-03-01,2024-02-29,9900.0,HVAC,Active
+CON-0559,Hammerson PLC,Wales,2023-07-01,2025-06-30,9300.0,Multi-service,Active
+CON-0560,Stoford Developments,South West,2024-06-01,2025-05-31,10300.0,Lift,Expired
+CON-0561,M and G Real Estate,North West,2024-09-01,2025-08-31,6600.0,Multi-service,Active
+CON-0562,LaSalle Investment Management,South West,2024-02-01,2026-01-31,7000.0,HVAC,Active
+CON-0563,Aviva Properties Ltd,North West,2022-05-01,2023-04-30,9800.0,Lift,Cancelled
+CON-0564,Custodian Reit,Wales,2023-05-01,2024-04-30,7500.0,Multi-service,Active
+CON-0565,Aviva Properties Ltd,,2024-03-01,2026-02-28,7100.0,HVAC,Active
+CON-0566,TH Real Estate,Wales,2025-04-01,2026-03-31,6900.0,Multi-service,Cancelled
+CON-0567,Realty Income Corporation,Wales,2024-02-01,2025-01-31,6800.0,Lift,Cancelled
+CON-0568,Stoford Developments,West Midlands,2025-03-01,2026-02-28,7500.0,Lift,Active
+CON-0569,NFU Mutual,South West,2022-12-01,2023-11-30,6200.0,Fire,Active
+CON-0570,Aviva Properties Ltd,East Midlands,2022-01-01,2022-12-31,8400.0,Lift,Active
+CON-0571,Brindleyplace Estate Management,South West,2025-03-01,2028-02-29,5900.0,Fire,Expired
+CON-0572,Hammerson PLC,North West,2022-05-01,2025-04-30,7200.0,Multi-service,Active
+CON-0573,Brindleyplace Estate Management,North West,2024-05-01,2025-04-30,9000.0,HVAC,Expired
+CON-0574,Custodian REIT,North West,2022-04-01,2023-03-31,7200.0,Fire,Active
+CON-0575,aviva properties,West Midlands,2022-07-01,2023-06-30,5800.0,HVAC,Cancelled
+CON-0576,Aviva Properties Ltd,South West,2023-05-01,2024-04-30,10100.0,Fire,Active
+CON-0577,Brindleyplace Estate Management,East Midlands,2022-12-01,2024-11-30,10600.0,Fire,Active
+CON-0578,Patrizia AG,West Midlands,2025-11-01,2026-10-31,10200.0,Lift,Cancelled
+CON-0579,TH Real Estate,Wales,2022-11-01,2023-10-31,6600.0,Lift,Active
+CON-0580,TH Real Estate,East Midlands,2023-07-01,2026-06-30,5600.0,Fire,Active
+CON-0581,Custodian Reit,South West,2023-06-01,2025-05-31,7400.0,Fire,Active
+CON-0582,Brindleyplace Estate Management,Wales,2023-09-01,2025-08-31,10900.0,Multi-service,Active
+CON-0583,Brindleyplace Estate Management,West Midlands,2023-04-01,2026-03-31,7000.0,Multi-service,Active
+CON-0584,M&G Real Estate,South West,2024-01-01,2026-12-31,3900.0,Fire,Cancelled
+CON-0585,M and G Real Estate,Wales,2023-09-01,2025-08-31,6500.0,Lift,Active
+CON-0586,Custodian REIT,Wales,2023-04-01,2024-03-31,6700.0,Multi-service,Active
+CON-0587,Realty Income Corporation,South West,2022-03-01,2023-02-28,6800.0,Fire,Cancelled
+CON-0588,Custodian REIT,,2024-12-01,2025-11-30,7600.0,Lift,Active
+CON-0589,M and G Real Estate,South West,2024-09-01,2025-08-31,7400.0,Lift,Cancelled
+CON-0590,Stoford Developments,Wales,2022-04-01,2023-03-31,8500.0,Multi-service,Expired
+CON-0591,Brindleyplace Estate Management,North West,2022-03-01,2023-02-28,8900.0,Fire,Cancelled
+CON-0592,Aviva Properties Ltd,East Midlands,2023-01-01,2023-12-31,5500.0,Multi-service,Active
+CON-0593,LaSalle Investment Management,West Midlands,2022-03-01,2025-02-28,6100.0,HVAC,Active
+CON-0594,aviva properties,East Midlands,2025-01-01,2025-12-31,9100.0,Fire,Active
+CON-0595,Mailbox REIT,East Midlands,2023-06-01,2024-05-31,6500.0,Fire,Active
+CON-0596,TH Real Estate,Wales,2024-07-01,2025-06-30,8800.0,HVAC,Active
+CON-0597,Legal & General Capital,South West,2023-11-01,2026-10-31,12700.0,Lift,Cancelled
+CON-0598,Union Investment Real Estate,North West,2024-10-01,2025-09-30,6900.0,HVAC,Active
+CON-0599,Aviva Properties Ltd,South West,2025-06-01,2026-05-31,8500.0,Fire,Active
+CON-0600,Warwick Science Park,South West,2024-09-01,2026-08-31,6500.0,Multi-service,Expired
+CON-0601,Legal & General Capital,South West,2025-08-01,2026-07-31,7400.0,Lift,Expired
+CON-0602,Hammerson PLC,North West,2025-05-01,2026-04-30,10500.0,Lift,Active
+CON-0603,M&G Real Estate,South West,2025-09-01,2027-08-31,12100.0,Multi-service,Cancelled
+CON-0604,Custodian REIT,,2022-05-01,2024-04-30,8500.0,Multi-service,Active
+CON-0605,LaSalle Investment Management,,2024-01-01,2024-12-31,9200.0,Fire,Active
+CON-0606,M&G Real Estate,East Midlands,2023-06-01,2024-05-31,9000.0,Fire,Cancelled
+CON-0607,Aviva Properties Ltd,North West,2024-05-01,2026-04-30,12100.0,Fire,Active
+CON-0608,Union Investment Real Estate,West Midlands,2024-09-01,2026-08-31,7900.0,Lift,Active
+CON-0609,M and G Real Estate,East Midlands,2024-05-01,2025-04-30,8500.0,HVAC,Active
+CON-0610,Threadneedle Property,East Midlands,2024-09-01,2025-08-31,6100.0,Lift,Expired
+CON-0611,Legal & General Capital,East Midlands,2024-11-01,2027-10-31,8200.0,HVAC,Active
+CON-0612,aviva properties,West Midlands,2022-02-01,2025-01-31,7400.0,Multi-service,Active
+CON-0613,Nurton Developments,West Midlands,2022-05-01,2025-04-30,7300.0,Lift,Active
+CON-0614,Brindleyplace Estate Management,West Midlands,2024-11-01,2025-10-31,9000.0,Lift,Cancelled
+CON-0615,M and G Real Estate,South West,2022-01-01,2022-12-31,7100.0,HVAC,Active
+CON-0616,Legal & General Capital,South West,2023-02-01,2024-01-31,7200.0,HVAC,Active
+CON-0617,Threadneedle Property,East Midlands,2025-06-01,2026-05-31,5300.0,HVAC,Active
+CON-0618,Mailbox REIT,South West,2022-06-01,2023-05-31,6900.0,Multi-service,Active
+CON-0619,Realty Income Corporation,Wales,2022-08-01,2025-07-31,11000.0,Multi-service,Active
+CON-0620,TH Real Estate,Wales,2024-02-01,2025-01-31,8300.0,Fire,Cancelled
+CON-0621,AVIVA PROPERTIES LTD,North West,2023-07-01,2026-06-30,7200.0,Fire,Expired
+CON-0622,Hammerson PLC,West Midlands,2025-10-01,2028-09-30,11300.0,Multi-service,Cancelled
+CON-0623,Realty Income Corporation,West Midlands,2024-07-01,2027-06-30,6600.0,Lift,Cancelled
+CON-0624,M and G Real Estate,Wales,2025-02-01,2026-01-31,,HVAC,Active
+CON-0625,M and G Real Estate,West Midlands,2024-06-01,2027-05-31,7900.0,Multi-service,Active
+CON-0626,Mailbox REIT,North West,2024-04-01,2027-03-31,6700.0,Multi-service,Active
+CON-0627,AVIVA PROPERTIES LTD,South West,2024-10-01,2025-09-30,8500.0,Multi-service,Active
+CON-0628,aviva properties,North West,2022-11-01,2023-10-31,10600.0,Multi-service,Cancelled
+CON-0629,Brindleyplace Estate Management,East Midlands,2023-04-01,2024-03-31,8300.0,Lift,Expired
+CON-0630,Threadneedle Property,West Midlands,2023-08-01,2026-07-31,9500.0,Fire,Active
+CON-0631,NFU Mutual,Wales,2022-09-01,2023-08-31,10000.0,Fire,Active
+CON-0632,Threadneedle Property,South West,2024-09-01,2025-08-31,12500.0,HVAC,Active
+CON-0633,Legal & General Capital,North West,2022-07-01,2023-06-30,6600.0,HVAC,Active
+CON-0634,M and G Real Estate,South West,2022-01-01,2022-12-31,7300.0,HVAC,Active
+CON-0635,Hammerson PLC,West Midlands,2023-11-01,2024-10-31,8600.0,Fire,Active
+CON-0636,Realty Income Corporation,Wales,2023-06-01,2024-05-31,10500.0,HVAC,Cancelled
+CON-0637,aviva properties,Wales,2023-03-01,2024-02-29,11600.0,Multi-service,Cancelled
+CON-0638,Custodian Reit,South West,2024-07-01,2025-06-30,10200.0,Multi-service,Active
+CON-0639,M&G Real Estate,,2023-01-01,2025-12-31,9000.0,Multi-service,Expired
+CON-0640,Brindleyplace Estate Management,South West,2023-07-01,2024-06-30,9000.0,Fire,Active
+CON-0641,Aviva Properties Ltd,West Midlands,2022-04-01,2023-03-31,8300.0,HVAC,Active
+CON-0642,Legal & General Capital,North West,2022-09-01,2023-08-31,10900.0,HVAC,Active
+CON-0643,Brindleyplace Estate Management,North West,2024-12-01,2027-11-30,6800.0,Lift,Active
+CON-0644,Hammerson PLC,South West,2023-11-01,2024-10-31,9000.0,Fire,Cancelled
+CON-0645,AVIVA PROPERTIES LTD,West Midlands,2024-07-01,2025-06-30,9600.0,HVAC,Expired
+CON-0646,Brindleyplace Estate Management,West Midlands,2024-12-01,2025-11-30,9300.0,Multi-service,Active
+CON-0647,Custodian REIT,West Midlands,2023-01-01,2023-12-31,8500.0,Lift,Active
+CON-0648,Union Investment Real Estate,West Midlands,2023-07-01,2026-06-30,9100.0,HVAC,Cancelled
+CON-0649,AVIVA PROPERTIES LTD,East Midlands,2025-08-01,2027-07-31,9200.0,Lift,Active
+CON-0650,AVIVA PROPERTIES LTD,East Midlands,2023-05-01,2024-04-30,7800.0,Lift,Active
+CON-0651,Stoford Developments,East Midlands,2024-02-01,2025-01-31,8200.0,Multi-service,Active
+CON-0652,Aviva Properties Ltd,South West,2022-10-01,2024-09-30,9400.0,Lift,Active
+CON-0653,Stoford Developments,East Midlands,2023-04-01,2026-03-31,10500.0,Multi-service,Expired
+CON-0654,AVIVA PROPERTIES LTD,South West,2023-02-01,2024-01-31,7200.0,Fire,Expired
+CON-0655,Custodian REIT,North West,2023-07-01,2024-06-30,8800.0,HVAC,Active
+CON-0656,NFU Mutual,North West,2024-09-01,2027-08-31,9000.0,Lift,Cancelled
+CON-0657,aviva properties,West Midlands,2024-03-01,2027-02-28,10800.0,Fire,Active
+CON-0658,Custodian Reit,East Midlands,2023-11-01,2026-10-31,10700.0,HVAC,Active
+CON-0659,AVIVA PROPERTIES LTD,South West,2023-04-01,2024-03-31,6600.0,Fire,Active
+CON-0660,Brindleyplace Estate Management,North West,2023-03-01,2024-02-29,7600.0,Lift,Active
+CON-0661,M&G Real Estate,West Midlands,2025-04-01,2026-03-31,7500.0,Multi-service,Active
+CON-0662,Brindleyplace Estate Management,Wales,2023-10-01,2024-09-30,9300.0,Fire,Active
+CON-0663,TH Real Estate,East Midlands,2024-08-01,2027-07-31,10000.0,Lift,Active
+CON-0664,aviva properties,West Midlands,2023-08-01,2024-07-31,4400.0,HVAC,Active
+CON-0665,West Midlands Pension Fund,Wales,2025-10-01,2028-09-30,7900.0,Fire,Active
+CON-0666,aviva properties,North West,2025-08-01,2028-07-31,7900.0,Multi-service,Active
+CON-0667,Stoford Developments,West Midlands,2022-09-01,2023-08-31,9800.0,Multi-service,Expired
+CON-0668,Custodian REIT,West Midlands,2023-04-01,2024-03-31,8900.0,Multi-service,Active
+CON-0669,aviva properties,West Midlands,2022-04-01,2024-03-31,10300.0,Fire,Cancelled
+CON-0670,Nurton Developments,Wales,2023-09-01,2024-08-31,6100.0,Lift,Cancelled
+CON-0671,Brindleyplace Estate Management,South West,2022-07-01,2023-06-30,11000.0,Lift,Cancelled
+CON-0672,aviva properties,Wales,2023-08-01,2024-07-31,5300.0,Fire,Cancelled
+CON-0673,M and G Real Estate,West Midlands,2023-12-01,2024-11-30,10100.0,Lift,Expired
+CON-0674,Patrizia AG,South West,2023-11-01,2024-10-31,9000.0,Fire,Active
+CON-0675,Brindleyplace Estate Management,Wales,2024-12-01,2025-11-30,7100.0,HVAC,Active
+CON-0676,Custodian REIT,North West,2022-04-01,2024-03-31,8400.0,HVAC,Active
+CON-0677,Realty Income Corporation,East Midlands,2025-03-01,2026-02-28,6600.0,Fire,Expired
+CON-0678,TH Real Estate,Wales,2025-02-01,2027-01-31,9200.0,Lift,Active
+CON-0679,Patrizia AG,South West,2023-03-01,2024-02-29,8200.0,Multi-service,Active
+CON-0680,Warwick Science Park,East Midlands,2024-05-01,2027-04-30,7300.0,HVAC,Active
+CON-0681,Hammerson PLC,North West,2025-01-01,2025-12-31,7700.0,Fire,Active
+CON-0682,aviva properties,West Midlands,2022-06-01,2024-05-31,11300.0,HVAC,Active
+CON-0683,TH Real Estate,West Midlands,2024-05-01,2025-04-30,8400.0,Fire,Expired
+CON-0684,M&G Real Estate,West Midlands,2025-09-01,2026-08-31,9200.0,HVAC,Cancelled
+CON-0685,Mailbox REIT,South West,2024-09-01,2025-08-31,7000.0,Multi-service,Cancelled
+CON-0686,Legal & General Capital,Wales,2024-03-01,2025-02-28,9100.0,Lift,Active
+CON-0687,AVIVA PROPERTIES LTD,North West,2023-08-01,2024-07-31,7300.0,HVAC,Active
+CON-0688,Patrizia AG,Wales,2025-08-01,2026-07-31,9200.0,Lift,Active
+CON-0689,LaSalle Investment Management,North West,2025-08-01,2028-07-31,6500.0,Lift,Cancelled
+CON-0690,TH Real Estate,East Midlands,2024-07-01,2026-06-30,4800.0,Fire,Expired
+CON-0691,Brindleyplace Estate Management,East Midlands,2025-02-01,2026-01-31,10500.0,HVAC,Cancelled
+CON-0692,M&G Real Estate,East Midlands,2024-02-01,2027-01-31,6400.0,Lift,Active
+CON-0693,AVIVA PROPERTIES LTD,East Midlands,2022-10-01,2023-09-30,7500.0,HVAC,Expired
+CON-0694,Brindleyplace Estate Management,West Midlands,2025-03-01,2028-02-29,9300.0,Lift,Active
+CON-0695,AVIVA PROPERTIES LTD,Wales,2024-09-01,2025-08-31,6000.0,HVAC,Active
+CON-0696,Aviva Properties Ltd,West Midlands,2025-02-01,2026-01-31,10400.0,Multi-service,Active
+CON-0697,M&G Real Estate,West Midlands,2024-07-01,2026-06-30,6500.0,Multi-service,Active
+CON-0698,Warwick Science Park,West Midlands,2025-10-01,2026-09-30,7200.0,Multi-service,Active
+CON-0699,Custodian Reit,West Midlands,2022-01-01,2022-12-31,10900.0,Multi-service,Active
+CON-0700,Aviva Properties Ltd,North West,2025-01-01,2025-12-31,7900.0,Multi-service,Expired
+CON-0701,NFU Mutual,West Midlands,2022-07-01,2023-06-30,12400.0,Lift,Active
+CON-0702,Hammerson PLC,West Midlands,2022-01-01,2022-12-31,8500.0,Lift,Active
+CON-0703,Mailbox REIT,North West,2023-10-01,2024-09-30,6900.0,Lift,Cancelled
+CON-0704,TH Real Estate,Wales,2023-05-01,2026-04-30,11600.0,Multi-service,Expired
+CON-0705,M&G Real Estate,Wales,2022-01-01,2022-12-31,8100.0,Multi-service,Active
+CON-0706,Realty Income Corporation,North West,2023-12-01,2024-11-30,9900.0,HVAC,Active
+CON-0707,TH Real Estate,North West,2024-09-01,2026-08-31,9800.0,Multi-service,Active
+CON-0708,Stoford Developments,East Midlands,2024-05-01,2025-04-30,9800.0,HVAC,Active
+CON-0709,Aviva Properties Ltd,East Midlands,2024-12-01,2025-11-30,9000.0,Fire,Active
+CON-0710,Realty Income Corporation,South West,2022-06-01,2024-05-31,8000.0,HVAC,Active
+CON-0711,West Midlands Pension Fund,East Midlands,2024-03-01,2025-02-28,7800.0,Fire,Active
+CON-0712,aviva properties,Wales,2024-05-01,2027-04-30,7600.0,Fire,Active
+CON-0713,Aviva Properties Ltd,West Midlands,2025-02-01,2026-01-31,,Multi-service,Expired
+CON-0714,Custodian Reit,Wales,2024-05-01,2027-04-30,6700.0,Multi-service,Cancelled
+CON-0715,Aviva Properties Ltd,East Midlands,2022-01-01,2022-12-31,7400.0,Multi-service,Expired
+CON-0716,Stoford Developments,Wales,2023-10-01,2025-09-30,7600.0,Multi-service,Active
+CON-0717,Stoford Developments,North West,2022-11-01,2023-10-31,8300.0,HVAC,Active
+CON-0718,West Midlands Pension Fund,South West,2024-12-01,2025-11-30,11200.0,Multi-service,Active
+CON-0719,AVIVA PROPERTIES LTD,Wales,2022-06-01,2023-05-31,8300.0,Fire,Cancelled
+CON-0720,TH Real Estate,Wales,2023-03-01,2024-02-29,10400.0,Multi-service,Active
+CON-0721,AVIVA PROPERTIES LTD,North West,2024-03-01,2026-02-28,10400.0,Multi-service,Active
+CON-0722,Custodian REIT,South West,2022-04-01,2023-03-31,6000.0,Lift,Active
+CON-0723,AVIVA PROPERTIES LTD,Wales,2024-10-01,2025-09-30,5900.0,Fire,Active
+CON-0724,West Midlands Pension Fund,South West,2024-12-01,2025-11-30,11500.0,Fire,Active
+CON-0725,Nurton Developments,North West,2025-06-01,2027-05-31,7700.0,Lift,Active
+CON-0726,Realty Income Corporation,North West,2022-02-01,2023-01-31,7100.0,Multi-service,Active
+CON-0727,Patrizia AG,West Midlands,2024-11-01,2026-10-31,8200.0,Lift,Active
+CON-0728,Custodian REIT,North West,2022-11-01,2024-10-31,8400.0,HVAC,Active
+CON-0729,M&G Real Estate,East Midlands,2022-02-01,2023-01-31,4900.0,Lift,Expired
+CON-0730,AVIVA PROPERTIES LTD,North West,2025-11-01,2026-10-31,7400.0,Fire,Active
+CON-0731,Threadneedle Property,South West,2022-01-01,2024-12-31,7700.0,HVAC,Active
+CON-0732,AVIVA PROPERTIES LTD,West Midlands,2023-08-01,2025-07-31,8100.0,Multi-service,Active
+CON-0733,Custodian Reit,South West,2023-08-01,2025-07-31,6800.0,Multi-service,Active
+CON-0734,Union Investment Real Estate,Wales,2025-07-01,2026-06-30,6700.0,HVAC,Active
+CON-0735,Aviva Properties Ltd,West Midlands,2025-06-01,2026-05-31,9800.0,Lift,Active
+CON-0736,aviva properties,East Midlands,2025-12-01,2026-11-30,6800.0,Multi-service,Active
+CON-0737,NFU Mutual,West Midlands,2024-04-01,2027-03-31,8100.0,Lift,Expired
+CON-0738,Hammerson PLC,East Midlands,2024-05-01,2025-04-30,5000.0,Multi-service,Active
+CON-0739,AVIVA PROPERTIES LTD,North West,2024-08-01,2025-07-31,9800.0,Fire,Active
+CON-0740,Brindleyplace Estate Management,North West,2025-10-01,2028-09-30,10000.0,Fire,Active
+CON-0741,Custodian REIT,South West,2022-12-01,2023-11-30,8600.0,Multi-service,Active
+CON-0742,aviva properties,Wales,2025-09-01,2026-08-31,8700.0,Lift,Active
+CON-0743,Custodian Reit,North West,2025-07-01,2026-06-30,10300.0,Fire,Cancelled
+CON-0744,Custodian REIT,East Midlands,2022-01-01,2022-12-31,8100.0,Fire,Cancelled
+CON-0745,Brindleyplace Estate Management,East Midlands,2024-07-01,2025-06-30,5200.0,Fire,Active
+CON-0746,aviva properties,South West,2025-01-01,2025-12-31,9300.0,Lift,Active
+CON-0747,Custodian Reit,West Midlands,2025-04-01,2026-03-31,7600.0,Fire,Active
+CON-0748,Custodian REIT,South West,2025-10-01,2026-09-30,9300.0,Multi-service,Active
+CON-0749,Hammerson PLC,West Midlands,2023-06-01,2026-05-31,9200.0,Lift,Active
+CON-0750,TH Real Estate,South West,2023-06-01,2025-05-31,12100.0,Fire,Cancelled
+CON-0751,Custodian Reit,,2023-11-01,2024-10-31,9600.0,Fire,Cancelled
+CON-0752,Custodian Reit,North West,2025-09-01,2026-08-31,6900.0,Multi-service,Active
+CON-0753,aviva properties,East Midlands,2025-11-01,2027-10-31,8500.0,HVAC,Active
+CON-0754,Realty Income Corporation,Wales,2022-11-01,2023-10-31,7900.0,Multi-service,Cancelled
+CON-0755,Brindleyplace Estate Management,South West,2024-02-01,2026-01-31,7900.0,Lift,Active
+CON-0756,Brindleyplace Estate Management,North West,2024-05-01,2025-04-30,10700.0,Fire,Active
+CON-0757,LaSalle Investment Management,Wales,2022-12-01,2023-11-30,8400.0,Lift,Cancelled
+CON-0758,Brindleyplace Estate Management,East Midlands,2023-10-01,2024-09-30,6600.0,Lift,Active
+CON-0759,Mailbox REIT,West Midlands,2025-12-01,2026-11-30,9100.0,HVAC,Cancelled
+CON-0760,Brindleyplace Estate Management,South West,2024-05-01,2025-04-30,6300.0,HVAC,Active
+CON-0761,Realty Income Corporation,Wales,2025-08-01,2026-07-31,11100.0,HVAC,Active
+CON-0762,Hammerson PLC,West Midlands,2025-04-01,2026-03-31,11000.0,Fire,Active
+CON-0763,Mailbox REIT,East Midlands,2022-06-01,2024-05-31,8200.0,Lift,Expired
+CON-0764,West Midlands Pension Fund,East Midlands,2024-01-01,2025-12-31,6400.0,Multi-service,Active
+CON-0765,Union Investment Real Estate,North West,2024-01-01,2026-12-31,11000.0,Multi-service,Cancelled
+CON-0766,M&G Real Estate,South West,2024-12-01,2025-11-30,7300.0,HVAC,Expired
+CON-0767,Brindleyplace Estate Management,West Midlands,2024-02-01,2025-01-31,8300.0,Multi-service,Cancelled
+CON-0768,Brindleyplace Estate Management,,2024-10-01,2026-09-30,8100.0,Lift,Cancelled
+CON-0769,M and G Real Estate,East Midlands,2022-09-01,2024-08-31,10400.0,Fire,Cancelled
+CON-0770,M&G Real Estate,East Midlands,2025-02-01,2028-01-31,10000.0,Fire,Cancelled
+CON-0771,Realty Income Corporation,West Midlands,2025-10-01,2026-09-30,9700.0,Lift,Expired
+CON-0772,NFU Mutual,Wales,2025-12-01,2026-11-30,9300.0,Multi-service,Expired
+CON-0773,Mailbox REIT,South West,2023-03-01,2025-02-28,10000.0,Fire,Active
+CON-0774,LaSalle Investment Management,Wales,2025-06-01,2026-05-31,10200.0,Lift,Active
+CON-0775,Aviva Properties Ltd,North West,2025-05-01,2028-04-30,8400.0,Multi-service,Expired
+CON-0776,Patrizia AG,South West,2024-10-01,2025-09-30,9700.0,HVAC,Active
+CON-0777,aviva properties,North West,2023-06-01,2025-05-31,8400.0,Fire,Cancelled
+CON-0778,aviva properties,East Midlands,2025-02-01,2026-01-31,6500.0,Multi-service,Active
+CON-0779,LaSalle Investment Management,East Midlands,2024-02-01,2025-01-31,8500.0,Multi-service,Active
+CON-0780,West Midlands Pension Fund,Wales,2025-06-01,2027-05-31,8000.0,Multi-service,Active
+CON-0781,Brindleyplace Estate Management,South West,2023-02-01,2026-01-31,10400.0,Fire,Active
+CON-0782,Nurton Developments,South West,2024-09-01,2027-08-31,5500.0,HVAC,Active
+CON-0783,Threadneedle Property,South West,2022-04-01,2023-03-31,7700.0,Lift,Cancelled
+CON-0784,Mailbox REIT,Wales,2024-12-01,2026-11-30,9400.0,Fire,Cancelled
+CON-0785,Hammerson PLC,South West,2024-08-01,2026-07-31,9800.0,Fire,Active
+CON-0786,Stoford Developments,West Midlands,2022-07-01,2023-06-30,9100.0,Fire,Cancelled
+CON-0787,NFU Mutual,North West,2025-07-01,2027-06-30,6400.0,Multi-service,Expired
+CON-0788,M&G Real Estate,East Midlands,2023-04-01,2025-03-31,10700.0,Multi-service,Active
+CON-0789,Brindleyplace Estate Management,West Midlands,2022-12-01,2025-11-30,8400.0,Lift,Cancelled
+CON-0790,AVIVA PROPERTIES LTD,West Midlands,2022-04-01,2023-03-31,10800.0,HVAC,Cancelled
+CON-0791,AVIVA PROPERTIES LTD,West Midlands,2025-04-01,2026-03-31,10000.0,Multi-service,Expired
+CON-0792,Custodian REIT,Wales,2024-02-01,2027-01-31,4700.0,Multi-service,Cancelled
+CON-0793,Hammerson PLC,North West,2024-06-01,2027-05-31,6400.0,Multi-service,Cancelled
+CON-0794,Hammerson PLC,West Midlands,2024-10-01,2025-09-30,6300.0,HVAC,Expired
+CON-0795,Aviva Properties Ltd,North West,2022-07-01,2025-06-30,7300.0,HVAC,Active
+CON-0796,Aviva Properties Ltd,East Midlands,2023-08-01,2026-07-31,4300.0,Multi-service,Cancelled
+CON-0797,Warwick Science Park,North West,2024-03-01,2025-02-28,9500.0,Lift,Active
+CON-0798,West Midlands Pension Fund,South West,2023-05-01,2024-04-30,8600.0,Lift,Expired
+CON-0799,West Midlands Pension Fund,South West,2022-04-01,2023-03-31,6600.0,Multi-service,Active
+CON-0800,AVIVA PROPERTIES LTD,North West,2025-12-01,2026-11-30,11300.0,Fire,Cancelled
+CON-0801,Hammerson PLC,South West,2024-04-01,2027-03-31,10600.0,Multi-service,Expired
+CON-0802,Hammerson PLC,East Midlands,2022-11-01,2023-10-31,7800.0,Multi-service,Active
+CON-0803,West Midlands Pension Fund,East Midlands,2022-06-01,2023-05-31,12100.0,HVAC,Cancelled
+CON-0804,Realty Income Corporation,North West,2024-04-01,2025-03-31,6800.0,Lift,Active
+CON-0805,LaSalle Investment Management,South West,2022-05-01,2023-04-30,8800.0,Multi-service,Active
+CON-0806,AVIVA PROPERTIES LTD,South West,2023-04-01,2025-03-31,8300.0,Fire,Active
+CON-0807,Realty Income Corporation,East Midlands,2024-02-01,2025-01-31,9800.0,Multi-service,Expired
+CON-0808,aviva properties,West Midlands,2025-08-01,2028-07-31,7100.0,HVAC,Active
+CON-0809,Warwick Science Park,North West,2023-02-01,2024-01-31,9200.0,Fire,Active
+CON-0810,Mailbox REIT,West Midlands,2025-06-01,2026-05-31,6500.0,Multi-service,Active
+CON-0811,Aviva Properties Ltd,East Midlands,2024-11-01,2025-10-31,6900.0,Lift,Cancelled
+CON-0812,Threadneedle Property,South West,2022-10-01,2024-09-30,5900.0,HVAC,Active
+CON-0813,Hammerson PLC,Wales,2024-12-01,2027-11-30,10000.0,Fire,Expired
+CON-0814,LaSalle Investment Management,Wales,2025-02-01,2027-01-31,7300.0,Fire,Cancelled
+CON-0815,Patrizia AG,Wales,2025-12-01,2027-11-30,12000.0,Lift,Active
+CON-0816,aviva properties,Wales,2025-03-01,2026-02-28,8400.0,HVAC,Active
+CON-0817,Aviva Properties Ltd,West Midlands,2023-10-01,2026-09-30,5800.0,HVAC,Expired
+CON-0818,Threadneedle Property,South West,2024-12-01,2027-11-30,8400.0,Multi-service,Cancelled
+CON-0819,M and G Real Estate,South West,2025-12-01,2026-11-30,7500.0,Fire,Active
+CON-0820,Custodian REIT,Wales,2025-01-01,2025-12-31,7700.0,Multi-service,Cancelled
+CON-0821,Custodian REIT,South West,2024-08-01,2026-07-31,9300.0,Multi-service,Active
+CON-0822,AVIVA PROPERTIES LTD,North West,2022-04-01,2023-03-31,7600.0,Multi-service,Active
+CON-0823,Aviva Properties Ltd,West Midlands,2023-03-01,2025-02-28,6000.0,Lift,Cancelled
+CON-0824,Brindleyplace Estate Management,South West,2024-12-01,2026-11-30,10300.0,Fire,Expired
+CON-0825,Custodian Reit,East Midlands,2024-08-01,2026-07-31,7300.0,Lift,Expired
+CON-0826,Warwick Science Park,West Midlands,2022-03-01,2023-02-28,8900.0,Multi-service,Active
+CON-0827,aviva properties,Wales,2023-10-01,2026-09-30,9700.0,Fire,Cancelled
+CON-0828,Nurton Developments,East Midlands,2023-12-01,2024-11-30,6300.0,Fire,Cancelled
+CON-0829,Mailbox REIT,Wales,2023-06-01,2026-05-31,9800.0,Lift,Expired
+CON-0830,Custodian REIT,East Midlands,2023-06-01,2024-05-31,9800.0,Fire,Expired
+CON-0831,LaSalle Investment Management,Wales,2023-12-01,2024-11-30,10000.0,HVAC,Cancelled
+CON-0832,Custodian Reit,East Midlands,2023-05-01,2024-04-30,10200.0,HVAC,Active
+CON-0833,LaSalle Investment Management,Wales,2023-12-01,2024-11-30,6300.0,Lift,Expired
+CON-0834,Custodian Reit,Wales,2025-09-01,2027-08-31,9800.0,Fire,Cancelled
+CON-0835,Hammerson PLC,North West,2022-10-01,2023-09-30,6900.0,Fire,Active
+CON-0836,Aviva Properties Ltd,East Midlands,2025-05-01,2026-04-30,10200.0,HVAC,Active
+CON-0837,Custodian REIT,West Midlands,2023-04-01,2024-03-31,8000.0,HVAC,Active
+CON-0838,LaSalle Investment Management,South West,2022-10-01,2025-09-30,10700.0,Lift,Active
+CON-0839,aviva properties,South West,2022-07-01,2023-06-30,12900.0,Fire,Cancelled
+CON-0840,LaSalle Investment Management,,2023-07-01,2026-06-30,6800.0,Fire,Cancelled
+CON-0841,TH Real Estate,South West,2023-09-01,2024-08-31,,Multi-service,Expired
+CON-0842,Threadneedle Property,North West,2023-12-01,2024-11-30,7800.0,HVAC,Active
+CON-0843,TH Real Estate,West Midlands,2024-10-01,2025-09-30,7300.0,Multi-service,Active
+CON-0844,Brindleyplace Estate Management,South West,2024-04-01,2026-03-31,11200.0,Multi-service,Active
+CON-0845,Mailbox REIT,Wales,2025-12-01,2028-11-30,6900.0,Multi-service,Active
+CON-0846,Stoford Developments,Wales,2022-06-01,2023-05-31,7200.0,Fire,Expired
+CON-0847,Aviva Properties Ltd,Wales,2024-12-01,2025-11-30,9700.0,Multi-service,Expired
+CON-0848,Mailbox REIT,East Midlands,2022-06-01,2023-05-31,6800.0,Multi-service,Cancelled
+CON-0849,M and G Real Estate,West Midlands,2025-09-01,2026-08-31,10900.0,Lift,Active
+CON-0850,Aviva Properties Ltd,North West,2022-06-01,2023-05-31,12100.0,Fire,Cancelled
+CON-0851,Threadneedle Property,East Midlands,2023-05-01,2024-04-30,6600.0,Fire,Active
+CON-0852,Brindleyplace Estate Management,North West,2024-05-01,2025-04-30,12300.0,HVAC,Active
+CON-0853,TH Real Estate,Wales,2023-04-01,2024-03-31,8500.0,Lift,Expired
+CON-0854,Aviva Properties Ltd,Wales,2024-12-01,2025-11-30,,Fire,Expired
+CON-0855,TH Real Estate,West Midlands,2023-09-01,2025-08-31,7700.0,Multi-service,Active
+CON-0856,West Midlands Pension Fund,Wales,2023-09-01,2024-08-31,11100.0,Multi-service,Cancelled
+CON-0857,Legal & General Capital,North West,2025-03-01,2028-02-29,,HVAC,Active
+CON-0858,Custodian REIT,West Midlands,2024-01-01,2024-12-31,6400.0,Fire,Active
+CON-0859,Legal & General Capital,East Midlands,2025-01-01,2025-12-31,7700.0,Multi-service,Active
+CON-0860,AVIVA PROPERTIES LTD,,2022-09-01,2023-08-31,6200.0,Fire,Cancelled
+CON-0861,Union Investment Real Estate,Wales,2024-05-01,2026-04-30,11200.0,Lift,Active
+CON-0862,AVIVA PROPERTIES LTD,Wales,2024-09-01,2026-08-31,9700.0,Fire,Active
+CON-0863,Aviva Properties Ltd,West Midlands,2024-07-01,2025-06-30,2500.0,Lift,Active
+CON-0864,Aviva Properties Ltd,West Midlands,2023-11-01,2024-10-31,4900.0,Multi-service,Active
+CON-0865,Stoford Developments,Wales,2022-06-01,2023-05-31,10900.0,HVAC,Expired
+CON-0866,Custodian Reit,Wales,2023-08-01,2026-07-31,8200.0,Lift,Cancelled
+CON-0867,Brindleyplace Estate Management,South West,2023-08-01,2024-07-31,10900.0,Fire,Active
+CON-0868,Mailbox REIT,North West,2025-01-01,2027-12-31,6000.0,Multi-service,Active
+CON-0869,Hammerson PLC,South West,2023-05-01,2024-04-30,8800.0,Fire,Expired
+CON-0870,M and G Real Estate,East Midlands,2023-08-01,2025-07-31,9100.0,Lift,Active
+CON-0871,Union Investment Real Estate,East Midlands,2022-10-01,2025-09-30,8700.0,Multi-service,Cancelled
+CON-0872,TH Real Estate,West Midlands,2023-05-01,2025-04-30,14500.0,Fire,Cancelled
+CON-0873,Custodian Reit,East Midlands,2024-07-01,2025-06-30,5200.0,Lift,Active
+CON-0874,TH Real Estate,West Midlands,2022-01-01,2022-12-31,10600.0,HVAC,Active
+CON-0875,LaSalle Investment Management,South West,2025-06-01,2026-05-31,11400.0,HVAC,Expired
+CON-0876,LaSalle Investment Management,North West,2022-08-01,2024-07-31,6600.0,HVAC,Cancelled
+CON-0877,TH Real Estate,West Midlands,2024-09-01,2027-08-31,9000.0,Lift,Active
+CON-0878,Brindleyplace Estate Management,Wales,2022-10-01,2025-09-30,7800.0,Lift,Active
+CON-0879,Aviva Properties Ltd,Wales,2024-07-01,2025-06-30,9900.0,HVAC,Active
+CON-0880,AVIVA PROPERTIES LTD,Wales,2023-08-01,2025-07-31,7400.0,HVAC,Cancelled
+CON-0881,Legal & General Capital,East Midlands,2023-05-01,2024-04-30,11200.0,Lift,Expired
+CON-0882,AVIVA PROPERTIES LTD,Wales,2025-05-01,2028-04-30,6900.0,Lift,Cancelled
+CON-0883,M and G Real Estate,West Midlands,2024-07-01,2025-06-30,7100.0,Lift,Active
+CON-0884,NFU Mutual,East Midlands,2022-11-01,2023-10-31,8000.0,Fire,Active
+CON-0885,Custodian Reit,West Midlands,2025-01-01,2025-12-31,6900.0,Fire,Expired
+CON-0886,aviva properties,East Midlands,2023-10-01,2024-09-30,8500.0,Multi-service,Cancelled
+CON-0887,aviva properties,East Midlands,2024-09-01,2027-08-31,6000.0,HVAC,Active
+CON-0888,aviva properties,South West,2025-05-01,2026-04-30,12100.0,HVAC,Active
+CON-0889,Stoford Developments,East Midlands,2025-03-01,2028-02-29,7800.0,Multi-service,Expired
+CON-0890,Legal & General Capital,West Midlands,2025-02-01,2028-01-31,7800.0,HVAC,Active
+CON-0891,Brindleyplace Estate Management,West Midlands,2022-10-01,2023-09-30,8300.0,Fire,Active
+CON-0892,aviva properties,,2025-04-01,2026-03-31,10000.0,Multi-service,Active
+CON-0893,M and G Real Estate,West Midlands,2025-05-01,2028-04-30,9700.0,Multi-service,Active
+CON-0894,Stoford Developments,West Midlands,2022-06-01,2024-05-31,7600.0,Lift,Expired
+CON-0895,Mailbox REIT,South West,2022-06-01,2024-05-31,8700.0,Lift,Cancelled
+CON-0896,Aviva Properties Ltd,,2022-11-01,2024-10-31,10400.0,Lift,Expired
+CON-0897,aviva properties,South West,2025-11-01,2026-10-31,7600.0,HVAC,Active
+CON-0898,Brindleyplace Estate Management,South West,2024-09-01,2025-08-31,7100.0,Multi-service,Cancelled
+CON-0899,Aviva Properties Ltd,Wales,2023-10-01,2025-09-30,7800.0,HVAC,Active
+CON-0900,Threadneedle Property,North West,2022-07-01,2025-06-30,8700.0,Multi-service,Active
+CON-0901,Warwick Science Park,West Midlands,2022-08-01,2023-07-31,9100.0,Lift,Active
+CON-0902,Aviva Properties Ltd,West Midlands,2025-11-01,2026-10-31,5600.0,Lift,Cancelled
+CON-0903,M&G Real Estate,North West,2022-09-01,2024-08-31,8500.0,Multi-service,Active
+CON-0904,Mailbox REIT,East Midlands,2025-03-01,2026-02-28,9000.0,Multi-service,Cancelled
+CON-0905,Stoford Developments,West Midlands,2024-04-01,2025-03-31,9900.0,HVAC,Expired
+CON-0906,AVIVA PROPERTIES LTD,East Midlands,2024-03-01,2025-02-28,7500.0,HVAC,Active
+CON-0907,Legal & General Capital,West Midlands,2024-04-01,2027-03-31,7300.0,Fire,Active
+CON-0908,Patrizia AG,North West,2025-05-01,2026-04-30,8600.0,Lift,Active
+CON-0909,M&G Real Estate,North West,2025-03-01,2027-02-28,8400.0,Fire,Active
+CON-0910,TH Real Estate,Wales,2024-02-01,2025-01-31,8700.0,Fire,Expired
+CON-0911,Custodian REIT,South West,2022-11-01,2023-10-31,7100.0,Lift,Active
+CON-0912,Custodian Reit,North West,2023-03-01,2024-02-29,4500.0,Multi-service,Cancelled
+CON-0913,TH Real Estate,East Midlands,2024-10-01,2025-09-30,5800.0,Lift,Expired
+CON-0914,Brindleyplace Estate Management,Wales,2024-03-01,2027-02-28,11300.0,HVAC,Expired
+CON-0915,Custodian REIT,West Midlands,2023-09-01,2026-08-31,7200.0,Fire,Expired
+CON-0916,Hammerson PLC,Wales,2024-08-01,2025-07-31,6200.0,Lift,Active
+CON-0917,aviva properties,West Midlands,2023-04-01,2026-03-31,5200.0,HVAC,Active
+CON-0918,Aviva Properties Ltd,South West,2023-06-01,2024-05-31,8500.0,Multi-service,Active
+CON-0919,Legal & General Capital,North West,2023-10-01,2025-09-30,12000.0,Fire,Active
+CON-0920,Stoford Developments,East Midlands,2022-10-01,2023-09-30,5300.0,HVAC,Active
+CON-0921,Warwick Science Park,South West,2022-08-01,2023-07-31,7800.0,Lift,Expired
+CON-0922,Union Investment Real Estate,North West,2023-12-01,2024-11-30,7100.0,Multi-service,Active
+CON-0923,Custodian Reit,West Midlands,2022-09-01,2023-08-31,8000.0,Fire,Active
+CON-0924,Threadneedle Property,East Midlands,2023-10-01,2024-09-30,7800.0,Lift,Expired
+CON-0925,Legal & General Capital,East Midlands,2023-04-01,2024-03-31,4700.0,Fire,Expired
+CON-0926,Realty Income Corporation,East Midlands,2025-12-01,2026-11-30,7000.0,Fire,Expired
+CON-0927,aviva properties,West Midlands,2024-06-01,2025-05-31,9300.0,Lift,Active
+CON-0928,M and G Real Estate,South West,2022-04-01,2023-03-31,6900.0,Fire,Active
+CON-0929,Mailbox REIT,Wales,2023-06-01,2024-05-31,8900.0,Multi-service,Cancelled
+CON-0930,Mailbox REIT,West Midlands,2022-06-01,2024-05-31,6600.0,Fire,Active
+CON-0931,Mailbox REIT,West Midlands,2024-05-01,2025-04-30,7400.0,Multi-service,Expired
+CON-0932,M&G Real Estate,East Midlands,2025-01-01,2025-12-31,10100.0,HVAC,Active
+CON-0933,West Midlands Pension Fund,North West,2023-01-01,2025-12-31,6500.0,Lift,Cancelled
+CON-0934,NFU Mutual,West Midlands,2025-12-01,2028-11-30,6800.0,Multi-service,Cancelled
+CON-0935,Legal & General Capital,North West,2023-11-01,2026-10-31,14600.0,HVAC,Cancelled
+CON-0936,Warwick Science Park,Wales,2024-07-01,2025-06-30,6400.0,Lift,Cancelled
+CON-0937,Mailbox REIT,West Midlands,2022-03-01,2023-02-28,9800.0,Multi-service,Active
+CON-0938,Threadneedle Property,Wales,2023-06-01,2024-05-31,9300.0,Lift,Active
+CON-0939,Hammerson PLC,North West,2025-07-01,2027-06-30,5100.0,HVAC,Active
+CON-0940,Aviva Properties Ltd,Wales,2023-02-01,2024-01-31,8400.0,HVAC,Active
+CON-0941,Brindleyplace Estate Management,North West,2024-08-01,2025-07-31,9400.0,HVAC,Active
+CON-0942,Aviva Properties Ltd,South West,2024-08-01,2026-07-31,4300.0,Fire,Active
+CON-0943,West Midlands Pension Fund,East Midlands,2025-06-01,2028-05-31,6400.0,HVAC,Cancelled
+CON-0944,Custodian REIT,Wales,2023-06-01,2026-05-31,9600.0,Fire,Active
+CON-0945,aviva properties,North West,2024-06-01,2025-05-31,8300.0,Multi-service,Active
+CON-0946,Custodian Reit,West Midlands,2022-09-01,2023-08-31,7300.0,Lift,Active
+CON-0947,aviva properties,South West,2022-05-01,2023-04-30,8000.0,Fire,Active
+CON-0948,Hammerson PLC,South West,2023-10-01,2025-09-30,8900.0,HVAC,Active
+CON-0949,Threadneedle Property,East Midlands,2025-05-01,2027-04-30,10200.0,Fire,Active
+CON-0950,Custodian REIT,North West,2025-01-01,2025-12-31,10500.0,Lift,Expired
+CON-0951,Brindleyplace Estate Management,South West,2023-06-01,2024-05-31,10900.0,Multi-service,Cancelled
+CON-0952,M and G Real Estate,,2025-07-01,2028-06-30,7200.0,Lift,Cancelled
+CON-0953,M and G Real Estate,West Midlands,2023-03-01,2024-02-29,9000.0,Fire,Cancelled
+CON-0954,Aviva Properties Ltd,Wales,2022-03-01,2023-02-28,5400.0,Lift,Cancelled
+CON-0955,Custodian Reit,East Midlands,2024-02-01,2025-01-31,7900.0,Lift,Expired
+CON-0956,Aviva Properties Ltd,,2023-04-01,2025-03-31,7900.0,Multi-service,Active
+CON-0957,Brindleyplace Estate Management,East Midlands,2025-08-01,2026-07-31,7300.0,Multi-service,Active
+CON-0958,Aviva Properties Ltd,,2024-04-01,2025-03-31,8000.0,Fire,Active
+CON-0959,Union Investment Real Estate,North West,2025-05-01,2027-04-30,8700.0,Fire,Active
+CON-0960,TH Real Estate,South West,2022-10-01,2024-09-30,4400.0,HVAC,Active
+CON-0961,aviva properties,Wales,2023-02-01,2024-01-31,8000.0,Lift,Active
+CON-0962,M&G Real Estate,South West,2022-04-01,2023-03-31,9600.0,HVAC,Active
+CON-0963,Stoford Developments,Wales,2025-08-01,2026-07-31,8800.0,HVAC,Active
+CON-0964,NFU Mutual,South West,2024-03-01,2025-02-28,9900.0,Fire,Active
+CON-0965,Threadneedle Property,East Midlands,2024-09-01,2025-08-31,7900.0,Fire,Active
+CON-0966,Legal & General Capital,Wales,2024-08-01,2026-07-31,5100.0,Fire,Active
+CON-0967,aviva properties,North West,2025-01-01,2026-12-31,7200.0,Lift,Active
+CON-0968,Brindleyplace Estate Management,,2024-05-01,2026-04-30,12700.0,Multi-service,Active
+CON-0969,Aviva Properties Ltd,Wales,2023-03-01,2025-02-28,5400.0,HVAC,Active
+CON-0970,Stoford Developments,South West,2023-07-01,2026-06-30,5000.0,Multi-service,Active
+CON-0971,aviva properties,East Midlands,2022-03-01,2024-02-29,9700.0,Multi-service,Expired
+CON-0972,Custodian Reit,Wales,2025-08-01,2026-07-31,7900.0,Fire,Expired
+CON-0973,Legal & General Capital,Wales,2023-01-01,2023-12-31,8000.0,Fire,Active
+CON-0974,Realty Income Corporation,West Midlands,2023-11-01,2025-10-31,7300.0,Multi-service,Active
+CON-0975,Brindleyplace Estate Management,North West,2024-10-01,2025-09-30,9400.0,Multi-service,Active
+CON-0976,Warwick Science Park,West Midlands,2023-09-01,2024-08-31,7100.0,Fire,Expired
+CON-0977,Aviva Properties Ltd,Wales,2023-03-01,2026-02-28,6900.0,Lift,Active
+CON-0978,Legal & General Capital,Wales,2025-02-01,2026-01-31,8800.0,Fire,Active
+CON-0979,NFU Mutual,,2022-09-01,2025-08-31,6500.0,Lift,Active
+CON-0980,Brindleyplace Estate Management,Wales,2022-02-01,2023-01-31,11600.0,Lift,Active
+CON-0981,TH Real Estate,North West,2024-11-01,2027-10-31,9800.0,Fire,Cancelled
+CON-0982,M&G Real Estate,West Midlands,2025-03-01,2026-02-28,6000.0,Fire,Active
+CON-0983,NFU Mutual,East Midlands,2023-04-01,2026-03-31,5800.0,Fire,Cancelled
+CON-0984,Legal & General Capital,Wales,2023-09-01,2025-08-31,7700.0,Multi-service,Expired
+CON-0985,West Midlands Pension Fund,North West,2023-04-01,2025-03-31,10700.0,Multi-service,Expired
+CON-0986,Brindleyplace Estate Management,South West,2024-11-01,2025-10-31,8500.0,Multi-service,Active
+CON-0987,AVIVA PROPERTIES LTD,Wales,2023-01-01,2024-12-31,6900.0,HVAC,Cancelled
+CON-0988,M&G Real Estate,West Midlands,2025-03-01,2026-02-28,8100.0,Lift,Active
+CON-0989,AVIVA PROPERTIES LTD,West Midlands,2024-04-01,2025-03-31,2200.0,Lift,Active
+CON-0990,Mailbox REIT,Wales,2025-04-01,2026-03-31,4700.0,Lift,Expired
+CON-0991,Nurton Developments,South West,2024-01-01,2024-12-31,7700.0,Fire,Cancelled
+CON-0992,Legal & General Capital,West Midlands,2023-12-01,2026-11-30,11800.0,HVAC,Active
+CON-0993,Patrizia AG,Wales,2022-11-01,2024-10-31,4200.0,HVAC,Active
+CON-0994,LaSalle Investment Management,North West,2024-02-01,2026-01-31,5700.0,Lift,Active
+CON-0995,Hammerson PLC,South West,2025-12-01,2026-11-30,9600.0,Multi-service,Active
+CON-0996,Legal & General Capital,West Midlands,2024-03-01,2025-02-28,9000.0,Fire,Cancelled
+CON-0997,Custodian REIT,Wales,2023-06-01,2025-05-31,2700.0,HVAC,Expired
+CON-0998,Custodian Reit,North West,2024-08-01,2025-07-31,7800.0,Lift,Active
+CON-0999,Nurton Developments,East Midlands,2022-06-01,2025-05-31,9000.0,Lift,Active
+CON-1000,LaSalle Investment Management,North West,2022-02-01,2023-01-31,4400.0,Fire,Active
+CON-1001,Nurton Developments,,2023-06-01,2026-05-31,10500.0,HVAC,Active
+CON-1002,LaSalle Investment Management,East Midlands,2023-06-01,2025-05-31,8000.0,Multi-service,Expired
+CON-1003,Custodian REIT,East Midlands,2025-02-01,2027-01-31,7300.0,HVAC,Expired
+CON-1004,LaSalle Investment Management,Wales,2022-09-01,2023-08-31,8000.0,Fire,Active
+CON-1005,Hammerson PLC,Wales,2022-06-01,2023-05-31,11700.0,Fire,Active
+CON-1006,West Midlands Pension Fund,North West,2022-03-01,2025-02-28,8700.0,Lift,Active
+CON-1007,Mailbox REIT,North West,2023-05-01,2024-04-30,9100.0,HVAC,Active
+CON-1008,Custodian REIT,Wales,2024-03-01,2025-02-28,7100.0,Lift,Active
+CON-1009,TH Real Estate,North West,2025-07-01,2028-06-30,7900.0,Lift,Active
+CON-1010,aviva properties,South West,2022-11-01,2023-10-31,6000.0,Lift,Expired
+CON-1011,Nurton Developments,Wales,2022-08-01,2023-07-31,5300.0,HVAC,Expired
+CON-1012,Brindleyplace Estate Management,North West,2023-11-01,2024-10-31,11100.0,Fire,Cancelled
+CON-1013,Brindleyplace Estate Management,North West,2022-09-01,2023-08-31,6100.0,HVAC,Active
+CON-1014,Threadneedle Property,West Midlands,2024-06-01,2026-05-31,7900.0,Multi-service,Expired
+CON-1015,aviva properties,East Midlands,2025-04-01,2027-03-31,10000.0,HVAC,Cancelled
+CON-1016,M and G Real Estate,South West,2022-08-01,2023-07-31,10700.0,Lift,Active
+CON-1017,Custodian Reit,Wales,2025-09-01,2027-08-31,8500.0,HVAC,Cancelled
+CON-1018,Legal & General Capital,South West,2024-12-01,2025-11-30,10300.0,Lift,Active
+CON-1019,Mailbox REIT,West Midlands,2023-07-01,2024-06-30,7100.0,Lift,Expired
+CON-1020,Brindleyplace Estate Management,Wales,2025-08-01,2026-07-31,9500.0,Lift,Active
+CON-1021,Realty Income Corporation,East Midlands,2022-08-01,2023-07-31,,Fire,Active
+CON-1022,Legal & General Capital,Wales,2023-07-01,2024-06-30,10100.0,Fire,Active
+CON-1023,Hammerson PLC,West Midlands,2024-01-01,2024-12-31,9800.0,HVAC,Cancelled
+CON-1024,Aviva Properties Ltd,North West,2025-02-01,2028-01-31,11800.0,Fire,Active
+CON-1025,Realty Income Corporation,East Midlands,2024-03-01,2025-02-28,5300.0,Fire,Active
+CON-1026,Realty Income Corporation,West Midlands,2022-02-01,2023-01-31,6400.0,Fire,Active
+CON-1027,Legal & General Capital,South West,2022-01-01,2022-12-31,5100.0,Lift,Active
+CON-1028,Threadneedle Property,West Midlands,2024-07-01,2025-06-30,8600.0,HVAC,Expired
+CON-1029,LaSalle Investment Management,West Midlands,2022-10-01,2023-09-30,7600.0,Lift,Active
+CON-1030,Custodian REIT,Wales,2022-10-01,2025-09-30,7800.0,Fire,Cancelled
+CON-1031,Custodian Reit,South West,2023-07-01,2024-06-30,5100.0,Fire,Expired
+CON-1032,Union Investment Real Estate,Wales,2022-08-01,2024-07-31,10500.0,HVAC,Active
+CON-1033,Mailbox REIT,North West,2022-06-01,2023-05-31,7700.0,Lift,Active
+CON-1034,aviva properties,East Midlands,2024-06-01,2025-05-31,5900.0,Multi-service,Active
+CON-1035,Custodian REIT,North West,2025-06-01,2026-05-31,10200.0,Lift,Cancelled
+CON-1036,NFU Mutual,North West,2025-08-01,2028-07-31,8900.0,Lift,Active
+CON-1037,AVIVA PROPERTIES LTD,North West,2022-10-01,2023-09-30,7800.0,Lift,Active
+CON-1038,Threadneedle Property,West Midlands,2022-04-01,2023-03-31,8300.0,HVAC,Active
+CON-1039,LaSalle Investment Management,East Midlands,2022-05-01,2023-04-30,8100.0,Fire,Active
+CON-1040,Realty Income Corporation,East Midlands,2023-07-01,2024-06-30,9500.0,Lift,Cancelled
+CON-1041,M and G Real Estate,West Midlands,2023-05-01,2024-04-30,8700.0,Fire,Active
+CON-1042,Realty Income Corporation,West Midlands,2024-05-01,2027-04-30,6900.0,Multi-service,Expired
+CON-1043,Patrizia AG,East Midlands,2022-08-01,2025-07-31,10500.0,HVAC,Expired
+CON-1044,Custodian Reit,West Midlands,2025-01-01,2027-12-31,7400.0,Lift,Active
+CON-1045,Mailbox REIT,South West,2025-12-01,2026-11-30,7200.0,Lift,Active
+CON-1046,LaSalle Investment Management,South West,2025-10-01,2026-09-30,10900.0,Lift,Active
+CON-1047,Brindleyplace Estate Management,West Midlands,2024-07-01,2026-06-30,8200.0,Fire,Expired
+CON-1048,Custodian REIT,East Midlands,2023-01-01,2023-12-31,7900.0,Fire,Cancelled
+CON-1049,AVIVA PROPERTIES LTD,West Midlands,2024-04-01,2026-03-31,11300.0,Lift,Expired
+CON-1050,AVIVA PROPERTIES LTD,East Midlands,2023-12-01,2024-11-30,8900.0,Fire,Active
+CON-1051,M and G Real Estate,Wales,2024-07-01,2026-06-30,4400.0,HVAC,Active
+CON-1052,Realty Income Corporation,South West,2022-05-01,2025-04-30,9000.0,Lift,Expired
+CON-1053,Custodian Reit,Wales,2024-07-01,2025-06-30,5700.0,HVAC,Active
+CON-1054,Aviva Properties Ltd,North West,2023-05-01,2024-04-30,7900.0,Multi-service,Cancelled
+CON-1055,M and G Real Estate,North West,2024-02-01,2026-01-31,7800.0,Fire,Active
+CON-1056,aviva properties,North West,2025-08-01,2028-07-31,9300.0,Lift,Active
+CON-1057,Brindleyplace Estate Management,Wales,2025-08-01,2026-07-31,6700.0,Lift,Active
+CON-1058,AVIVA PROPERTIES LTD,North West,2025-03-01,2027-02-28,9000.0,Multi-service,Active
+CON-1059,Threadneedle Property,North West,2025-08-01,2026-07-31,,Lift,Active
+CON-1060,Hammerson PLC,South West,2025-03-01,2026-02-28,7300.0,HVAC,Expired
+CON-1061,Brindleyplace Estate Management,North West,2025-06-01,2026-05-31,8000.0,Fire,Cancelled
+CON-1062,aviva properties,North West,2025-10-01,2026-09-30,9000.0,Multi-service,Cancelled
+CON-1063,Custodian Reit,,2024-07-01,2026-06-30,9500.0,HVAC,Cancelled
+CON-1064,AVIVA PROPERTIES LTD,Wales,2025-01-01,2025-12-31,5500.0,HVAC,Active
+CON-1065,Mailbox REIT,East Midlands,2023-07-01,2024-06-30,9300.0,HVAC,Active
+CON-1066,aviva properties,North West,2024-12-01,2026-11-30,8900.0,Fire,Active
+CON-1067,aviva properties,North West,2023-03-01,2024-02-29,9500.0,Lift,Active
+CON-1068,AVIVA PROPERTIES LTD,West Midlands,2022-01-01,2022-12-31,8000.0,Lift,Active
+CON-1069,Mailbox REIT,North West,2024-08-01,2025-07-31,9000.0,HVAC,Active
+CON-1070,aviva properties,East Midlands,2023-10-01,2024-09-30,6900.0,Lift,Cancelled
+CON-1071,Patrizia AG,East Midlands,2025-07-01,2028-06-30,10500.0,Lift,Cancelled
+CON-1072,Brindleyplace Estate Management,North West,2025-04-01,2026-03-31,3200.0,HVAC,Cancelled
+CON-1073,Brindleyplace Estate Management,South West,2025-03-01,2027-02-28,10400.0,HVAC,Active
+CON-1074,Custodian REIT,North West,2024-06-01,2027-05-31,10000.0,Lift,Cancelled
+CON-1075,Aviva Properties Ltd,Wales,2022-10-01,2023-09-30,7200.0,Multi-service,Active
+CON-1076,Custodian Reit,South West,2025-03-01,2026-02-28,8600.0,Fire,Active
+CON-1077,aviva properties,North West,2024-03-01,2025-02-28,7400.0,Lift,Cancelled
+CON-1078,LaSalle Investment Management,West Midlands,2023-03-01,2024-02-29,7900.0,HVAC,Active
+CON-1079,West Midlands Pension Fund,North West,2024-02-01,2025-01-31,7300.0,Multi-service,Active
+CON-1080,aviva properties,East Midlands,2025-01-01,2025-12-31,9400.0,Multi-service,Expired
+CON-1081,Hammerson PLC,West Midlands,2022-01-01,2022-12-31,10500.0,HVAC,Expired
+CON-1082,LaSalle Investment Management,South West,2023-03-01,2025-02-28,12500.0,HVAC,Expired
+CON-1083,Brindleyplace Estate Management,East Midlands,2022-01-01,2022-12-31,11700.0,HVAC,Active
+CON-1084,AVIVA PROPERTIES LTD,Wales,2025-04-01,2026-03-31,12400.0,Fire,Active
+CON-1085,M&G Real Estate,South West,2024-10-01,2027-09-30,7500.0,Fire,Active
+CON-1086,aviva properties,South West,2023-12-01,2026-11-30,8900.0,Multi-service,Cancelled
+CON-1087,aviva properties,West Midlands,2023-06-01,2025-05-31,10200.0,Fire,Active
+CON-1088,AVIVA PROPERTIES LTD,South West,2024-12-01,2026-11-30,8600.0,Multi-service,Active
+CON-1089,aviva properties,West Midlands,2024-12-01,2026-11-30,9500.0,Fire,Active
+CON-1090,aviva properties,South West,2024-10-01,2026-09-30,5200.0,HVAC,Expired
+CON-1091,LaSalle Investment Management,South West,2023-12-01,2024-11-30,,HVAC,Cancelled
+CON-1092,Mailbox REIT,East Midlands,2025-04-01,2026-03-31,5400.0,Lift,Active
+CON-1093,Hammerson PLC,West Midlands,2023-07-01,2024-06-30,9600.0,Multi-service,Active
+CON-1094,TH Real Estate,North West,2022-08-01,2023-07-31,11100.0,HVAC,Cancelled
+CON-1095,Warwick Science Park,West Midlands,2025-11-01,2028-10-31,9500.0,Lift,Cancelled
+CON-1096,Realty Income Corporation,South West,2023-12-01,2024-11-30,6300.0,HVAC,Active
+CON-1097,aviva properties,West Midlands,2022-09-01,2024-08-31,,Fire,Active
+CON-1098,aviva properties,West Midlands,2024-04-01,2025-03-31,8400.0,Fire,Cancelled
+CON-1099,Mailbox REIT,Wales,2022-09-01,2025-08-31,6900.0,Lift,Active
+CON-1100,Stoford Developments,South West,2025-09-01,2026-08-31,8100.0,HVAC,Cancelled
+CON-1101,M&G Real Estate,West Midlands,2022-08-01,2023-07-31,5500.0,Multi-service,Cancelled
+CON-1102,LaSalle Investment Management,North West,2024-08-01,2026-07-31,7100.0,Fire,Active
+CON-1103,Custodian Reit,East Midlands,2024-01-01,2024-12-31,7000.0,Fire,Active
+CON-1104,NFU Mutual,West Midlands,2024-03-01,2025-02-28,4800.0,Multi-service,Cancelled
+CON-1105,Realty Income Corporation,South West,2025-05-01,2027-04-30,6700.0,HVAC,Expired
+CON-1106,M&G Real Estate,,2024-03-01,2027-02-28,8000.0,Lift,Active
+CON-1107,AVIVA PROPERTIES LTD,Wales,2024-04-01,2026-03-31,6300.0,Fire,Cancelled
+CON-1108,Patrizia AG,East Midlands,2023-03-01,2024-02-29,8300.0,Fire,Active
+CON-1109,Hammerson PLC,East Midlands,2023-04-01,2024-03-31,8300.0,Multi-service,Expired
+CON-1110,Custodian REIT,North West,2025-07-01,2026-06-30,8900.0,Lift,Active
+CON-1111,Threadneedle Property,North West,2022-02-01,2025-01-31,9300.0,Fire,Cancelled
+CON-1112,AVIVA PROPERTIES LTD,East Midlands,2024-09-01,2027-08-31,7800.0,Multi-service,Cancelled
+CON-1113,M&G Real Estate,Wales,2023-02-01,2024-01-31,10000.0,Lift,Cancelled
+CON-1114,Hammerson PLC,Wales,2024-08-01,2025-07-31,8100.0,Lift,Cancelled
+CON-1115,TH Real Estate,East Midlands,2023-04-01,2025-03-31,11200.0,HVAC,Active
+CON-1116,aviva properties,East Midlands,2022-04-01,2025-03-31,9400.0,HVAC,Active
+CON-1117,LaSalle Investment Management,South West,2023-10-01,2024-09-30,9400.0,Lift,Active
+CON-1118,Hammerson PLC,Wales,2023-04-01,2025-03-31,9900.0,Multi-service,Active
+CON-1119,AVIVA PROPERTIES LTD,West Midlands,2024-05-01,2027-04-30,7300.0,Lift,Cancelled
+CON-1120,aviva properties,Wales,2023-11-01,2025-10-31,8500.0,Lift,Expired
+CON-1121,Mailbox REIT,South West,2022-09-01,2024-08-31,7100.0,Multi-service,Active
+CON-1122,Aviva Properties Ltd,North West,2023-09-01,2026-08-31,7200.0,Lift,Expired
+CON-1123,Brindleyplace Estate Management,Wales,2024-04-01,2025-03-31,7200.0,Fire,Expired
+CON-1124,AVIVA PROPERTIES LTD,South West,2023-09-01,2026-08-31,7900.0,Multi-service,Active
+CON-1125,M and G Real Estate,South West,2025-09-01,2027-08-31,9200.0,Multi-service,Active
+CON-1126,M and G Real Estate,East Midlands,2023-01-01,2024-12-31,12200.0,Fire,Active
+CON-1127,Nurton Developments,North West,2023-01-01,2023-12-31,9500.0,Multi-service,Active
+CON-1128,Custodian Reit,East Midlands,2024-12-01,2025-11-30,11600.0,Lift,Cancelled
+CON-1129,LaSalle Investment Management,East Midlands,2024-09-01,2027-08-31,8400.0,Fire,Expired
+CON-1130,NFU Mutual,East Midlands,2025-08-01,2028-07-31,9200.0,Multi-service,Cancelled
+CON-1131,Realty Income Corporation,East Midlands,2023-09-01,2024-08-31,9100.0,Multi-service,Expired
+CON-1132,M and G Real Estate,West Midlands,2022-04-01,2023-03-31,8100.0,Multi-service,Active
+CON-1133,Custodian Reit,Wales,2024-06-01,2026-05-31,8500.0,HVAC,Cancelled
+CON-1134,Aviva Properties Ltd,West Midlands,2022-01-01,2022-12-31,7000.0,Fire,Active
+CON-1135,Brindleyplace Estate Management,North West,2022-05-01,2023-04-30,10900.0,Fire,Active
+CON-1136,Custodian REIT,North West,2022-10-01,2023-09-30,9800.0,Fire,Active
+CON-1137,Brindleyplace Estate Management,Wales,2025-05-01,2026-04-30,6800.0,HVAC,Expired
+CON-1138,Legal & General Capital,West Midlands,2024-12-01,2027-11-30,9900.0,Multi-service,Active
+CON-1139,M&G Real Estate,Wales,2024-08-01,2025-07-31,10700.0,Multi-service,Active
+CON-1140,Legal & General Capital,North West,2022-09-01,2023-08-31,7300.0,Fire,Expired
+CON-1141,Custodian REIT,West Midlands,2025-09-01,2028-08-31,5700.0,Lift,Expired
+CON-1142,NFU Mutual,North West,2023-12-01,2025-11-30,11000.0,Multi-service,Expired
+CON-1143,Custodian REIT,South West,2025-06-01,2028-05-31,5900.0,Multi-service,Expired
+CON-1144,Custodian Reit,East Midlands,2022-01-01,2023-12-31,9200.0,Multi-service,Cancelled
+CON-1145,aviva properties,East Midlands,2025-04-01,2026-03-31,7100.0,Fire,Expired
+CON-1146,Hammerson PLC,North West,2025-06-01,2027-05-31,7800.0,HVAC,Active
+CON-1147,Realty Income Corporation,West Midlands,2024-03-01,2025-02-28,14200.0,Fire,Active
+CON-1148,Aviva Properties Ltd,South West,2025-11-01,2028-10-31,7400.0,Lift,Active
+CON-1149,West Midlands Pension Fund,East Midlands,2024-06-01,2026-05-31,6000.0,Fire,Expired
+CON-1150,Realty Income Corporation,West Midlands,2025-10-01,2028-09-30,10200.0,Lift,Expired
+CON-1151,aviva properties,West Midlands,2024-12-01,2025-11-30,8600.0,Multi-service,Active
+CON-1152,Threadneedle Property,Wales,2022-11-01,2025-10-31,9900.0,Multi-service,Expired
+CON-1153,aviva properties,Wales,2023-05-01,2026-04-30,6900.0,Fire,Expired
+CON-1154,Custodian REIT,West Midlands,2024-02-01,2026-01-31,8100.0,Multi-service,Expired
+CON-1155,AVIVA PROPERTIES LTD,West Midlands,2025-03-01,2028-02-29,8100.0,Lift,Active
+CON-1156,Threadneedle Property,Wales,2025-08-01,2026-07-31,7900.0,Lift,Cancelled
+CON-1157,Hammerson PLC,Wales,2022-01-01,2022-12-31,9000.0,Lift,Expired
+CON-1158,Patrizia AG,North West,2022-03-01,2023-02-28,5600.0,Multi-service,Active
+CON-1159,Brindleyplace Estate Management,East Midlands,2024-07-01,2025-06-30,10100.0,Multi-service,Active
+CON-1160,TH Real Estate,South West,2025-06-01,2026-05-31,6500.0,Fire,Active
+CON-1161,Stoford Developments,South West,2024-10-01,2025-09-30,3800.0,HVAC,Expired
+CON-1162,Custodian Reit,West Midlands,2023-07-01,2024-06-30,11100.0,HVAC,Cancelled
+CON-1163,Custodian Reit,West Midlands,2022-08-01,2023-07-31,8300.0,Lift,Active
+CON-1164,West Midlands Pension Fund,West Midlands,2025-06-01,2026-05-31,10000.0,Multi-service,Expired
+CON-1165,M&G Real Estate,Wales,2025-09-01,2026-08-31,8900.0,Fire,Active
+CON-1166,Union Investment Real Estate,South West,2025-05-01,2028-04-30,7300.0,Fire,Active
+CON-1167,TH Real Estate,North West,2022-11-01,2023-10-31,9000.0,HVAC,Active
+CON-1168,Union Investment Real Estate,Wales,2023-10-01,2024-09-30,10000.0,Multi-service,Active
+CON-1169,aviva properties,East Midlands,2023-08-01,2024-07-31,9800.0,Fire,Expired
+CON-1170,Nurton Developments,South West,2023-09-01,2024-08-31,8900.0,Lift,Cancelled
+CON-1171,Patrizia AG,West Midlands,2024-01-01,2026-12-31,9900.0,Fire,Active
+CON-1172,Realty Income Corporation,Wales,2023-06-01,2026-05-31,9400.0,Multi-service,Active
+CON-1173,Hammerson PLC,West Midlands,2022-12-01,2025-11-30,9100.0,Fire,Active
+CON-1174,Threadneedle Property,Wales,2023-04-01,2026-03-31,9700.0,Fire,Active
+CON-1175,Custodian REIT,Wales,2025-10-01,2026-09-30,6600.0,Lift,Expired
+CON-1176,M&G Real Estate,West Midlands,2022-08-01,2023-07-31,8500.0,Fire,Active
+CON-1177,AVIVA PROPERTIES LTD,South West,2022-04-01,2023-03-31,7900.0,Fire,Cancelled
+CON-1178,Stoford Developments,East Midlands,2024-06-01,2025-05-31,9000.0,Lift,Cancelled
+CON-1179,AVIVA PROPERTIES LTD,South West,2025-11-01,2027-10-31,11300.0,Fire,Active
+CON-1180,LaSalle Investment Management,East Midlands,2024-05-01,2026-04-30,10200.0,Lift,Expired
+CON-1181,AVIVA PROPERTIES LTD,East Midlands,2025-01-01,2025-12-31,4900.0,Multi-service,Active
+CON-1182,aviva properties,East Midlands,2023-03-01,2024-02-29,7900.0,Fire,Expired
+CON-1183,West Midlands Pension Fund,North West,2023-07-01,2026-06-30,8400.0,Fire,Cancelled
+CON-1184,Nurton Developments,North West,2024-08-01,2025-07-31,7300.0,Multi-service,Active
+CON-1185,Mailbox REIT,Wales,2025-05-01,2026-04-30,8300.0,Lift,Expired
+CON-1186,Mailbox REIT,East Midlands,2024-04-01,2025-03-31,9100.0,HVAC,Active
+CON-1187,Realty Income Corporation,North West,2023-05-01,2024-04-30,11600.0,Multi-service,Expired
+CON-1188,Brindleyplace Estate Management,South West,2025-03-01,2028-02-29,11400.0,Multi-service,Active
+CON-1189,TH Real Estate,Wales,2023-06-01,2024-05-31,9900.0,Fire,Expired
+CON-1190,Custodian Reit,West Midlands,2024-10-01,2025-09-30,9600.0,HVAC,Cancelled
+CON-1191,AVIVA PROPERTIES LTD,East Midlands,2025-02-01,2026-01-31,9400.0,Fire,Active
+CON-1192,Brindleyplace Estate Management,Wales,2023-12-01,2024-11-30,10300.0,Lift,Cancelled
+CON-1193,aviva properties,Wales,2022-10-01,2025-09-30,7300.0,Fire,Active
+CON-1194,aviva properties,West Midlands,2022-11-01,2025-10-31,8300.0,HVAC,Active
+CON-1195,Hammerson PLC,West Midlands,2023-01-01,2023-12-31,5300.0,Lift,Active
+CON-1196,Brindleyplace Estate Management,West Midlands,2022-11-01,2023-10-31,8600.0,Fire,Active
+CON-1197,Realty Income Corporation,North West,2023-06-01,2026-05-31,7300.0,Multi-service,Active
+CON-1198,AVIVA PROPERTIES LTD,East Midlands,2024-01-01,2026-12-31,,Multi-service,Active
+CON-1199,Aviva Properties Ltd,Wales,2022-08-01,2023-07-31,8500.0,HVAC,Expired
+CON-1200,Aviva Properties Ltd,North West,2024-10-01,2025-09-30,7800.0,HVAC,Active
+CON-1201,Union Investment Real Estate,West Midlands,2023-03-01,2026-02-28,6900.0,Multi-service,Active
+CON-1202,Legal & General Capital,West Midlands,2022-08-01,2023-07-31,9300.0,Lift,Active
+CON-1203,Custodian Reit,North West,2025-04-01,2027-03-31,9600.0,Lift,Active
+CON-1204,aviva properties,North West,2025-09-01,2026-08-31,9600.0,Fire,Active
+CON-1205,West Midlands Pension Fund,Wales,2025-11-01,2027-10-31,9800.0,Fire,Cancelled
+CON-1206,Mailbox REIT,South West,2024-08-01,2025-07-31,9100.0,Multi-service,Active
+CON-1207,Aviva Properties Ltd,West Midlands,2022-12-01,2023-11-30,8500.0,HVAC,Cancelled
+CON-1208,aviva properties,Wales,2023-04-01,2024-03-31,,Lift,Active
+CON-1209,Brindleyplace Estate Management,North West,2025-07-01,2026-06-30,8800.0,Fire,Cancelled
+CON-1210,Hammerson PLC,Wales,2022-02-01,2023-01-31,7600.0,Lift,Active
+CON-1211,Stoford Developments,North West,2024-10-01,2025-09-30,5300.0,Multi-service,Active
+CON-1212,M and G Real Estate,South West,2022-08-01,2023-07-31,6200.0,Multi-service,Active
+CON-1213,LaSalle Investment Management,South West,2023-02-01,2024-01-31,9300.0,Lift,Active
+CON-1214,Legal & General Capital,West Midlands,2022-02-01,2023-01-31,4600.0,Fire,Active
+CON-1215,Brindleyplace Estate Management,South West,2023-03-01,2025-02-28,7600.0,HVAC,Active
+CON-1216,M and G Real Estate,North West,2022-11-01,2025-10-31,9600.0,HVAC,Active
+CON-1217,Aviva Properties Ltd,Wales,2022-06-01,2023-05-31,9700.0,Fire,Active
+CON-1218,Custodian REIT,South West,2023-01-01,2023-12-31,7100.0,Lift,Cancelled
+CON-1219,Threadneedle Property,West Midlands,2022-07-01,2025-06-30,7300.0,Fire,Active
+CON-1220,Union Investment Real Estate,East Midlands,2022-07-01,2024-06-30,10600.0,Multi-service,Expired
+CON-1221,Brindleyplace Estate Management,East Midlands,2022-08-01,2023-07-31,10700.0,Multi-service,Active
+CON-1222,Aviva Properties Ltd,West Midlands,2022-07-01,2024-06-30,8400.0,Multi-service,Cancelled
+CON-1223,Custodian REIT,West Midlands,2022-06-01,2025-05-31,10200.0,Multi-service,Active
+CON-1224,Legal & General Capital,South West,2024-12-01,2027-11-30,11300.0,HVAC,Expired
+CON-1225,Custodian REIT,South West,2024-10-01,2025-09-30,8300.0,Multi-service,Cancelled
+CON-1226,LaSalle Investment Management,West Midlands,2022-08-01,2025-07-31,10400.0,Fire,Active
+CON-1227,Aviva Properties Ltd,North West,2025-01-01,2025-12-31,10900.0,Multi-service,Active
+CON-1228,AVIVA PROPERTIES LTD,East Midlands,2024-06-01,2027-05-31,8800.0,Lift,Active
+CON-1229,NFU Mutual,Wales,2025-02-01,2026-01-31,9700.0,HVAC,Active
+CON-1230,aviva properties,Wales,2025-07-01,2026-06-30,6600.0,Fire,Active
+CON-1231,M&G Real Estate,Wales,2024-08-01,2025-07-31,9000.0,Multi-service,Cancelled
+CON-1232,M and G Real Estate,South West,2022-10-01,2024-09-30,9700.0,Lift,Active
+CON-1233,West Midlands Pension Fund,South West,2022-12-01,2025-11-30,10000.0,Multi-service,Active
+CON-1234,M and G Real Estate,South West,2023-02-01,2025-01-31,8000.0,Multi-service,Active
+CON-1235,Patrizia AG,West Midlands,2025-07-01,2027-06-30,8300.0,HVAC,Active
+CON-1236,Aviva Properties Ltd,East Midlands,2022-06-01,2024-05-31,6300.0,Multi-service,Active
+CON-1237,Patrizia AG,West Midlands,2022-03-01,2023-02-28,8000.0,Multi-service,Active
+CON-1238,Brindleyplace Estate Management,North West,2025-12-01,2028-11-30,8900.0,Fire,Active
+CON-1239,Hammerson PLC,Wales,2025-03-01,2026-02-28,9900.0,Multi-service,Active
+CON-1240,Aviva Properties Ltd,Wales,2023-07-01,2024-06-30,6500.0,Fire,Active
+CON-1241,Patrizia AG,Wales,2022-04-01,2023-03-31,7600.0,Lift,Active
+CON-1242,M and G Real Estate,North West,2023-04-01,2024-03-31,7200.0,Lift,Active
+CON-1243,aviva properties,East Midlands,2022-05-01,2024-04-30,6900.0,HVAC,Active
+CON-1244,AVIVA PROPERTIES LTD,West Midlands,2024-07-01,2025-06-30,8700.0,Multi-service,Active
+CON-1245,Union Investment Real Estate,North West,2025-06-01,2026-05-31,7200.0,Fire,Active
+CON-1246,Custodian REIT,North West,2023-02-01,2024-01-31,5500.0,Multi-service,Active
+CON-1247,Custodian REIT,North West,2025-02-01,2027-01-31,6500.0,Fire,Active
+CON-1248,aviva properties,North West,2022-08-01,2023-07-31,10100.0,Lift,Active
+CON-1249,Brindleyplace Estate Management,South West,2022-03-01,2023-02-28,9100.0,Fire,Active
+CON-1250,Aviva Properties Ltd,West Midlands,2025-10-01,2026-09-30,8900.0,HVAC,Active
+CON-1251,Threadneedle Property,Wales,2025-10-01,2027-09-30,9100.0,Multi-service,Active
+CON-1252,NFU Mutual,West Midlands,2023-05-01,2024-04-30,9400.0,HVAC,Active
+CON-1253,M&G Real Estate,Wales,2024-07-01,2025-06-30,11700.0,Lift,Active
+CON-1254,Union Investment Real Estate,East Midlands,2024-03-01,2025-02-28,8000.0,Lift,Expired
+CON-1255,West Midlands Pension Fund,South West,2023-04-01,2024-03-31,8100.0,Multi-service,Active
+CON-1256,TH Real Estate,West Midlands,2022-06-01,2023-05-31,4900.0,Multi-service,Active
+CON-1257,Realty Income Corporation,North West,2023-12-01,2024-11-30,6600.0,Lift,Active
+CON-1258,Hammerson PLC,East Midlands,2022-01-01,2022-12-31,9400.0,Lift,Active
+CON-1259,Custodian REIT,West Midlands,2024-03-01,2025-02-28,7800.0,Multi-service,Active
+CON-1260,Aviva Properties Ltd,East Midlands,2024-04-01,2026-03-31,9900.0,Multi-service,Cancelled
+CON-1261,AVIVA PROPERTIES LTD,North West,2023-12-01,2026-11-30,10000.0,Lift,Expired
+CON-1262,Nurton Developments,Wales,2025-06-01,2027-05-31,8500.0,HVAC,Active
+CON-1263,Legal & General Capital,North West,2023-09-01,2026-08-31,9900.0,HVAC,Active
+CON-1264,Mailbox REIT,South West,2025-05-01,2028-04-30,9500.0,Lift,Active
+CON-1265,Custodian Reit,North West,2024-11-01,2026-10-31,4200.0,Fire,Active
+CON-1266,M and G Real Estate,North West,2024-05-01,2026-04-30,7200.0,HVAC,Cancelled
+CON-1267,Brindleyplace Estate Management,South West,2025-10-01,2026-09-30,7900.0,HVAC,Expired
+CON-1268,aviva properties,North West,2022-05-01,2023-04-30,9900.0,Lift,Active
+CON-1269,AVIVA PROPERTIES LTD,North West,2022-05-01,2023-04-30,9200.0,Multi-service,Active
+CON-1270,Union Investment Real Estate,East Midlands,2023-12-01,2026-11-30,7900.0,Fire,Active
+CON-1271,NFU Mutual,West Midlands,2023-08-01,2024-07-31,8500.0,Fire,Active
+CON-1272,Union Investment Real Estate,Wales,2022-04-01,2025-03-31,8200.0,Multi-service,Cancelled
+CON-1273,Custodian REIT,West Midlands,2025-06-01,2026-05-31,5300.0,Fire,Cancelled
+CON-1274,Union Investment Real Estate,North West,2022-09-01,2023-08-31,7100.0,Lift,Expired
+CON-1275,AVIVA PROPERTIES LTD,North West,2024-09-01,2025-08-31,7500.0,Lift,Active
+CON-1276,AVIVA PROPERTIES LTD,East Midlands,2025-09-01,2026-08-31,9800.0,Multi-service,Active
+CON-1277,Aviva Properties Ltd,Wales,2023-11-01,2025-10-31,9200.0,Lift,Active
+CON-1278,Brindleyplace Estate Management,South West,2025-06-01,2026-05-31,7600.0,Multi-service,Active
+CON-1279,AVIVA PROPERTIES LTD,West Midlands,2022-05-01,2023-04-30,7500.0,HVAC,Active
+CON-1280,Patrizia AG,West Midlands,2023-11-01,2024-10-31,9200.0,HVAC,Cancelled
+CON-1281,aviva properties,West Midlands,2023-01-01,2023-12-31,9400.0,Fire,Active
+CON-1282,West Midlands Pension Fund,East Midlands,2023-03-01,2024-02-29,7500.0,HVAC,Active
+CON-1283,Patrizia AG,Wales,2025-10-01,2027-09-30,11500.0,Fire,Cancelled
+CON-1284,aviva properties,East Midlands,2025-12-01,2027-11-30,9300.0,Lift,Active
+CON-1285,Legal & General Capital,Wales,2025-04-01,2026-03-31,7900.0,HVAC,Cancelled
+CON-1286,Aviva Properties Ltd,West Midlands,2023-02-01,2024-01-31,7000.0,Lift,Active
+CON-1287,aviva properties,East Midlands,2024-11-01,2025-10-31,7100.0,Lift,Expired
+CON-1288,Hammerson PLC,South West,2025-05-01,2026-04-30,9000.0,HVAC,Cancelled
+CON-1289,aviva properties,West Midlands,2022-10-01,2023-09-30,9800.0,Fire,Active
+CON-1290,Threadneedle Property,South West,2024-06-01,2025-05-31,7500.0,HVAC,Active
+CON-1291,Brindleyplace Estate Management,East Midlands,2025-10-01,2026-09-30,8500.0,Multi-service,Active
+CON-1292,Hammerson PLC,East Midlands,2024-10-01,2027-09-30,8100.0,Fire,Cancelled
+CON-1293,M&G Real Estate,North West,2025-07-01,2028-06-30,8100.0,HVAC,Active
+CON-1294,LaSalle Investment Management,South West,2024-12-01,2025-11-30,8300.0,Fire,Expired
+CON-1295,aviva properties,South West,2022-07-01,2023-06-30,8200.0,HVAC,Active
+CON-1296,Threadneedle Property,West Midlands,2024-01-01,2024-12-31,8100.0,Lift,Expired
+CON-1297,Legal & General Capital,East Midlands,2025-08-01,2028-07-31,7700.0,Lift,Active
+CON-1298,Nurton Developments,West Midlands,2024-05-01,2025-04-30,8300.0,Multi-service,Cancelled
+CON-1299,Brindleyplace Estate Management,West Midlands,2024-02-01,2025-01-31,,Multi-service,Expired
+CON-1300,Realty Income Corporation,South West,2022-06-01,2024-05-31,8400.0,Fire,Cancelled
+CON-1301,aviva properties,East Midlands,2025-11-01,2028-10-31,9000.0,Lift,Active
+CON-1302,Mailbox REIT,Wales,2023-04-01,2024-03-31,8500.0,HVAC,Expired
+CON-1303,Nurton Developments,North West,2022-05-01,2023-04-30,10600.0,HVAC,Active
+CON-1304,Hammerson PLC,Wales,2025-08-01,2026-07-31,6900.0,Multi-service,Active
+CON-1305,TH Real Estate,Wales,2025-09-01,2026-08-31,9000.0,Fire,Expired
+CON-1306,Aviva Properties Ltd,West Midlands,2022-07-01,2025-06-30,7300.0,Fire,Active
+CON-1307,Aviva Properties Ltd,Wales,2022-07-01,2025-06-30,6300.0,Fire,Active
+CON-1308,NFU Mutual,East Midlands,2023-06-01,2024-05-31,,Lift,Active
+CON-1309,M and G Real Estate,North West,2023-12-01,2024-11-30,8900.0,Lift,Active
+CON-1310,aviva properties,East Midlands,2022-02-01,2024-01-31,6100.0,Lift,Active
+CON-1311,Mailbox REIT,North West,2025-02-01,2028-01-31,9400.0,Lift,Active
+CON-1312,NFU Mutual,East Midlands,2024-06-01,2027-05-31,7300.0,Multi-service,Active
+CON-1313,LaSalle Investment Management,West Midlands,2025-01-01,2027-12-31,9300.0,Fire,Expired
+CON-1314,Mailbox REIT,East Midlands,2024-05-01,2025-04-30,10400.0,Lift,Active
+CON-1315,Custodian REIT,West Midlands,2024-11-01,2025-10-31,6900.0,Lift,Expired
+CON-1316,Nurton Developments,East Midlands,2025-03-01,2026-02-28,9500.0,Lift,Cancelled
+CON-1317,M and G Real Estate,West Midlands,2025-12-01,2026-11-30,9700.0,Fire,Cancelled
+CON-1318,Custodian Reit,South West,2022-09-01,2023-08-31,13100.0,Fire,Cancelled
+CON-1319,Mailbox REIT,South West,2025-12-01,2028-11-30,3900.0,Fire,Expired
+CON-1320,LaSalle Investment Management,Wales,2023-11-01,2025-10-31,8400.0,HVAC,Cancelled
+CON-1321,Threadneedle Property,West Midlands,2024-08-01,2027-07-31,9800.0,Multi-service,Cancelled
+CON-1322,aviva properties,West Midlands,2025-01-01,2027-12-31,8900.0,Fire,Cancelled
+CON-1323,aviva properties,West Midlands,2022-11-01,2023-10-31,6500.0,Fire,Active
+CON-1324,Custodian Reit,South West,2023-01-01,2025-12-31,7200.0,Fire,Active
+CON-1325,aviva properties,North West,2022-07-01,2025-06-30,11600.0,Fire,Active
+CON-1326,Mailbox REIT,East Midlands,2023-03-01,2025-02-28,8800.0,Fire,Active
+CON-1327,Aviva Properties Ltd,Wales,2022-09-01,2023-08-31,4500.0,HVAC,Cancelled
+CON-1328,Union Investment Real Estate,East Midlands,2023-04-01,2024-03-31,6900.0,HVAC,Expired
+CON-1329,Nurton Developments,Wales,2022-10-01,2025-09-30,7700.0,Multi-service,Active
+CON-1330,aviva properties,West Midlands,2023-11-01,2024-10-31,8100.0,HVAC,Active
+CON-1331,Aviva Properties Ltd,South West,2024-11-01,2025-10-31,9000.0,Lift,Active
+CON-1332,West Midlands Pension Fund,North West,2025-05-01,2026-04-30,7200.0,HVAC,Cancelled
+CON-1333,M and G Real Estate,Wales,2023-01-01,2023-12-31,6200.0,Fire,Expired
+CON-1334,Realty Income Corporation,East Midlands,2023-12-01,2024-11-30,8500.0,Lift,Expired
+CON-1335,M and G Real Estate,North West,2023-01-01,2024-12-31,3900.0,HVAC,Cancelled
+CON-1336,Custodian REIT,North West,2025-08-01,2026-07-31,8800.0,HVAC,Expired
+CON-1337,Realty Income Corporation,East Midlands,2023-06-01,2024-05-31,6300.0,Fire,Active
+CON-1338,LaSalle Investment Management,North West,2024-11-01,2025-10-31,8400.0,HVAC,Expired
+CON-1339,Custodian REIT,West Midlands,2023-08-01,2026-07-31,10600.0,Multi-service,Active
+CON-1340,Brindleyplace Estate Management,West Midlands,2024-03-01,2025-02-28,10400.0,Multi-service,Active
+CON-1341,Custodian Reit,Wales,2023-08-01,2024-07-31,10300.0,Lift,Active
+CON-1342,aviva properties,South West,2024-06-01,2026-05-31,9100.0,Multi-service,Active
+CON-1343,Custodian REIT,West Midlands,2025-08-01,2026-07-31,9300.0,Lift,Expired
+CON-1344,Union Investment Real Estate,Wales,2025-11-01,2027-10-31,7400.0,Lift,Active
+CON-1345,Aviva Properties Ltd,East Midlands,2024-10-01,2025-09-30,,Fire,Active
+CON-1346,Brindleyplace Estate Management,North West,2025-02-01,2026-01-31,11100.0,Lift,Active
+CON-1347,M&G Real Estate,East Midlands,2022-04-01,2025-03-31,12400.0,Fire,Active
+CON-1348,Realty Income Corporation,East Midlands,2025-12-01,2026-11-30,6900.0,HVAC,Active
+CON-1349,Patrizia AG,South West,2022-10-01,2025-09-30,6700.0,Fire,Active
+CON-1350,Mailbox REIT,North West,2023-08-01,2026-07-31,8400.0,Fire,Cancelled
+CON-1351,Stoford Developments,Wales,2023-10-01,2024-09-30,7100.0,Multi-service,Cancelled
+CON-1352,Custodian Reit,East Midlands,2022-04-01,2025-03-31,7000.0,Lift,Cancelled
+CON-1353,Nurton Developments,North West,2025-08-01,2026-07-31,6700.0,Multi-service,Active
+CON-1354,Brindleyplace Estate Management,South West,2022-02-01,2025-01-31,8800.0,HVAC,Active
+CON-1355,M and G Real Estate,Wales,2023-06-01,2024-05-31,9400.0,Lift,Cancelled
+CON-1356,Hammerson PLC,South West,2024-03-01,2025-02-28,,Multi-service,Active
+CON-1357,Hammerson PLC,South West,2023-02-01,2024-01-31,9000.0,Fire,Active
+CON-1358,Aviva Properties Ltd,West Midlands,2024-04-01,2025-03-31,7500.0,Fire,Cancelled
+CON-1359,aviva properties,Wales,2025-06-01,2028-05-31,6500.0,HVAC,Expired
+CON-1360,Aviva Properties Ltd,East Midlands,2024-07-01,2025-06-30,9200.0,Lift,Cancelled
+CON-1361,Custodian REIT,North West,2023-05-01,2026-04-30,11400.0,Multi-service,Active
+CON-1362,Nurton Developments,Wales,2023-10-01,2024-09-30,7500.0,Multi-service,Active
+CON-1363,Custodian REIT,West Midlands,2024-04-01,2027-03-31,12400.0,Lift,Active
+CON-1364,Aviva Properties Ltd,Wales,2023-02-01,2026-01-31,8500.0,Multi-service,Active
+CON-1365,Hammerson PLC,South West,2022-10-01,2025-09-30,5400.0,HVAC,Active
+CON-1366,NFU Mutual,West Midlands,2023-04-01,2026-03-31,8700.0,HVAC,Active
+CON-1367,Threadneedle Property,South West,2024-12-01,2025-11-30,8900.0,Multi-service,Cancelled
+CON-1368,Realty Income Corporation,South West,2024-08-01,2026-07-31,4500.0,HVAC,Active
+CON-1369,Custodian Reit,,2025-08-01,2028-07-31,8800.0,Multi-service,Active
+CON-1370,AVIVA PROPERTIES LTD,Wales,2023-04-01,2025-03-31,5400.0,Fire,Active
+CON-1371,Warwick Science Park,North West,2023-01-01,2025-12-31,4800.0,Lift,Active
+CON-1372,Hammerson PLC,West Midlands,2023-02-01,2024-01-31,8600.0,Lift,Active
+CON-1373,Custodian Reit,West Midlands,2022-03-01,2024-02-29,9700.0,Fire,Active
+CON-1374,Brindleyplace Estate Management,East Midlands,2024-05-01,2025-04-30,10900.0,Fire,Cancelled
+CON-1375,AVIVA PROPERTIES LTD,West Midlands,2023-06-01,2024-05-31,9700.0,Lift,Cancelled
+CON-1376,aviva properties,West Midlands,2023-05-01,2025-04-30,8900.0,Multi-service,Expired
+CON-1377,TH Real Estate,Wales,2023-01-01,2023-12-31,10500.0,Fire,Expired
+CON-1378,Custodian REIT,East Midlands,2025-07-01,2028-06-30,8000.0,Lift,Active
+CON-1379,NFU Mutual,West Midlands,2025-08-01,2028-07-31,3300.0,HVAC,Active
+CON-1380,M&G Real Estate,West Midlands,2024-10-01,2026-09-30,3900.0,HVAC,Active
+CON-1381,TH Real Estate,South West,2022-06-01,2024-05-31,5500.0,Fire,Active
+CON-1382,Aviva Properties Ltd,West Midlands,2022-08-01,2023-07-31,7700.0,Multi-service,Active
+CON-1383,aviva properties,South West,2025-12-01,2026-11-30,12200.0,Lift,Active
+CON-1384,Threadneedle Property,East Midlands,2025-03-01,2026-02-28,9600.0,HVAC,Active
+CON-1385,M&G Real Estate,East Midlands,2022-08-01,2025-07-31,8000.0,Multi-service,Active
+CON-1386,AVIVA PROPERTIES LTD,Wales,2025-11-01,2027-10-31,9300.0,Multi-service,Active
+CON-1387,Threadneedle Property,Wales,2023-09-01,2024-08-31,7500.0,HVAC,Active
+CON-1388,M&G Real Estate,North West,2022-08-01,2023-07-31,9100.0,Lift,Expired
+CON-1389,Custodian REIT,North West,2022-04-01,2024-03-31,10700.0,Lift,Active
+CON-1390,Legal & General Capital,North West,2024-07-01,2025-06-30,,HVAC,Cancelled
+CON-1391,Brindleyplace Estate Management,South West,2023-03-01,2026-02-28,8700.0,Fire,Cancelled
+CON-1392,AVIVA PROPERTIES LTD,South West,2022-02-01,2024-01-31,10000.0,Multi-service,Active
+CON-1393,Custodian Reit,East Midlands,2022-06-01,2025-05-31,8300.0,HVAC,Active
+CON-1394,Custodian REIT,West Midlands,2025-06-01,2028-05-31,13000.0,Multi-service,Active
+CON-1395,Threadneedle Property,West Midlands,2024-06-01,2026-05-31,9200.0,Multi-service,Active
+CON-1396,Nurton Developments,Wales,2024-01-01,2026-12-31,10900.0,Multi-service,Active
+CON-1397,West Midlands Pension Fund,North West,2024-04-01,2026-03-31,6200.0,Lift,Expired
+CON-1398,Mailbox REIT,North West,2022-10-01,2024-09-30,7000.0,Multi-service,Active
+CON-1399,M and G Real Estate,Wales,2023-03-01,2024-02-29,6400.0,HVAC,Expired
+CON-1400,Brindleyplace Estate Management,Wales,2025-01-01,2026-12-31,8700.0,HVAC,Active
+CON-1401,LaSalle Investment Management,North West,2023-05-01,2026-04-30,9300.0,Fire,Active
+CON-1402,Stoford Developments,South West,2024-02-01,2025-01-31,4900.0,HVAC,Active
+CON-1403,Hammerson PLC,West Midlands,2022-11-01,2023-10-31,10500.0,Lift,Cancelled
+CON-1404,Aviva Properties Ltd,South West,2023-08-01,2026-07-31,3600.0,HVAC,Active
+CON-1405,Custodian Reit,West Midlands,2025-12-01,2026-11-30,12100.0,Multi-service,Active
+CON-1406,Legal & General Capital,East Midlands,2023-04-01,2025-03-31,6700.0,Fire,Cancelled
+CON-1407,LaSalle Investment Management,East Midlands,2023-11-01,2024-10-31,8300.0,HVAC,Cancelled
+CON-1408,Mailbox REIT,North West,2023-12-01,2024-11-30,9800.0,Multi-service,Expired
+CON-1409,Brindleyplace Estate Management,South West,2025-10-01,2027-09-30,11100.0,Fire,Cancelled
+CON-1410,Union Investment Real Estate,West Midlands,2022-01-01,2022-12-31,6900.0,Multi-service,Expired
+CON-1411,Stoford Developments,Wales,2022-09-01,2025-08-31,9900.0,Lift,Expired
+CON-1412,Warwick Science Park,East Midlands,2025-12-01,2027-11-30,5500.0,Fire,Cancelled
+CON-1413,Nurton Developments,East Midlands,2024-01-01,2024-12-31,10300.0,Fire,Active
+CON-1414,AVIVA PROPERTIES LTD,South West,2023-08-01,2024-07-31,11100.0,Multi-service,Expired
+CON-1415,TH Real Estate,Wales,2023-05-01,2024-04-30,5900.0,Lift,Expired
+CON-1416,Threadneedle Property,West Midlands,2022-08-01,2024-07-31,6400.0,HVAC,Expired
+CON-1417,Aviva Properties Ltd,,2024-09-01,2026-08-31,8300.0,Fire,Active
+CON-1418,TH Real Estate,East Midlands,2023-02-01,2024-01-31,9300.0,Multi-service,Expired
+CON-1419,aviva properties,Wales,2024-02-01,2025-01-31,10900.0,HVAC,Active
+CON-1420,Custodian REIT,North West,2025-12-01,2027-11-30,4400.0,Fire,Active
+CON-1421,M&G Real Estate,Wales,2023-11-01,2024-10-31,6700.0,Multi-service,Active
+CON-1422,Threadneedle Property,South West,2024-11-01,2025-10-31,9000.0,Lift,Active
+CON-1423,TH Real Estate,North West,2024-03-01,2025-02-28,9800.0,Lift,Active
+CON-1424,Nurton Developments,Wales,2024-05-01,2027-04-30,12000.0,HVAC,Active
+CON-1425,Custodian REIT,North West,2022-05-01,2023-04-30,,Fire,Cancelled
+CON-1426,LaSalle Investment Management,Wales,2022-11-01,2024-10-31,11700.0,Multi-service,Active
+CON-1427,Stoford Developments,East Midlands,2022-03-01,2023-02-28,8500.0,Multi-service,Active
+CON-1428,aviva properties,West Midlands,2022-09-01,2023-08-31,8200.0,Fire,Active
+CON-1429,M and G Real Estate,South West,2025-12-01,2028-11-30,7700.0,HVAC,Active
+CON-1430,Brindleyplace Estate Management,West Midlands,2025-02-01,2026-01-31,9100.0,Multi-service,Active
+CON-1431,Legal & General Capital,,2023-12-01,2025-11-30,8500.0,Multi-service,Active
+CON-1432,M and G Real Estate,Wales,2023-12-01,2024-11-30,5000.0,Fire,Cancelled
+CON-1433,M&G Real Estate,North West,2024-02-01,2026-01-31,10200.0,Lift,Active
+CON-1434,Brindleyplace Estate Management,East Midlands,2022-11-01,2024-10-31,6600.0,Fire,Active
+CON-1435,Custodian REIT,East Midlands,2023-08-01,2024-07-31,8700.0,Fire,Active
+CON-1436,Custodian REIT,Wales,2023-05-01,2026-04-30,9700.0,Fire,Active
+CON-1437,Stoford Developments,West Midlands,2024-07-01,2025-06-30,6900.0,Lift,Cancelled
+CON-1438,Warwick Science Park,South West,2022-09-01,2023-08-31,9200.0,Multi-service,Active
+CON-1439,Stoford Developments,West Midlands,2022-05-01,2023-04-30,8500.0,Lift,Cancelled
+CON-1440,Legal & General Capital,East Midlands,2024-01-01,2026-12-31,8900.0,Lift,Cancelled
+CON-1441,TH Real Estate,Wales,2024-11-01,2027-10-31,7200.0,HVAC,Active
+CON-1442,Stoford Developments,Wales,2025-09-01,2026-08-31,9400.0,Multi-service,Active
+CON-1443,Brindleyplace Estate Management,East Midlands,2023-08-01,2025-07-31,8000.0,Fire,Expired
+CON-1444,Realty Income Corporation,South West,2024-03-01,2025-02-28,9000.0,Multi-service,Expired
+CON-1445,Aviva Properties Ltd,South West,2023-04-01,2026-03-31,9700.0,HVAC,Active
+CON-1446,NFU Mutual,East Midlands,2024-08-01,2026-07-31,3700.0,Fire,Active
+CON-1447,Aviva Properties Ltd,North West,2023-09-01,2025-08-31,8100.0,Lift,Expired
+CON-1448,Custodian REIT,South West,2023-04-01,2025-03-31,7200.0,Multi-service,Expired
+CON-1449,M and G Real Estate,East Midlands,2022-12-01,2024-11-30,7400.0,Multi-service,Active
+CON-1450,Brindleyplace Estate Management,Wales,2022-06-01,2025-05-31,10400.0,Lift,Active
+CON-1451,Mailbox REIT,North West,2024-09-01,2025-08-31,10700.0,HVAC,Active
+CON-1452,Union Investment Real Estate,North West,2023-07-01,2026-06-30,7100.0,Lift,Expired
+CON-1453,Brindleyplace Estate Management,South West,2025-02-01,2026-01-31,9900.0,Lift,Active
+CON-1454,Hammerson PLC,South West,2022-09-01,2025-08-31,7700.0,Multi-service,Active
+CON-1455,Aviva Properties Ltd,North West,2022-02-01,2024-01-31,10300.0,Lift,Active
+CON-1456,NFU Mutual,Wales,2023-11-01,2024-10-31,9300.0,HVAC,Active
+CON-1457,Aviva Properties Ltd,West Midlands,2024-11-01,2025-10-31,8700.0,Lift,Active
+CON-1458,AVIVA PROPERTIES LTD,South West,2023-07-01,2026-06-30,6600.0,Lift,Cancelled
+CON-1459,Realty Income Corporation,South West,2025-02-01,2028-01-31,8100.0,Lift,Active
+CON-1460,Union Investment Real Estate,Wales,2023-03-01,2024-02-29,5600.0,Fire,Active
+CON-1461,Union Investment Real Estate,East Midlands,2022-04-01,2023-03-31,6100.0,Multi-service,Active
+CON-1462,Union Investment Real Estate,East Midlands,2022-08-01,2023-07-31,8300.0,Lift,Active
+CON-1463,Realty Income Corporation,Wales,2023-02-01,2024-01-31,6600.0,Lift,Active
+CON-1464,Legal & General Capital,Wales,2023-06-01,2024-05-31,8100.0,HVAC,Active
+CON-1465,M&G Real Estate,West Midlands,2022-04-01,2023-03-31,9300.0,Multi-service,Active
+CON-1466,AVIVA PROPERTIES LTD,West Midlands,2023-06-01,2024-05-31,9600.0,Lift,Expired
+CON-1467,Threadneedle Property,Wales,2024-08-01,2025-07-31,6400.0,HVAC,Active
+CON-1468,Custodian Reit,West Midlands,2023-02-01,2024-01-31,5600.0,Fire,Cancelled
+CON-1469,Brindleyplace Estate Management,West Midlands,2025-03-01,2026-02-28,9200.0,HVAC,Cancelled
+CON-1470,Brindleyplace Estate Management,North West,2024-01-01,2024-12-31,6600.0,Multi-service,Expired
+CON-1471,Mailbox REIT,East Midlands,2022-09-01,2023-08-31,6700.0,Multi-service,Cancelled
+CON-1472,AVIVA PROPERTIES LTD,South West,2024-05-01,2025-04-30,9300.0,Lift,Expired
+CON-1473,Custodian Reit,South West,2023-02-01,2024-01-31,11200.0,HVAC,Active
+CON-1474,AVIVA PROPERTIES LTD,Wales,2022-01-01,2024-12-31,4600.0,HVAC,Active
+CON-1475,AVIVA PROPERTIES LTD,East Midlands,2025-04-01,2026-03-31,8700.0,HVAC,Cancelled
+CON-1476,Custodian Reit,North West,2023-03-01,2024-02-29,9700.0,Fire,Active
+CON-1477,Aviva Properties Ltd,East Midlands,2025-08-01,2026-07-31,,HVAC,Expired
+CON-1478,Threadneedle Property,East Midlands,2025-01-01,2025-12-31,6300.0,Multi-service,Active
+CON-1479,aviva properties,East Midlands,2022-11-01,2023-10-31,12300.0,Fire,Active
+CON-1480,M and G Real Estate,South West,2023-01-01,2023-12-31,7900.0,Multi-service,Active
+CON-1481,LaSalle Investment Management,South West,2023-06-01,2024-05-31,8700.0,Fire,Cancelled
+CON-1482,AVIVA PROPERTIES LTD,Wales,2025-10-01,2026-09-30,7500.0,HVAC,Cancelled
+CON-1483,Custodian REIT,North West,2024-10-01,2025-09-30,6800.0,Lift,Active
+CON-1484,Mailbox REIT,South West,2024-06-01,2025-05-31,7100.0,Multi-service,Expired
+CON-1485,Hammerson PLC,Wales,2024-10-01,2025-09-30,9100.0,Multi-service,Active
+CON-1486,Custodian Reit,Wales,2025-04-01,2026-03-31,7600.0,Lift,Cancelled
+CON-1487,Aviva Properties Ltd,South West,2024-12-01,2025-11-30,7600.0,Lift,Active
+CON-1488,M and G Real Estate,South West,2022-02-01,2023-01-31,9200.0,Multi-service,Active
+CON-1489,M&G Real Estate,Wales,2025-06-01,2026-05-31,12500.0,HVAC,Cancelled
+CON-1490,Threadneedle Property,Wales,2024-04-01,2025-03-31,7800.0,HVAC,Active
+CON-1491,Custodian Reit,North West,2023-04-01,2024-03-31,7600.0,Fire,Active
+CON-1492,Mailbox REIT,East Midlands,2022-10-01,2023-09-30,7000.0,Multi-service,Expired
+CON-1493,Custodian Reit,South West,2025-02-01,2026-01-31,7800.0,HVAC,Active
+CON-1494,aviva properties,Wales,2025-10-01,2027-09-30,12400.0,Fire,Cancelled
+CON-1495,Legal & General Capital,South West,2023-10-01,2024-09-30,9300.0,Fire,Active
+CON-1496,M&G Real Estate,East Midlands,2022-09-01,2023-08-31,6000.0,Multi-service,Cancelled
+CON-1497,Custodian Reit,South West,2024-08-01,2027-07-31,11800.0,Lift,Expired
+CON-1498,Aviva Properties Ltd,West Midlands,2022-07-01,2025-06-30,8100.0,Fire,Expired
+CON-1499,Nurton Developments,Wales,2022-09-01,2024-08-31,7300.0,Multi-service,Active
+CON-1500,Union Investment Real Estate,West Midlands,2024-05-01,2025-04-30,5800.0,HVAC,Cancelled
+CON-1501,LaSalle Investment Management,South West,2022-02-01,2024-01-31,8000.0,Multi-service,Active
+CON-1502,Aviva Properties Ltd,South West,2022-03-01,2023-02-28,10100.0,Fire,Expired
+CON-1503,Aviva Properties Ltd,West Midlands,2022-12-01,2023-11-30,6900.0,Lift,Active
+CON-1504,Aviva Properties Ltd,North West,2023-05-01,2025-04-30,10700.0,Fire,Cancelled
+CON-1505,M&G Real Estate,South West,2025-03-01,2027-02-28,8600.0,Lift,Active
+CON-1506,LaSalle Investment Management,Wales,2025-01-01,2025-12-31,7100.0,HVAC,Expired
+CON-1507,Legal & General Capital,East Midlands,2024-05-01,2025-04-30,9300.0,Fire,Active
+CON-1508,Stoford Developments,North West,2024-09-01,2027-08-31,6800.0,Lift,Cancelled
+CON-1509,Mailbox REIT,Wales,2024-09-01,2025-08-31,9400.0,Multi-service,Active
+CON-1510,Custodian REIT,East Midlands,2025-01-01,2026-12-31,8900.0,HVAC,Active
+CON-1511,Custodian REIT,East Midlands,2025-02-01,2026-01-31,8500.0,Multi-service,Active
+CON-1512,Mailbox REIT,Wales,2022-07-01,2023-06-30,12900.0,Multi-service,Active
+CON-1513,TH Real Estate,North West,2025-01-01,2025-12-31,7100.0,HVAC,Cancelled
+CON-1514,AVIVA PROPERTIES LTD,North West,2024-07-01,2025-06-30,7800.0,HVAC,Cancelled
+CON-1515,TH Real Estate,Wales,2025-08-01,2028-07-31,7400.0,HVAC,Active
+CON-1516,M&G Real Estate,West Midlands,2023-11-01,2025-10-31,7600.0,Fire,Active
+CON-1517,Custodian REIT,West Midlands,2023-09-01,2025-08-31,10900.0,HVAC,Active
+CON-1518,Stoford Developments,East Midlands,2025-09-01,2026-08-31,8100.0,Fire,Expired
+CON-1519,Aviva Properties Ltd,West Midlands,2025-06-01,2028-05-31,8700.0,Lift,Active
+CON-1520,Aviva Properties Ltd,Wales,2024-05-01,2025-04-30,8100.0,Fire,Expired
+CON-1521,NFU Mutual,East Midlands,2025-04-01,2028-03-31,8000.0,Fire,Active
+CON-1522,AVIVA PROPERTIES LTD,West Midlands,2024-03-01,2025-02-28,7600.0,Fire,Active
+CON-1523,Brindleyplace Estate Management,North West,2025-10-01,2026-09-30,7800.0,Fire,Active
+CON-1524,Nurton Developments,North West,2023-12-01,2025-11-30,8400.0,HVAC,Cancelled
+CON-1525,Aviva Properties Ltd,East Midlands,2023-10-01,2026-09-30,9100.0,Multi-service,Active
+CON-1526,NFU Mutual,South West,2025-05-01,2026-04-30,9200.0,Lift,Expired
+CON-1527,Mailbox REIT,North West,2022-02-01,2023-01-31,6600.0,Multi-service,Active
+CON-1528,M&G Real Estate,North West,2023-07-01,2026-06-30,7000.0,Lift,Active
+CON-1529,Mailbox REIT,East Midlands,2023-09-01,2024-08-31,10400.0,Fire,Expired
+CON-1530,Aviva Properties Ltd,West Midlands,2024-08-01,2026-07-31,4900.0,HVAC,Expired
+CON-1531,Aviva Properties Ltd,South West,2022-09-01,2023-08-31,8200.0,HVAC,Active
+CON-1532,Patrizia AG,North West,2023-03-01,2024-02-29,8200.0,HVAC,Cancelled
+CON-1533,West Midlands Pension Fund,East Midlands,2023-01-01,2023-12-31,8800.0,Lift,Active
+CON-1534,Hammerson PLC,East Midlands,2023-12-01,2024-11-30,8100.0,Multi-service,Active
+CON-1535,West Midlands Pension Fund,,2023-01-01,2023-12-31,6200.0,Fire,Active
+CON-1536,Nurton Developments,South West,2024-03-01,2025-02-28,6200.0,HVAC,Cancelled
+CON-1537,Nurton Developments,West Midlands,2025-09-01,2026-08-31,6500.0,Fire,Cancelled
+CON-1538,M and G Real Estate,East Midlands,2022-01-01,2024-12-31,7800.0,Lift,Cancelled
+CON-1539,Stoford Developments,West Midlands,2024-11-01,2025-10-31,8300.0,Fire,Active
+CON-1540,Threadneedle Property,West Midlands,2023-05-01,2024-04-30,6500.0,Multi-service,Active
+CON-1541,aviva properties,Wales,2023-07-01,2026-06-30,7400.0,Multi-service,Expired
+CON-1542,Realty Income Corporation,North West,2025-02-01,2027-01-31,12100.0,Multi-service,Active
+CON-1543,Legal & General Capital,Wales,2023-12-01,2024-11-30,7400.0,Lift,Active
+CON-1544,Union Investment Real Estate,South West,2022-01-01,2022-12-31,11300.0,HVAC,Cancelled
+CON-1545,M&G Real Estate,East Midlands,2022-07-01,2023-06-30,10100.0,HVAC,Active
+CON-1546,Brindleyplace Estate Management,East Midlands,2022-01-01,2022-12-31,9600.0,Lift,Active
+CON-1547,Brindleyplace Estate Management,North West,2022-06-01,2023-05-31,5800.0,Lift,Expired
+CON-1548,NFU Mutual,West Midlands,2024-03-01,2025-02-28,8300.0,Lift,Cancelled
+CON-1549,Realty Income Corporation,North West,2025-06-01,2026-05-31,7600.0,HVAC,Active
+CON-1550,aviva properties,East Midlands,2023-06-01,2026-05-31,9100.0,Lift,Active
+CON-1551,AVIVA PROPERTIES LTD,Wales,2022-01-01,2022-12-31,8500.0,Lift,Expired
+CON-1552,aviva properties,South West,2022-12-01,2023-11-30,9600.0,Fire,Active
+CON-1553,LaSalle Investment Management,Wales,2022-05-01,2023-04-30,7300.0,HVAC,Cancelled
+CON-1554,TH Real Estate,North West,2023-05-01,2024-04-30,9500.0,HVAC,Expired
+CON-1555,M&G Real Estate,East Midlands,2023-04-01,2024-03-31,8400.0,HVAC,Cancelled
+CON-1556,Nurton Developments,North West,2022-06-01,2025-05-31,8700.0,Lift,Expired
+CON-1557,aviva properties,East Midlands,2024-09-01,2025-08-31,8200.0,HVAC,Active
+CON-1558,Custodian Reit,East Midlands,2023-04-01,2024-03-31,6000.0,Fire,Cancelled
+CON-1559,Custodian REIT,South West,2024-07-01,2027-06-30,7000.0,Lift,Cancelled
+CON-1560,Aviva Properties Ltd,East Midlands,2024-08-01,2027-07-31,10600.0,HVAC,Active
+CON-1561,AVIVA PROPERTIES LTD,East Midlands,2024-07-01,2025-06-30,9400.0,Lift,Active
+CON-1562,Custodian Reit,East Midlands,2022-02-01,2023-01-31,8900.0,Fire,Active
+CON-1563,Aviva Properties Ltd,Wales,2025-02-01,2027-01-31,7800.0,Fire,Active
+CON-1564,Stoford Developments,Wales,2023-05-01,2026-04-30,7800.0,Fire,Active
+CON-1565,Custodian REIT,East Midlands,2023-10-01,2025-09-30,9400.0,Fire,Cancelled
+CON-1566,Custodian REIT,East Midlands,2023-05-01,2024-04-30,7200.0,Lift,Active
+CON-1567,aviva properties,North West,2023-08-01,2024-07-31,8900.0,Lift,Active
+CON-1568,aviva properties,Wales,2024-01-01,2026-12-31,7800.0,Multi-service,Cancelled
+CON-1569,Mailbox REIT,East Midlands,2023-06-01,2024-05-31,5500.0,Multi-service,Active
+CON-1570,AVIVA PROPERTIES LTD,South West,2023-09-01,2026-08-31,5300.0,Fire,Active
+CON-1571,Threadneedle Property,Wales,2025-11-01,2028-10-31,10300.0,Fire,Cancelled
+CON-1572,M and G Real Estate,East Midlands,2022-06-01,2023-05-31,7500.0,HVAC,Expired
+CON-1573,Aviva Properties Ltd,South West,2024-12-01,2025-11-30,8300.0,HVAC,Cancelled
+CON-1574,aviva properties,North West,2023-12-01,2025-11-30,7100.0,Fire,Active
+CON-1575,M and G Real Estate,East Midlands,2022-05-01,2023-04-30,8600.0,Lift,Active
+CON-1576,AVIVA PROPERTIES LTD,West Midlands,2022-02-01,2023-01-31,,Multi-service,Cancelled
+CON-1577,Patrizia AG,East Midlands,2022-07-01,2023-06-30,8400.0,Lift,Active
+CON-1578,AVIVA PROPERTIES LTD,South West,2025-06-01,2026-05-31,9900.0,Fire,Cancelled
+CON-1579,aviva properties,North West,2022-07-01,2023-06-30,8600.0,Lift,Expired
+CON-1580,AVIVA PROPERTIES LTD,East Midlands,2025-02-01,2026-01-31,10400.0,HVAC,Active
+CON-1581,LaSalle Investment Management,Wales,2025-04-01,2028-03-31,7800.0,Fire,Active
+CON-1582,NFU Mutual,Wales,2022-05-01,2025-04-30,8600.0,Fire,Expired
+CON-1583,Warwick Science Park,South West,2022-03-01,2024-02-29,7000.0,Lift,Active
+CON-1584,AVIVA PROPERTIES LTD,East Midlands,2022-01-01,2024-12-31,10200.0,HVAC,Cancelled
+CON-1585,NFU Mutual,South West,2022-05-01,2023-04-30,7200.0,HVAC,Cancelled
+CON-1586,Aviva Properties Ltd,North West,2024-11-01,2025-10-31,6600.0,Lift,Active
+CON-1587,Realty Income Corporation,East Midlands,2024-01-01,2025-12-31,8800.0,Fire,Active
+CON-1588,Custodian REIT,Wales,2023-12-01,2024-11-30,9000.0,HVAC,Active
+CON-1589,Custodian REIT,Wales,2023-05-01,2026-04-30,9400.0,Multi-service,Expired
+CON-1590,M and G Real Estate,North West,2022-12-01,2024-11-30,9400.0,Fire,Active
+CON-1591,M&G Real Estate,Wales,2025-06-01,2026-05-31,6700.0,Lift,Cancelled
+CON-1592,Nurton Developments,East Midlands,2025-05-01,2026-04-30,8100.0,Multi-service,Active
+CON-1593,Stoford Developments,North West,2023-06-01,2024-05-31,4800.0,Fire,Expired
+CON-1594,Brindleyplace Estate Management,East Midlands,2024-04-01,2026-03-31,8700.0,Multi-service,Active
+CON-1595,Aviva Properties Ltd,West Midlands,2022-10-01,2023-09-30,5200.0,Multi-service,Active
+CON-1596,aviva properties,West Midlands,2022-03-01,2024-02-29,7800.0,Multi-service,Active
+CON-1597,Hammerson PLC,South West,2023-07-01,2025-06-30,6800.0,Fire,Active
+CON-1598,Aviva Properties Ltd,North West,2025-05-01,2026-04-30,8500.0,Fire,Active
+CON-1599,TH Real Estate,North West,2025-05-01,2027-04-30,9200.0,HVAC,Expired
+CON-1600,aviva properties,West Midlands,2024-05-01,2025-04-30,6100.0,Multi-service,Expired
+CON-1601,Stoford Developments,North West,2023-07-01,2025-06-30,9500.0,Multi-service,Expired
+CON-1602,AVIVA PROPERTIES LTD,East Midlands,2022-12-01,2024-11-30,8900.0,HVAC,Cancelled
+CON-1603,Brindleyplace Estate Management,West Midlands,2024-05-01,2026-04-30,7300.0,Fire,Expired
+CON-1604,NFU Mutual,Wales,2025-10-01,2026-09-30,8500.0,Multi-service,Active
+CON-1605,Patrizia AG,South West,2023-10-01,2025-09-30,8100.0,Multi-service,Cancelled
+CON-1606,LaSalle Investment Management,East Midlands,2023-12-01,2024-11-30,7900.0,Lift,Expired
+CON-1607,Hammerson PLC,East Midlands,2024-07-01,2025-06-30,7900.0,Lift,Expired
+CON-1608,aviva properties,North West,2025-08-01,2026-07-31,7900.0,Lift,Active
+CON-1609,Stoford Developments,North West,2025-04-01,2026-03-31,7200.0,Lift,Active
+CON-1610,M&G Real Estate,Wales,2024-08-01,2027-07-31,12100.0,Multi-service,Active
+CON-1611,Custodian REIT,Wales,2023-12-01,2026-11-30,10500.0,Multi-service,Cancelled
+CON-1612,West Midlands Pension Fund,Wales,2023-11-01,2025-10-31,7600.0,Multi-service,Active
+CON-1613,M&G Real Estate,Wales,2023-06-01,2024-05-31,,HVAC,Active
+CON-1614,Aviva Properties Ltd,West Midlands,2024-02-01,2025-01-31,8700.0,Lift,Active
+CON-1615,Aviva Properties Ltd,South West,2023-09-01,2024-08-31,13600.0,Multi-service,Expired
+CON-1616,Stoford Developments,North West,2025-02-01,2028-01-31,8500.0,Lift,Expired
+CON-1617,Custodian Reit,West Midlands,2023-09-01,2024-08-31,11200.0,Fire,Active
+CON-1618,Brindleyplace Estate Management,Wales,2025-02-01,2027-01-31,11400.0,HVAC,Cancelled
+CON-1619,Custodian Reit,Wales,2023-07-01,2024-06-30,11700.0,Fire,Active
+CON-1620,Nurton Developments,East Midlands,2023-11-01,2026-10-31,7900.0,Lift,Active
+CON-1621,Nurton Developments,North West,2022-08-01,2024-07-31,8600.0,HVAC,Active
+CON-1622,Custodian Reit,South West,2024-01-01,2025-12-31,6100.0,HVAC,Active
+CON-1623,Hammerson PLC,West Midlands,2023-07-01,2024-06-30,9400.0,Multi-service,Expired
+CON-1624,Mailbox REIT,South West,2025-02-01,2028-01-31,6900.0,Multi-service,Expired
+CON-1625,LaSalle Investment Management,Wales,2023-12-01,2024-11-30,8300.0,Multi-service,Expired
+CON-1626,Custodian Reit,West Midlands,2022-03-01,2023-02-28,,Fire,Expired
+CON-1627,Brindleyplace Estate Management,East Midlands,2023-09-01,2024-08-31,9500.0,HVAC,Active
+CON-1628,aviva properties,South West,2024-11-01,2026-10-31,9600.0,Fire,Active
+CON-1629,aviva properties,South West,2022-10-01,2023-09-30,11300.0,HVAC,Active
+CON-1630,aviva properties,South West,2022-08-01,2024-07-31,10700.0,Fire,Expired
+CON-1631,Brindleyplace Estate Management,North West,2024-01-01,2026-12-31,7800.0,Multi-service,Active
+CON-1632,M and G Real Estate,Wales,2023-01-01,2023-12-31,7500.0,Fire,Active
+CON-1633,Custodian Reit,South West,2023-03-01,2026-02-28,6700.0,Multi-service,Active
+CON-1634,Legal & General Capital,North West,2022-07-01,2025-06-30,8400.0,Lift,Cancelled
+CON-1635,Legal & General Capital,East Midlands,2025-02-01,2026-01-31,8300.0,Fire,Expired
+CON-1636,AVIVA PROPERTIES LTD,North West,2022-07-01,2025-06-30,10800.0,HVAC,Cancelled
+CON-1637,TH Real Estate,East Midlands,2022-03-01,2024-02-29,9000.0,Multi-service,Active
+CON-1638,Aviva Properties Ltd,North West,2024-04-01,2025-03-31,6400.0,Multi-service,Active
+CON-1639,AVIVA PROPERTIES LTD,Wales,2025-04-01,2026-03-31,8500.0,HVAC,Active
+CON-1640,aviva properties,,2024-11-01,2025-10-31,8300.0,HVAC,Active
+CON-1641,Union Investment Real Estate,East Midlands,2022-01-01,2024-12-31,10100.0,Fire,Active
+CON-1642,AVIVA PROPERTIES LTD,Wales,2022-10-01,2023-09-30,8200.0,Lift,Active
+CON-1643,Threadneedle Property,Wales,2024-07-01,2026-06-30,6900.0,Lift,Active
+CON-1644,aviva properties,Wales,2022-08-01,2023-07-31,11900.0,Fire,Active
+CON-1645,aviva properties,North West,2025-10-01,2026-09-30,8400.0,Lift,Expired
+CON-1646,Brindleyplace Estate Management,East Midlands,2024-11-01,2025-10-31,10400.0,HVAC,Expired
+CON-1647,LaSalle Investment Management,South West,2022-08-01,2023-07-31,7000.0,Multi-service,Active
+CON-1648,AVIVA PROPERTIES LTD,,2023-07-01,2024-06-30,8500.0,Lift,Active
+CON-1649,TH Real Estate,North West,2023-03-01,2026-02-28,7900.0,Fire,Active
+CON-1650,Threadneedle Property,West Midlands,2024-11-01,2025-10-31,8400.0,Multi-service,Active
+CON-1651,Hammerson PLC,North West,2024-04-01,2025-03-31,6600.0,Lift,Active
+CON-1652,Legal & General Capital,West Midlands,2025-11-01,2026-10-31,9500.0,Multi-service,Expired
+CON-1653,M&G Real Estate,East Midlands,2022-07-01,2023-06-30,7800.0,HVAC,Cancelled
+CON-1654,TH Real Estate,Wales,2024-12-01,2026-11-30,7600.0,Fire,Cancelled
+CON-1655,Realty Income Corporation,Wales,2024-06-01,2025-05-31,9000.0,HVAC,Active
+CON-1656,Aviva Properties Ltd,West Midlands,2024-07-01,2026-06-30,7800.0,HVAC,Cancelled
+CON-1657,Custodian Reit,West Midlands,2023-05-01,2024-04-30,11700.0,Lift,Active
+CON-1658,Brindleyplace Estate Management,East Midlands,2024-11-01,2025-10-31,11200.0,HVAC,Active
+CON-1659,Brindleyplace Estate Management,South West,2022-09-01,2023-08-31,7400.0,Lift,Expired
+CON-1660,Legal & General Capital,South West,2023-10-01,2026-09-30,10400.0,HVAC,Cancelled
+CON-1661,M&G Real Estate,North West,2024-05-01,2025-04-30,7600.0,Lift,Cancelled
+CON-1662,M&G Real Estate,North West,2024-01-01,2024-12-31,9000.0,Lift,Active
+CON-1663,TH Real Estate,Wales,2025-08-01,2026-07-31,12700.0,Fire,Active
+CON-1664,aviva properties,North West,2023-04-01,2024-03-31,9800.0,Multi-service,Expired
+CON-1665,Aviva Properties Ltd,East Midlands,2025-10-01,2026-09-30,7000.0,Multi-service,Cancelled
+CON-1666,M&G Real Estate,East Midlands,2023-06-01,2024-05-31,10200.0,HVAC,Cancelled
+CON-1667,Nurton Developments,North West,2024-11-01,2025-10-31,8200.0,Fire,Active
+CON-1668,aviva properties,West Midlands,2022-12-01,2023-11-30,9100.0,HVAC,Active
+CON-1669,aviva properties,South West,2025-12-01,2026-11-30,11100.0,Lift,Expired
+CON-1670,aviva properties,Wales,2025-11-01,2028-10-31,8700.0,Lift,Cancelled
+CON-1671,M&G Real Estate,South West,2022-12-01,2023-11-30,,Multi-service,Active
+CON-1672,Aviva Properties Ltd,West Midlands,2023-11-01,2024-10-31,6000.0,Lift,Active
+CON-1673,Brindleyplace Estate Management,West Midlands,2022-03-01,2023-02-28,6800.0,Fire,Active
+CON-1674,AVIVA PROPERTIES LTD,West Midlands,2024-06-01,2025-05-31,9000.0,Lift,Active
+CON-1675,AVIVA PROPERTIES LTD,East Midlands,2025-09-01,2027-08-31,6700.0,Fire,Expired
+CON-1676,AVIVA PROPERTIES LTD,East Midlands,2022-10-01,2023-09-30,9200.0,HVAC,Active
+CON-1677,Aviva Properties Ltd,North West,2022-12-01,2025-11-30,3100.0,Multi-service,Active
+CON-1678,TH Real Estate,Wales,2022-11-01,2023-10-31,9300.0,Fire,Active
+CON-1679,Patrizia AG,Wales,2023-02-01,2024-01-31,11500.0,Lift,Cancelled
+CON-1680,Patrizia AG,East Midlands,2023-03-01,2024-02-29,7800.0,Multi-service,Active
+CON-1681,Warwick Science Park,Wales,2025-04-01,2026-03-31,8400.0,Fire,Cancelled
+CON-1682,aviva properties,,2023-04-01,2024-03-31,9500.0,Multi-service,Active
+CON-1683,LaSalle Investment Management,North West,2024-07-01,2025-06-30,6900.0,HVAC,Active
+CON-1684,Aviva Properties Ltd,South West,2025-10-01,2026-09-30,10300.0,Lift,Expired
+CON-1685,NFU Mutual,West Midlands,2023-05-01,2024-04-30,6900.0,HVAC,Cancelled
+CON-1686,Union Investment Real Estate,East Midlands,2024-07-01,2025-06-30,6800.0,Multi-service,Expired
+CON-1687,Aviva Properties Ltd,South West,2022-05-01,2023-04-30,8200.0,Multi-service,Active
+CON-1688,Custodian Reit,Wales,2022-05-01,2024-04-30,9900.0,Lift,Expired
+CON-1689,aviva properties,Wales,2025-07-01,2026-06-30,10000.0,Fire,Cancelled
+CON-1690,Mailbox REIT,North West,2023-08-01,2024-07-31,8000.0,Fire,Expired
+CON-1691,Hammerson PLC,Wales,2023-05-01,2024-04-30,9300.0,Lift,Active
+CON-1692,Stoford Developments,Wales,2025-02-01,2026-01-31,7700.0,Multi-service,Active
+CON-1693,aviva properties,North West,2025-08-01,2028-07-31,5200.0,Lift,Cancelled
+CON-1694,Brindleyplace Estate Management,West Midlands,2025-12-01,2028-11-30,7000.0,HVAC,Expired
+CON-1695,Warwick Science Park,West Midlands,2024-01-01,2026-12-31,5400.0,Multi-service,Cancelled
+CON-1696,Warwick Science Park,North West,2022-01-01,2023-12-31,9900.0,Lift,Expired
+CON-1697,Custodian REIT,Wales,2023-11-01,2026-10-31,8100.0,HVAC,Active
+CON-1698,aviva properties,East Midlands,2022-12-01,2024-11-30,4600.0,HVAC,Expired
+CON-1699,Nurton Developments,West Midlands,2022-07-01,2025-06-30,,Fire,Active
+CON-1700,Custodian REIT,Wales,2022-07-01,2023-06-30,9100.0,Lift,Active
+CON-1701,Realty Income Corporation,North West,2024-07-01,2025-06-30,9900.0,Lift,Active
+CON-1702,Legal & General Capital,West Midlands,2024-06-01,2027-05-31,7800.0,Fire,Cancelled
+CON-1703,Custodian REIT,North West,2024-03-01,2025-02-28,8600.0,HVAC,Active
+CON-1704,NFU Mutual,,2025-11-01,2027-10-31,7900.0,Lift,Cancelled
+CON-1705,Brindleyplace Estate Management,East Midlands,2024-04-01,2027-03-31,6700.0,Fire,Active
+CON-1706,aviva properties,South West,2025-01-01,2025-12-31,6400.0,Multi-service,Expired
+CON-1707,Warwick Science Park,West Midlands,2023-09-01,2026-08-31,7000.0,HVAC,Cancelled
+CON-1708,LaSalle Investment Management,Wales,2024-07-01,2027-06-30,6000.0,Multi-service,Cancelled
+CON-1709,aviva properties,South West,2024-11-01,2027-10-31,6900.0,Lift,Active
+CON-1710,AVIVA PROPERTIES LTD,East Midlands,2023-07-01,2025-06-30,4000.0,HVAC,Active
+CON-1711,Legal & General Capital,South West,2025-12-01,2026-11-30,8600.0,Multi-service,Cancelled
+CON-1712,NFU Mutual,South West,2024-07-01,2026-06-30,9700.0,Lift,Active
+CON-1713,Union Investment Real Estate,Wales,2022-07-01,2023-06-30,6900.0,Multi-service,Expired
+CON-1714,Custodian Reit,West Midlands,2025-09-01,2026-08-31,7400.0,Lift,Active
+CON-1715,NFU Mutual,Wales,2023-01-01,2024-12-31,7800.0,Multi-service,Active
+CON-1716,Union Investment Real Estate,Wales,2023-01-01,2023-12-31,10600.0,Multi-service,Cancelled
+CON-1717,Patrizia AG,North West,2024-07-01,2025-06-30,9300.0,HVAC,Expired
+CON-1718,Brindleyplace Estate Management,North West,2024-04-01,2027-03-31,5300.0,HVAC,Active
+CON-1719,Mailbox REIT,West Midlands,2025-09-01,2026-08-31,9600.0,HVAC,Expired
+CON-1720,AVIVA PROPERTIES LTD,West Midlands,2024-11-01,2026-10-31,9300.0,Multi-service,Active
+CON-1721,LaSalle Investment Management,South West,2025-02-01,2026-01-31,7800.0,Fire,Expired
+CON-1722,Threadneedle Property,Wales,2023-10-01,2024-09-30,7700.0,HVAC,Cancelled
+CON-1723,Hammerson PLC,North West,2025-07-01,2028-06-30,5700.0,HVAC,Expired
+CON-1724,aviva properties,West Midlands,2025-06-01,2026-05-31,9000.0,Lift,Cancelled
+CON-1725,TH Real Estate,North West,2025-11-01,2026-10-31,10900.0,HVAC,Active
+CON-1726,Aviva Properties Ltd,West Midlands,2023-02-01,2024-01-31,10500.0,Fire,Expired
+CON-1727,M&G Real Estate,North West,2025-08-01,2026-07-31,8700.0,Fire,Active
+CON-1728,aviva properties,East Midlands,2025-04-01,2027-03-31,6400.0,Fire,Active
+CON-1729,AVIVA PROPERTIES LTD,North West,2022-03-01,2023-02-28,10400.0,Multi-service,Expired
+CON-1730,aviva properties,South West,2025-10-01,2026-09-30,9000.0,Multi-service,Active
+CON-1731,Aviva Properties Ltd,North West,2023-11-01,2026-10-31,8400.0,Multi-service,Active
+CON-1732,Custodian REIT,Wales,2022-06-01,2023-05-31,,Multi-service,Active
+CON-1733,TH Real Estate,North West,2024-04-01,2025-03-31,10000.0,Multi-service,Cancelled
+CON-1734,Stoford Developments,South West,2023-03-01,2024-02-29,8700.0,Lift,Active
+CON-1735,Nurton Developments,South West,2025-11-01,2027-10-31,8100.0,Lift,Cancelled
+CON-1736,M and G Real Estate,West Midlands,2023-05-01,2024-04-30,,Multi-service,Active
+CON-1737,Aviva Properties Ltd,Wales,2022-05-01,2024-04-30,3400.0,Lift,Expired
+CON-1738,M&G Real Estate,East Midlands,2022-02-01,2024-01-31,11300.0,Lift,Active
+CON-1739,Custodian REIT,South West,2023-07-01,2024-06-30,6600.0,Lift,Expired
+CON-1740,M and G Real Estate,South West,2022-04-01,2024-03-31,7000.0,Fire,Active
+CON-1741,Union Investment Real Estate,West Midlands,2025-02-01,2026-01-31,9200.0,Lift,Cancelled
+CON-1742,TH Real Estate,East Midlands,2024-08-01,2027-07-31,9400.0,Lift,Active
+CON-1743,Custodian Reit,North West,2023-05-01,2025-04-30,6600.0,HVAC,Active
+CON-1744,Brindleyplace Estate Management,South West,2022-11-01,2024-10-31,13600.0,Multi-service,Active
+CON-1745,Realty Income Corporation,North West,2025-03-01,2026-02-28,9300.0,HVAC,Active
+CON-1746,aviva properties,North West,2025-07-01,2026-06-30,13700.0,Lift,Expired
+CON-1747,Custodian REIT,North West,2022-09-01,2024-08-31,10000.0,HVAC,Active
+CON-1748,NFU Mutual,North West,2023-09-01,2026-08-31,10600.0,Lift,Active
+CON-1749,Custodian REIT,North West,2022-07-01,2024-06-30,9700.0,Lift,Active
+CON-1750,aviva properties,West Midlands,2022-09-01,2023-08-31,6300.0,Fire,Expired
+CON-1751,AVIVA PROPERTIES LTD,West Midlands,2025-07-01,2026-06-30,9800.0,Fire,Cancelled
+CON-1752,Custodian REIT,South West,2022-12-01,2023-11-30,6900.0,Lift,Active
+CON-1753,aviva properties,North West,2024-10-01,2027-09-30,7600.0,HVAC,Active
+CON-1754,Patrizia AG,South West,2022-12-01,2024-11-30,7600.0,Lift,Active
+CON-1755,Legal & General Capital,East Midlands,2023-03-01,2024-02-29,9900.0,Multi-service,Active
+CON-1756,LaSalle Investment Management,North West,2023-06-01,2024-05-31,6900.0,Fire,Active
+CON-1757,Patrizia AG,West Midlands,2025-03-01,2026-02-28,6700.0,Fire,Active
+CON-1758,LaSalle Investment Management,,2025-02-01,2027-01-31,10800.0,Multi-service,Active
+CON-1759,AVIVA PROPERTIES LTD,East Midlands,2024-08-01,2025-07-31,9200.0,HVAC,Expired
+CON-1760,Aviva Properties Ltd,East Midlands,2025-06-01,2028-05-31,9500.0,HVAC,Expired
+CON-1761,Aviva Properties Ltd,East Midlands,2025-11-01,2028-10-31,8500.0,Lift,Active
+CON-1762,NFU Mutual,East Midlands,2022-11-01,2023-10-31,8500.0,Multi-service,Active
+CON-1763,Custodian REIT,West Midlands,2025-12-01,2027-11-30,9300.0,Lift,Active
+CON-1764,Patrizia AG,,2023-02-01,2024-01-31,10300.0,Fire,Active
+CON-1765,Aviva Properties Ltd,North West,2022-05-01,2023-04-30,6200.0,HVAC,Active
+CON-1766,Nurton Developments,East Midlands,2022-11-01,2023-10-31,5800.0,Fire,Active
+CON-1767,Aviva Properties Ltd,East Midlands,2022-04-01,2025-03-31,6100.0,Multi-service,Expired
+CON-1768,Aviva Properties Ltd,West Midlands,2024-03-01,2025-02-28,8900.0,Lift,Cancelled
+CON-1769,Aviva Properties Ltd,Wales,2025-10-01,2027-09-30,7800.0,Multi-service,Cancelled
+CON-1770,Patrizia AG,East Midlands,2024-04-01,2027-03-31,11200.0,HVAC,Active
+CON-1771,Union Investment Real Estate,East Midlands,2022-12-01,2024-11-30,7400.0,Lift,Cancelled
+CON-1772,Custodian REIT,South West,2023-11-01,2024-10-31,7400.0,Fire,Active
+CON-1773,Mailbox REIT,North West,2024-06-01,2025-05-31,10600.0,Multi-service,Active
+CON-1774,West Midlands Pension Fund,North West,2025-05-01,2028-04-30,8500.0,Multi-service,Active
+CON-1775,M and G Real Estate,Wales,2022-09-01,2024-08-31,7000.0,Multi-service,Expired
+CON-1776,Brindleyplace Estate Management,North West,2022-12-01,2024-11-30,5400.0,HVAC,Active
+CON-1777,aviva properties,Wales,2022-12-01,2023-11-30,12400.0,Fire,Active
+CON-1778,Warwick Science Park,North West,2025-05-01,2026-04-30,8700.0,Fire,Active
+CON-1779,Custodian Reit,,2024-11-01,2025-10-31,6500.0,Lift,Active
+CON-1780,TH Real Estate,South West,2022-10-01,2024-09-30,10000.0,Fire,Active
+CON-1781,NFU Mutual,Wales,2025-02-01,2028-01-31,10400.0,HVAC,Active
+CON-1782,Warwick Science Park,East Midlands,2024-07-01,2026-06-30,8600.0,Multi-service,Active
+CON-1783,Realty Income Corporation,Wales,2023-12-01,2026-11-30,10600.0,Fire,Active
+CON-1784,NFU Mutual,East Midlands,2024-11-01,2027-10-31,8700.0,HVAC,Active
+CON-1785,AVIVA PROPERTIES LTD,East Midlands,2022-12-01,2024-11-30,8300.0,Fire,Active
+CON-1786,Custodian Reit,East Midlands,2024-06-01,2025-05-31,6700.0,Fire,Expired
+CON-1787,Realty Income Corporation,Wales,2025-03-01,2026-02-28,6900.0,HVAC,Active
+CON-1788,Hammerson PLC,West Midlands,2025-12-01,2028-11-30,12200.0,HVAC,Active
+CON-1789,NFU Mutual,North West,2023-09-01,2024-08-31,9600.0,Multi-service,Active
+CON-1790,NFU Mutual,South West,2024-01-01,2025-12-31,8500.0,HVAC,Active
+CON-1791,Custodian REIT,East Midlands,2023-07-01,2026-06-30,8800.0,Lift,Cancelled
+CON-1792,Hammerson PLC,West Midlands,2023-10-01,2026-09-30,12000.0,Fire,Active
+CON-1793,Mailbox REIT,South West,2025-11-01,2026-10-31,5200.0,Lift,Expired
+CON-1794,NFU Mutual,West Midlands,2025-02-01,2028-01-31,9500.0,Multi-service,Active
+CON-1795,Warwick Science Park,Wales,2024-09-01,2025-08-31,8700.0,HVAC,Active
+CON-1796,Brindleyplace Estate Management,Wales,2025-04-01,2026-03-31,6700.0,HVAC,Cancelled
+CON-1797,Hammerson PLC,South West,2022-07-01,2023-06-30,10500.0,Fire,Active
+CON-1798,Custodian Reit,West Midlands,2023-04-01,2024-03-31,13100.0,Lift,Expired
+CON-1799,M&G Real Estate,East Midlands,2022-02-01,2025-01-31,9400.0,HVAC,Active
+CON-1800,Aviva Properties Ltd,Wales,2022-10-01,2023-09-30,10400.0,Lift,Active
+CON-1801,Hammerson PLC,North West,2025-11-01,2026-10-31,7900.0,Lift,Cancelled
+CON-1802,AVIVA PROPERTIES LTD,North West,2025-07-01,2028-06-30,6700.0,Fire,Active
+CON-1803,Patrizia AG,Wales,2024-06-01,2027-05-31,9300.0,Multi-service,Active
+CON-1804,AVIVA PROPERTIES LTD,West Midlands,2022-04-01,2023-03-31,9700.0,Multi-service,Active
+CON-1805,AVIVA PROPERTIES LTD,East Midlands,2024-04-01,2025-03-31,12300.0,Lift,Cancelled
+CON-1806,Brindleyplace Estate Management,West Midlands,2022-02-01,2023-01-31,7900.0,Multi-service,Cancelled
+CON-1807,aviva properties,Wales,2024-02-01,2025-01-31,7000.0,Lift,Expired
+CON-1808,Aviva Properties Ltd,South West,2023-11-01,2025-10-31,9600.0,HVAC,Active
+CON-1809,AVIVA PROPERTIES LTD,South West,2023-06-01,2024-05-31,8300.0,HVAC,Expired
+CON-1810,Nurton Developments,Wales,2025-01-01,2025-12-31,6500.0,Lift,Cancelled
+CON-1811,Union Investment Real Estate,West Midlands,2023-07-01,2024-06-30,7000.0,Lift,Cancelled
+CON-1812,Patrizia AG,South West,2024-01-01,2024-12-31,7300.0,Multi-service,Active
+CON-1813,Custodian Reit,North West,2024-07-01,2027-06-30,6600.0,Multi-service,Cancelled
+CON-1814,Realty Income Corporation,Wales,2024-06-01,2026-05-31,10400.0,Fire,Active
+CON-1815,Brindleyplace Estate Management,West Midlands,2022-12-01,2023-11-30,10100.0,Lift,Active
+CON-1816,Aviva Properties Ltd,Wales,2023-10-01,2024-09-30,10200.0,Lift,Expired
+CON-1817,aviva properties,East Midlands,2022-10-01,2023-09-30,8600.0,HVAC,Active
+CON-1818,M and G Real Estate,North West,2024-08-01,2026-07-31,9500.0,HVAC,Active
+CON-1819,M and G Real Estate,East Midlands,2025-03-01,2026-02-28,11100.0,Fire,Expired
+CON-1820,NFU Mutual,North West,2025-08-01,2026-07-31,9100.0,HVAC,Active
+CON-1821,NFU Mutual,South West,2023-06-01,2026-05-31,7800.0,HVAC,Active
+CON-1822,Brindleyplace Estate Management,West Midlands,2024-04-01,2026-03-31,9600.0,Multi-service,Active
+CON-1823,Threadneedle Property,East Midlands,2022-09-01,2025-08-31,7600.0,HVAC,Active
+CON-1824,TH Real Estate,South West,2024-12-01,2025-11-30,11300.0,Lift,Cancelled
+CON-1825,Stoford Developments,Wales,2023-04-01,2025-03-31,7400.0,HVAC,Active
+CON-1826,LaSalle Investment Management,West Midlands,2025-04-01,2028-03-31,10200.0,HVAC,Active
+CON-1827,Aviva Properties Ltd,South West,2023-10-01,2025-09-30,7200.0,Multi-service,Expired
+CON-1828,NFU Mutual,West Midlands,2024-07-01,2027-06-30,10100.0,HVAC,Active
+CON-1829,Realty Income Corporation,East Midlands,2024-05-01,2025-04-30,9100.0,Lift,Active
+CON-1830,TH Real Estate,East Midlands,2024-01-01,2024-12-31,10000.0,Fire,Expired
+CON-1831,LaSalle Investment Management,South West,2022-03-01,2023-02-28,9400.0,Lift,Active
+CON-1832,Custodian REIT,Wales,2024-04-01,2025-03-31,9400.0,Multi-service,Expired
+CON-1833,Stoford Developments,East Midlands,2024-10-01,2025-09-30,5300.0,Multi-service,Active
+CON-1834,Stoford Developments,North West,2022-05-01,2023-04-30,10200.0,Multi-service,Active
+CON-1835,Patrizia AG,East Midlands,2022-10-01,2023-09-30,9300.0,Lift,Active
+CON-1836,M and G Real Estate,West Midlands,2023-09-01,2025-08-31,8900.0,Lift,Active
+CON-1837,Union Investment Real Estate,Wales,2022-10-01,2024-09-30,4500.0,Multi-service,Expired
+CON-1838,Union Investment Real Estate,North West,2024-04-01,2025-03-31,7100.0,Lift,Cancelled
+CON-1839,LaSalle Investment Management,East Midlands,2022-11-01,2023-10-31,5200.0,HVAC,Active
+CON-1840,Custodian REIT,East Midlands,2023-05-01,2025-04-30,8600.0,HVAC,Expired
+CON-1841,M and G Real Estate,North West,2024-04-01,2027-03-31,7900.0,Lift,Active
+CON-1842,Realty Income Corporation,South West,2023-11-01,2024-10-31,9500.0,Fire,Active
+CON-1843,Aviva Properties Ltd,East Midlands,2023-01-01,2023-12-31,12400.0,Multi-service,Active
+CON-1844,Stoford Developments,Wales,2023-09-01,2024-08-31,8700.0,HVAC,Active
+CON-1845,Custodian REIT,North West,2022-12-01,2024-11-30,10800.0,Fire,Expired
+CON-1846,Patrizia AG,East Midlands,2024-05-01,2025-04-30,5100.0,Lift,Active
+CON-1847,M&G Real Estate,West Midlands,2022-01-01,2024-12-31,10900.0,HVAC,Cancelled
+CON-1848,aviva properties,South West,2025-05-01,2028-04-30,9000.0,HVAC,Active
+CON-1849,Custodian REIT,Wales,2024-12-01,2025-11-30,10200.0,HVAC,Active
+CON-1850,Custodian Reit,South West,2025-06-01,2027-05-31,9500.0,Fire,Active
+CON-1851,AVIVA PROPERTIES LTD,South West,2022-10-01,2023-09-30,11800.0,Fire,Active
+CON-1852,aviva properties,West Midlands,2023-08-01,2025-07-31,8900.0,Multi-service,Active
+CON-1853,Custodian REIT,North West,2024-08-01,2027-07-31,6900.0,HVAC,Cancelled
+CON-1854,Brindleyplace Estate Management,West Midlands,2025-12-01,2026-11-30,8700.0,Fire,Active
+CON-1855,West Midlands Pension Fund,North West,2024-01-01,2024-12-31,10400.0,Lift,Active
+CON-1856,Custodian Reit,West Midlands,2025-02-01,2027-01-31,8200.0,Lift,Active
+CON-1857,Custodian REIT,East Midlands,2023-08-01,2026-07-31,7800.0,Lift,Cancelled
+CON-1858,Hammerson PLC,East Midlands,2023-01-01,2025-12-31,9800.0,Fire,Cancelled
+CON-1859,aviva properties,South West,2023-10-01,2026-09-30,7700.0,Fire,Active
+CON-1860,Brindleyplace Estate Management,South West,2025-04-01,2026-03-31,9200.0,Multi-service,Active
+CON-1861,Legal & General Capital,East Midlands,2022-02-01,2023-01-31,11200.0,Lift,Cancelled
+CON-1862,aviva properties,North West,2024-09-01,2027-08-31,9700.0,Multi-service,Expired
+CON-1863,Aviva Properties Ltd,North West,2023-04-01,2024-03-31,8500.0,HVAC,Active
+CON-1864,aviva properties,South West,2024-06-01,2026-05-31,,Multi-service,Cancelled
+CON-1865,M and G Real Estate,West Midlands,2022-11-01,2023-10-31,9100.0,Lift,Cancelled
+CON-1866,aviva properties,West Midlands,2024-03-01,2025-02-28,7100.0,HVAC,Active
+CON-1867,M and G Real Estate,South West,2022-08-01,2023-07-31,8500.0,HVAC,Cancelled
+CON-1868,Hammerson PLC,South West,2025-09-01,2026-08-31,7200.0,Lift,Expired
+CON-1869,Custodian REIT,South West,2024-11-01,2025-10-31,8700.0,Lift,Active
+CON-1870,Custodian Reit,West Midlands,2025-02-01,2026-01-31,7400.0,Fire,Active
+CON-1871,Realty Income Corporation,East Midlands,2024-06-01,2025-05-31,10600.0,Multi-service,Active
+CON-1872,Patrizia AG,West Midlands,2022-06-01,2023-05-31,7600.0,HVAC,Active
+CON-1873,LaSalle Investment Management,West Midlands,2024-03-01,2025-02-28,9100.0,Lift,Cancelled
+CON-1874,Legal & General Capital,North West,2025-10-01,2028-09-30,4800.0,Lift,Active
+CON-1875,aviva properties,North West,2025-01-01,2027-12-31,5500.0,Lift,Expired
+CON-1876,Stoford Developments,West Midlands,2025-06-01,2027-05-31,9100.0,Multi-service,Expired
+CON-1877,Hammerson PLC,North West,2024-02-01,2026-01-31,8000.0,HVAC,Active
+CON-1878,M and G Real Estate,South West,2025-10-01,2026-09-30,8300.0,HVAC,Active
+CON-1879,Union Investment Real Estate,West Midlands,2024-01-01,2025-12-31,6000.0,Lift,Active
+CON-1880,Custodian REIT,Wales,2025-04-01,2026-03-31,8200.0,HVAC,Active
+CON-1881,Mailbox REIT,North West,2025-07-01,2027-06-30,6500.0,HVAC,Active
+CON-1882,Aviva Properties Ltd,East Midlands,2022-04-01,2023-03-31,10300.0,Fire,Cancelled
+CON-1883,M and G Real Estate,Wales,2024-08-01,2025-07-31,11600.0,HVAC,Expired
+CON-1884,Aviva Properties Ltd,West Midlands,2025-09-01,2026-08-31,7700.0,Fire,Active
+CON-1885,Threadneedle Property,West Midlands,2023-04-01,2026-03-31,8600.0,Fire,Active
+CON-1886,AVIVA PROPERTIES LTD,West Midlands,2024-12-01,2026-11-30,5100.0,HVAC,Active
+CON-1887,Legal & General Capital,East Midlands,2025-03-01,2028-02-29,9400.0,HVAC,Active
+CON-1888,Custodian Reit,East Midlands,2022-01-01,2024-12-31,8200.0,Fire,Expired
+CON-1889,aviva properties,East Midlands,2022-07-01,2024-06-30,3800.0,HVAC,Cancelled
+CON-1890,Hammerson PLC,West Midlands,2023-08-01,2024-07-31,9500.0,HVAC,Active
+CON-1891,West Midlands Pension Fund,West Midlands,2023-01-01,2024-12-31,7500.0,Multi-service,Active
+CON-1892,Brindleyplace Estate Management,North West,2025-08-01,2026-07-31,8000.0,Lift,Cancelled
+CON-1893,Union Investment Real Estate,Wales,2023-08-01,2026-07-31,4200.0,Multi-service,Active
+CON-1894,Aviva Properties Ltd,North West,2023-04-01,2026-03-31,7800.0,Multi-service,Active
+CON-1895,Nurton Developments,Wales,2025-01-01,2025-12-31,8000.0,HVAC,Active
+CON-1896,AVIVA PROPERTIES LTD,West Midlands,2023-10-01,2026-09-30,9400.0,Lift,Active
+CON-1897,West Midlands Pension Fund,Wales,2024-01-01,2024-12-31,2700.0,HVAC,Active
+CON-1898,Hammerson PLC,North West,2023-02-01,2026-01-31,4900.0,Lift,Active
+CON-1899,Nurton Developments,East Midlands,2022-08-01,2023-07-31,7700.0,Lift,Active
+CON-1900,NFU Mutual,South West,2024-01-01,2026-12-31,10500.0,HVAC,Cancelled
